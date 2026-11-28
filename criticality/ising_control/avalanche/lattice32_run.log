@@ -1,0 +1,43 @@
+running: /home/reza/zfs-1tb/connectome-neurotycho/ising_control/avalanche/ising_avalanche --csr /home/reza/zfs-1tb/connectome-neurotycho/ising_control/lattice32.csr.bin --T 580.673823 --seed 20261128 --n-cascades 1000 --decorr-sweeps 200 --out-prefix /home/reza/zfs-1tb/connectome-neurotycho/ising_control/avalanche/lattice32
+[avalanche] N=1024 nnz=4096 T=580.674 burn=5000000 seed=20261128 t0_rule=dE0<=0 (as specified)
+[avalanche] burn-in done, |M|=0.7734
+[avalanche] baseline: b=201.460 flips/sweep sigma_b=29.151 (n=200 sweeps)
+[avalanche] 100/1000 cascades done
+[avalanche] 200/1000 cascades done
+[avalanche] 300/1000 cascades done
+[avalanche] 400/1000 cascades done
+[avalanche] 500/1000 cascades done
+[avalanche] 600/1000 cascades done
+[avalanche] 700/1000 cascades done
+[avalanche] 800/1000 cascades done
+[avalanche] 900/1000 cascades done
+[avalanche] 1000/1000 cascades done
+[avalanche] cascades done: capped A=0 B=0, B ending in 1 sweep=289/1000
+[avalanche] 50/200 snapshots done
+[avalanche] 100/200 snapshots done
+[avalanche] 150/200 snapshots done
+[avalanche] 200/200 snapshots done
+[avalanche] clusters done: 6931 clusters in 200 snapshots
+[avalanche] done in 8 s
+driver finished in 8.7 s
+{
+  "network": "lattice32",
+  "Tc": 580.673823,
+  "method_A_tau": 1.0500336829776207,
+  "method_A_alpha": 2.5148646081071475,
+  "method_A_gamma_reg": 0.5647596636755978,
+  "method_A_gamma_collapse": 0.5,
+  "method_A_gamma_implied": 30.27689584204153,
+  "method_A_relation_residual_pct": 5261.023066872708,
+  "method_A_ncc_g": 1.0,
+  "method_A_ncc_error": 9.908787501851432e-05,
+  "method_A_mean_size": 3568.572,
+  "method_A_max_size": 37934,
+  "method_A_frac_size_1": 0.0,
+  "method_A_frac_capped": 0.0,
+  "method_B_degenerate": false,
+  "method_B_frac_duration_1": 0.289,
+  "method_C_tau": 1.756798389289694,
+  "method_C_tau_se": 0.012185066453586047,
+  "method_C_fisher": 2.0549450549450547
+}

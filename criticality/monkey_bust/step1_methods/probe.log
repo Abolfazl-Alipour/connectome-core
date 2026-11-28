@@ -1,0 +1,36 @@
+09:06:35 sim done 0.4s true=113249 true_mean_counts=65.45 true_mean_raster=60.40 true_n_av=1875
+09:06:42 synthesis 7.0s
+09:06:52 MNE filter 10.2s Z dtype=float32 per-ch SD median=1.0000
+09:06:52   TRUTH: events=113249 ev/true=1.000 recall=1.000 precision=1.000 n_av=1875 mean_size=60.40 (true_counts=65.4) (0.2s)
+09:06:53 (a) binarize thr=4.0 build 0.1s
+09:06:53   (a) binarize thr=4.0: events=578371 ev/true=5.107 recall=1.000 precision=0.724 n_av=1849 mean_size=312.80 (true_counts=65.4) (0.2s)
+09:06:53 (a) binarize thr=3.0 build 0.1s
+09:06:53   (a) binarize thr=3.0: events=658691 ev/true=5.816 recall=1.000 precision=0.639 n_av=2025 mean_size=325.28 (true_counts=65.4) (0.2s)
+09:06:53 (a) binarize thr=2.5 build 0.1s
+09:06:53   (a) binarize thr=2.5: events=705620 ev/true=6.231 recall=1.000 precision=0.596 n_av=3764 mean_size=187.47 (true_counts=65.4) (0.2s)
+09:06:54 (b) find_peaks thr=4.0 build 0.4s
+09:06:54   (b) find_peaks thr=4.0: events=48914 ev/true=0.432 recall=0.623 precision=0.972 n_av=2809 mean_size=17.41 (true_counts=65.4) (0.2s)
+09:06:54 (b) find_peaks thr=3.0 build 0.3s
+09:06:54   (b) find_peaks thr=3.0: events=48984 ev/true=0.433 recall=0.624 precision=0.971 n_av=2824 mean_size=17.35 (true_counts=65.4) (0.2s)
+09:06:55 (b) find_peaks thr=2.5 build 0.3s
+09:06:55   (b) find_peaks thr=2.5: events=49138 ev/true=0.434 recall=0.624 precision=0.968 n_av=2942 mean_size=16.70 (true_counts=65.4) (0.2s)
+09:06:55 template: Gaussian sigma=4.0ms amp=6.0 half-width=12ms taps=25 ||kern||=15.98
+09:06:57 matched filter build 2.1s M dtype=float32
+09:06:59 MF output: per-ch SD(empirical) median=50.59 | SD(MAD noise) median=17.57 | theoretical noise SD=||kern||*~0.88=14.06
+09:06:59 MF at true spikes: median=642.4 p10=252.1 p90=1369.3 (0.0s)
+09:06:59   thr=4.0: empirical thr_value median=202.3 frac true MF above=0.992 | MAD thr_value median=70.3 frac true above=1.000
+09:06:59   thr=3.0: empirical thr_value median=151.8 frac true MF above=1.000 | MAD thr_value median=52.7 frac true above=1.000
+09:06:59   thr=2.5: empirical thr_value median=126.5 frac true MF above=1.000 | MAD thr_value median=43.9 frac true above=1.000
+09:06:59 (c-emp) MF+peaks thr=4.0 build 0.3s thr_value_med=202.3
+09:07:00   (c-emp) MF+peaks thr=4.0: events=39450 ev/true=0.348 recall=0.476 precision=0.931 n_av=2690 mean_size=14.67 (true_counts=65.4) (0.2s)
+09:07:00 (c-emp) MF+peaks thr=3.0 build 0.2s thr_value_med=151.8
+09:07:00   (c-emp) MF+peaks thr=3.0: events=40276 ev/true=0.356 recall=0.483 precision=0.932 n_av=2688 mean_size=14.98 (true_counts=65.4) (0.2s)
+09:07:00 (c-emp) MF+peaks thr=2.5 build 0.3s thr_value_med=126.5
+09:07:00   (c-emp) MF+peaks thr=2.5: events=40305 ev/true=0.356 recall=0.484 precision=0.932 n_av=2704 mean_size=14.91 (true_counts=65.4) (0.2s)
+09:07:01 (c-mad) MF+peaks thr=4.0 build 0.3s thr_value_med=70.3
+09:07:01   (c-mad) MF+peaks thr=4.0: events=40846 ev/true=0.361 recall=0.484 precision=0.920 n_av=2974 mean_size=13.73 (true_counts=65.4) (0.2s)
+09:07:01 (c-mad) MF+peaks thr=3.0 build 0.3s thr_value_med=52.7
+09:07:01   (c-mad) MF+peaks thr=3.0: events=53488 ev/true=0.472 recall=0.484 precision=0.703 n_av=14896 mean_size=3.59 (true_counts=65.4) (0.2s)
+09:07:02 (c-mad) MF+peaks thr=2.5 build 0.3s thr_value_med=43.9
+09:07:02   (c-mad) MF+peaks thr=2.5: events=106638 ev/true=0.942 recall=0.484 precision=0.353 n_av=60026 mean_size=1.78 (true_counts=65.4) (0.2s)
+09:07:02 PROBE DONE total 27s

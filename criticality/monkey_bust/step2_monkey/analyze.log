@@ -1,0 +1,83 @@
+/home/reza/zfs-1tb/connectome-neurotycho/monkey_bust/step2_monkey/analyze_step2.py:83: RuntimeWarning: Mean of empty slice
+  d[f"{met}_mean"] = float(np.nanmean(vals))
+/home/reza/zfs-1tb/connectome-neurotycho/monkey_bust/step2_monkey/analyze_step2.py:87: RuntimeWarning: All-NaN slice encountered
+  d[f"{met}_min"] = float(np.nanmin(vals))
+/home/reza/zfs-1tb/connectome-neurotycho/monkey_bust/step2_monkey/analyze_step2.py:88: RuntimeWarning: All-NaN slice encountered
+  d[f"{met}_max"] = float(np.nanmax(vals))
+rows=240
+  varley_4.0_baseline: 60 rows
+    whole128: 20
+    FPN-noPCC: 20
+    FTN-noPCC: 20
+  varley_2.5: 60 rows
+    whole128: 20
+    FPN-noPCC: 20
+    FTN-noPCC: 20
+  matched_filter_empirical_sd_3.0: 60 rows
+    whole128: 20
+    FPN-noPCC: 20
+    FTN-noPCC: 20
+  matched_filter_empirical_sd_4.0: 60 rows
+    whole128: 20
+    FPN-noPCC: 20
+    FTN-noPCC: 20
+missing cells: 13
+  MISSING 20120730PF anesthetized FPN-noPCC matched_filter_empirical_sd_4.0: n_avalanches=123<500
+  MISSING 20120730PF anesthetized FPN-noPCC varley_4.0_baseline: n_avalanches=350<500
+  MISSING 20120730PF anesthetized FTN-noPCC matched_filter_empirical_sd_4.0: n_avalanches=43<500
+  MISSING 20120730PF anesthetized FTN-noPCC varley_4.0_baseline: n_avalanches=128<500
+  MISSING 20120730PF anesthetized whole128 matched_filter_empirical_sd_4.0: n_avalanches=272<500
+  MISSING 20120802PF awake_closed FTN-noPCC matched_filter_empirical_sd_4.0: n_avalanches=498<500
+  MISSING 20120802PF anesthetized FPN-noPCC matched_filter_empirical_sd_4.0: n_avalanches=105<500
+  MISSING 20120802PF anesthetized FPN-noPCC varley_4.0_baseline: n_avalanches=271<500
+  MISSING 20120802PF anesthetized FTN-noPCC matched_filter_empirical_sd_3.0: size or duration fit not estimable:  xmax=3 too small for xmin grid
+  MISSING 20120802PF anesthetized FTN-noPCC matched_filter_empirical_sd_4.0: n_avalanches=32<500
+  MISSING 20120802PF anesthetized FTN-noPCC varley_4.0_baseline: n_avalanches=137<500
+  MISSING 20120802PF anesthetized whole128 matched_filter_empirical_sd_4.0: n_avalanches=221<500
+  MISSING 20120813KT awake_open FTN-noPCC matched_filter_empirical_sd_4.0: n_avalanches=367<500
+SMOKE CHECK 0813 awake_open whole128 MF3.0: tau=2.851033323667723 (smoke 2.851033323667723) alpha=2.926045788903621 (smoke 2.926045788903621) br_mr=0.31658926249303365 (smoke 0.31658926249303365) mean_size=1.5976653003029764 (smoke 1.5976653003029764) n_events=17929 (smoke 17929)
+WROTE /home/reza/zfs-1tb/connectome-neurotycho/monkey_bust/step2_monkey/whole128_means.csv rows=24
+
+== whole128 means, all 20 scans ==
+  varley_4.0_baseline: tau=2.422 alpha=2.951 MR=0.416 mean_size=2.047 gamma_collapse=1.489 scaling_rel_diff=0.042 n_events=18697
+  varley_2.5: tau=2.660 alpha=3.655 MR=0.533 mean_size=2.923 gamma_collapse=1.438 scaling_rel_diff=0.023 n_events=208224
+  matched_filter_empirical_sd_3.0: tau=2.458 alpha=2.784 MR=0.424 mean_size=2.004 gamma_collapse=1.467 scaling_rel_diff=0.028 n_events=25024
+  matched_filter_empirical_sd_4.0: tau=2.407 alpha=2.753 MR=0.393 mean_size=1.868 gamma_collapse=1.500 scaling_rel_diff=0.036 n_events=5452
+
+== whole128 means, awake only (8 scans) ==
+  varley_4.0_baseline: tau=2.411 alpha=2.868 MR=0.420 mean_size=2.025 gamma_collapse=1.496 scaling_rel_diff=0.044 n_events=22116
+  varley_2.5: tau=2.888 alpha=3.738 MR=0.514 mean_size=2.699 gamma_collapse=1.413 scaling_rel_diff=0.020 n_events=223046
+  matched_filter_empirical_sd_3.0: tau=2.516 alpha=2.800 MR=0.409 mean_size=1.841 gamma_collapse=1.475 scaling_rel_diff=0.032 n_events=24089
+  matched_filter_empirical_sd_4.0: tau=2.473 alpha=2.839 MR=0.411 mean_size=1.870 gamma_collapse=1.484 scaling_rel_diff=0.037 n_events=5348
+
+== events per scan, whole128 (mean over 20 scans) ==
+  varley_4.0_baseline: 18697 events/scan (ratio vs baseline 1.00x)
+  varley_2.5: 208224 events/scan (ratio vs baseline 11.14x)
+  matched_filter_empirical_sd_3.0: 25024 events/scan (ratio vs baseline 1.34x)
+  matched_filter_empirical_sd_4.0: 5452 events/scan (ratio vs baseline 0.29x)
+
+== whole128 tau/MR/mean_size by condition (mean over 4 days) ==
+  awake_open varley_4.0_baseline: tau=2.44 MR=0.411 mean_size=2.00
+  awake_open varley_2.5: tau=2.99 MR=0.514 mean_size=2.71
+  awake_open matched_filter_empirical_sd_3.0: tau=2.60 MR=0.394 mean_size=1.78
+  awake_open matched_filter_empirical_sd_4.0: tau=2.55 MR=0.392 mean_size=1.79
+  awake_closed varley_4.0_baseline: tau=2.38 MR=0.429 mean_size=2.06
+  awake_closed varley_2.5: tau=2.78 MR=0.514 mean_size=2.69
+  awake_closed matched_filter_empirical_sd_3.0: tau=2.43 MR=0.424 mean_size=1.90
+  awake_closed matched_filter_empirical_sd_4.0: tau=2.40 MR=0.430 mean_size=1.95
+  anesthetized varley_4.0_baseline: tau=2.49 MR=0.388 mean_size=2.11
+  anesthetized varley_2.5: tau=2.12 MR=0.580 mean_size=3.58
+  anesthetized matched_filter_empirical_sd_3.0: tau=2.48 MR=0.417 mean_size=2.28
+  anesthetized matched_filter_empirical_sd_4.0: tau=2.24 MR=0.318 mean_size=1.79
+  recovery_closed varley_4.0_baseline: tau=2.28 MR=0.459 mean_size=2.11
+  recovery_closed varley_2.5: tau=2.47 MR=0.560 mean_size=2.94
+  recovery_closed matched_filter_empirical_sd_3.0: tau=2.33 MR=0.468 mean_size=2.15
+  recovery_closed matched_filter_empirical_sd_4.0: tau=2.36 MR=0.419 mean_size=1.94
+  recovery_open varley_4.0_baseline: tau=2.51 MR=0.395 mean_size=1.97
+  recovery_open varley_2.5: tau=2.93 MR=0.495 mean_size=2.71
+  recovery_open matched_filter_empirical_sd_3.0: tau=2.45 MR=0.416 mean_size=1.91
+  recovery_open matched_filter_empirical_sd_4.0: tau=2.40 MR=0.408 mean_size=1.87
+WROTE /home/reza/zfs-1tb/connectome-neurotycho/monkey_bust/step2_monkey/fig_tau_vs_method.png
+WROTE /home/reza/zfs-1tb/connectome-neurotycho/monkey_bust/step2_monkey/fig_mr_vs_method.png
+WROTE /home/reza/zfs-1tb/connectome-neurotycho/monkey_bust/step2_monkey/fig_meansize_vs_method.png
+ANALYSIS DONE

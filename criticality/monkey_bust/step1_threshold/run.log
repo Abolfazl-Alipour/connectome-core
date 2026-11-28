@@ -1,0 +1,304 @@
+09:09:36 CALIBRATION sigma=1.0 mean_size=69.19 -> lam=0.002168/ms (recorded 0.002168)
+09:09:36 PROVENANCE {"script": "run_pathb_threshold_sweep.py", "source_script": "run_pathb_new_raster.py (copied, threshold sweep only)", "pipeline_py_md5": "bec60496ab0dd8564f2d60b1e8a78a00", "mne_version": "1.13.2", "lam_per_ms": 0.002167990345216329, "lam_recorded": 0.002168, "lam_matches_recorded": true, "target_rate_per_ms": 0.15, "T_bins": 900000, "n_units": 128, "pulse_sigma_ms": 4.0, "pulse_amp": 6.0, "thresholds": [4.0, 3.0, 2.5, 2.0], "R": 0.75, "raster": "pipeline.coherence_raster (per-pulse, Nov 27 2026)", "fit": "our_pipeline.fit_row_ours (own fixed-range MLE)", "traces_saved": false, "started_utc": "2026-11-28 09:09:36 UTC"}
+09:09:37 START sim_s1.0_seed999_thr_sweep lam=0.002168
+09:09:37 START sim_s0.9_seed12345_thr_sweep lam=0.002168
+09:09:37   sim_s0.9_seed12345_thr_sweep: sim done (0.2s) true_spikes(raster)=17919 raw=18226 rate=0.0199/ms cap_hits=0 true_mean_size_counts=9.52 true_mean_size_raster=9.50 true_n_av=1887
+09:09:37 START sim_s1.0_seed777_thr_sweep lam=0.002168
+09:09:37   sim_s1.0_seed999_thr_sweep: sim done (0.3s) true_spikes(raster)=133448 raw=147324 rate=0.1483/ms cap_hits=40 true_mean_size_counts=74.07 true_mean_size_raster=68.09 true_n_av=1960
+09:09:37 START sim_s1.0_seed12345_thr_sweep lam=0.002168
+09:09:37   sim_s1.0_seed12345_thr_sweep: sim done (0.4s) true_spikes(raster)=113249 raw=125270 rate=0.1258/ms cap_hits=32 true_mean_size_counts=65.45 true_mean_size_raster=60.40 true_n_av=1875
+09:09:37   sim_s1.0_seed777_thr_sweep: sim done (0.4s) true_spikes(raster)=132497 raw=145752 rate=0.1472/ms cap_hits=35 true_mean_size_counts=74.17 true_mean_size_raster=68.87 true_n_av=1924
+09:09:49   sim_s1.0_seed999_thr_sweep: synthesis done (11.6s)
+09:09:51   sim_s0.9_seed12345_thr_sweep: synthesis done (13.3s)
+09:09:51   sim_s1.0_seed777_thr_sweep: synthesis done (13.0s)
+09:09:51   sim_s1.0_seed12345_thr_sweep: synthesis done (13.0s)
+09:10:06   sim_s1.0_seed999_thr_sweep: MNE filter done (16.8s) mne=1.13.2
+09:10:06   sim_s1.0_seed999_thr_sweep: segment merge loss 0.734 (35547 segs / 133448 spikes) (0.3s)
+09:10:06   sim_s0.9_seed12345_thr_sweep: MNE filter done (15.5s) mne=1.13.2
+09:10:06   sim_s0.9_seed12345_thr_sweep: segment merge loss 0.220 (13981 segs / 17919 spikes) (0.3s)
+09:10:09   sim_s1.0_seed12345_thr_sweep: MNE filter done (18.2s) mne=1.13.2
+09:10:09   sim_s1.0_seed12345_thr_sweep: segment merge loss 0.727 (30967 segs / 113249 spikes) (0.3s)
+09:10:11   sim_s1.0_seed777_thr_sweep: MNE filter done (19.8s) mne=1.13.2
+09:10:11   sim_s1.0_seed777_thr_sweep: segment merge loss 0.740 (34512 segs / 132497 spikes) (0.4s)
+09:11:09   sim_s0.9_seed12345_thr_sweep: thr=4.0 events=16467 recall=0.906 precision=0.895 n_av=3835 mean_size=4.29 tau=1.769316726730544 alpha=2.6835349149751115 (62.5s)
+09:11:16   sim_s1.0_seed999_thr_sweep: thr=4.0 events=57011 recall=0.619 precision=0.970 n_av=2966 mean_size=19.22 tau=1.5462391689538582 alpha=1.744239275401504 (69.5s)
+09:11:16   sim_s1.0_seed777_thr_sweep: thr=4.0 events=56802 recall=0.623 precision=0.972 n_av=2972 mean_size=19.11 tau=1.5543225077437888 alpha=1.757723656764078 (64.7s)
+09:11:20   sim_s1.0_seed12345_thr_sweep: thr=4.0 events=48915 recall=0.623 precision=0.972 n_av=2810 mean_size=17.41 tau=1.5626087422505905 alpha=1.7623364600312277 (71.1s)
+09:12:29   sim_s1.0_seed777_thr_sweep: thr=3.0 events=57192 recall=0.625 precision=0.969 n_av=3101 mean_size=18.44 tau=1.4306758328201403 alpha=1.7288023024439496 (73.6s)
+09:12:30   sim_s1.0_seed12345_thr_sweep: thr=3.0 events=49228 recall=0.624 precision=0.967 n_av=3021 mean_size=16.30 tau=1.4902217191699527 alpha=1.8075202541303967 (69.2s)
+09:12:46   sim_s0.9_seed12345_thr_sweep: thr=3.0 events=89262 recall=0.906 precision=0.166 n_av=66534 mean_size=1.34 tau=3.3032902056020714 alpha=3.7521458755688677 (97.3s)
+09:12:52   sim_s1.0_seed999_thr_sweep: thr=3.0 events=57481 recall=0.621 precision=0.966 n_av=3143 mean_size=18.29 tau=1.5741146958723637 alpha=1.777828069521775 (96.2s)
+09:13:41   sim_s1.0_seed777_thr_sweep: thr=2.5 events=59366 recall=0.625 precision=0.934 n_av=4368 mean_size=13.59 tau=1.4312604112825613 alpha=1.7926204190276789 (72.0s)
+09:13:43   sim_s1.0_seed12345_thr_sweep: thr=2.5 events=52464 recall=0.624 precision=0.907 n_av=5154 mean_size=10.18 tau=1.541884417098851 alpha=1.8633757990164523 (73.7s)
+09:14:13   sim_s1.0_seed999_thr_sweep: thr=2.5 events=60059 recall=0.621 precision=0.925 n_av=4384 mean_size=13.70 tau=1.538832203761176 alpha=1.8212772638592736 (80.9s)
+09:15:15   sim_s1.0_seed12345_thr_sweep: thr=2.0 events=87591 recall=0.624 precision=0.546 n_av=21543 mean_size=4.07 tau=1.99696867168377 alpha=2.400142091647118 (91.8s)
+09:15:15 DONE sim_s1.0_seed12345_thr_sweep (338s)
+09:15:15 START sim_s0.9_seed999_thr_sweep lam=0.002168
+09:15:15 DONE sigma=1.0 seed=12345 thr=4.0 tau=1.5626087422505905 alpha=1.7623364600312277 mean_size=17.41
+09:15:15 DONE sigma=1.0 seed=12345 thr=3.0 tau=1.4902217191699527 alpha=1.8075202541303967 mean_size=16.30
+09:15:15 DONE sigma=1.0 seed=12345 thr=2.5 tau=1.541884417098851 alpha=1.8633757990164523 mean_size=10.18
+09:15:15 DONE sigma=1.0 seed=12345 thr=2.0 tau=1.99696867168377 alpha=2.400142091647118 mean_size=4.07
+09:15:15   sim_s0.9_seed999_thr_sweep: sim done (0.2s) true_spikes(raster)=19587 raw=19969 rate=0.0218/ms cap_hits=0 true_mean_size_counts=10.04 true_mean_size_raster=9.92 true_n_av=1974
+09:15:19   sim_s0.9_seed999_thr_sweep: synthesis done (3.0s)
+09:15:19   sim_s1.0_seed777_thr_sweep: thr=2.0 events=83709 recall=0.625 precision=0.663 n_av=16079 mean_size=5.21 tau=2.1286773144116955 alpha=2.4454604703528697 (98.1s)
+09:15:19 DONE sim_s1.0_seed777_thr_sweep (342s)
+09:15:19 START sim_s0.9_seed777_thr_sweep lam=0.002168
+09:15:19 DONE sigma=1.0 seed=777 thr=4.0 tau=1.5543225077437888 alpha=1.757723656764078 mean_size=19.11
+09:15:19 DONE sigma=1.0 seed=777 thr=3.0 tau=1.4306758328201403 alpha=1.7288023024439496 mean_size=18.44
+09:15:19 DONE sigma=1.0 seed=777 thr=2.5 tau=1.4312604112825613 alpha=1.7926204190276789 mean_size=13.59
+09:15:19 DONE sigma=1.0 seed=777 thr=2.0 tau=2.1286773144116955 alpha=2.4454604703528697 mean_size=5.21
+09:15:20   sim_s0.9_seed777_thr_sweep: sim done (0.2s) true_spikes(raster)=20605 raw=21000 rate=0.0229/ms cap_hits=0 true_mean_size_counts=10.69 true_mean_size_raster=10.60 true_n_av=1944
+09:15:31   sim_s0.9_seed777_thr_sweep: synthesis done (11.4s)
+09:15:34   sim_s0.9_seed999_thr_sweep: MNE filter done (15.2s) mne=1.13.2
+09:15:34   sim_s0.9_seed999_thr_sweep: segment merge loss 0.238 (14935 segs / 19587 spikes) (0.3s)
+09:15:39   sim_s0.9_seed777_thr_sweep: MNE filter done (7.8s) mne=1.13.2
+09:15:39   sim_s0.9_seed777_thr_sweep: segment merge loss 0.223 (16017 segs / 20605 spikes) (0.1s)
+09:15:55   sim_s1.0_seed999_thr_sweep: thr=2.0 events=84619 recall=0.621 precision=0.658 n_av=14813 mean_size=5.71 tau=2.077731133747049 alpha=2.3829962068296533 (102.7s)
+09:15:55 DONE sim_s1.0_seed999_thr_sweep (379s)
+09:15:55 START sim_s1.1_seed12345_thr_sweep lam=0.002168
+09:15:55 DONE sigma=1.0 seed=999 thr=4.0 tau=1.5462391689538582 alpha=1.744239275401504 mean_size=19.22
+09:15:55 DONE sigma=1.0 seed=999 thr=3.0 tau=1.5741146958723637 alpha=1.777828069521775 mean_size=18.29
+09:15:55 DONE sigma=1.0 seed=999 thr=2.5 tau=1.538832203761176 alpha=1.8212772638592736 mean_size=13.70
+09:15:55 DONE sigma=1.0 seed=999 thr=2.0 tau=2.077731133747049 alpha=2.3829962068296533 mean_size=5.71
+09:15:56   sim_s1.1_seed12345_thr_sweep: sim done (0.4s) true_spikes(raster)=490221 raw=701886 rate=0.5447/ms cap_hits=325 true_mean_size_counts=366.71 true_mean_size_raster=263.84 true_n_av=1858
+09:16:00   sim_s1.1_seed12345_thr_sweep: synthesis done (3.8s)
+09:16:15   sim_s1.1_seed12345_thr_sweep: MNE filter done (15.0s) mne=1.13.2
+09:16:15   sim_s1.1_seed12345_thr_sweep: segment merge loss 0.883 (57271 segs / 490221 spikes) (0.5s)
+09:16:26   sim_s0.9_seed12345_thr_sweep: thr=2.5 events=404075 recall=0.906 precision=0.037 n_av=204527 mean_size=1.98 tau=4.16841929056866 alpha=4.997690738111592 (219.5s)
+09:16:50   sim_s0.9_seed777_thr_sweep: thr=4.0 events=18306 recall=0.905 precision=0.922 n_av=3623 mean_size=5.05 tau=1.7264951495890475 alpha=2.0940644749966477 (70.9s)
+09:16:57   sim_s0.9_seed999_thr_sweep: thr=4.0 events=17181 recall=0.901 precision=0.920 n_av=3657 mean_size=4.70 tau=1.770893414149554 alpha=2.1570090939049633 (82.5s)
+09:17:34   sim_s1.1_seed12345_thr_sweep: thr=4.0 events=61702 recall=0.389 precision=0.999 n_av=1969 mean_size=31.34 tau=1.3215197875306763 alpha=1.525389444422299 (78.7s)
+09:18:20   sim_s0.9_seed777_thr_sweep: thr=3.0 events=81136 recall=0.905 precision=0.210 n_av=58595 mean_size=1.38 tau=3.3289086481703514 alpha=3.777702605706306 (90.2s)
+09:18:31   sim_s0.9_seed999_thr_sweep: thr=3.0 events=81549 recall=0.901 precision=0.196 n_av=59845 mean_size=1.36 tau=3.343629251226596 alpha=3.780954736251915 (94.0s)
+09:19:01   sim_s1.1_seed12345_thr_sweep: thr=3.0 events=64997 recall=0.396 precision=0.990 n_av=1941 mean_size=33.49 tau=1.2904720926223125 alpha=1.4689540445100817 (86.9s)
+09:20:34   sim_s1.1_seed12345_thr_sweep: thr=2.5 events=70774 recall=0.407 precision=0.987 n_av=2816 mean_size=25.13 tau=1.4194748978257228 alpha=1.6141281736498747 (93.3s)
+09:21:54   sim_s0.9_seed777_thr_sweep: thr=2.5 events=368115 recall=0.905 precision=0.046 n_av=196436 mean_size=1.87 tau=4.18519136093088 alpha=4.9360365878791574 (213.8s)
+09:22:12   sim_s1.1_seed12345_thr_sweep: thr=2.0 events=85279 recall=0.437 precision=0.987 n_av=3193 mean_size=26.71 tau=1.3872855200697853 alpha=1.5713338228392284 (98.1s)
+09:22:12 DONE sim_s1.1_seed12345_thr_sweep (377s)
+09:22:12 START sim_s1.1_seed999_thr_sweep lam=0.002168
+09:22:12 DONE sigma=1.1 seed=12345 thr=4.0 tau=1.3215197875306763 alpha=1.525389444422299 mean_size=31.34
+09:22:12 DONE sigma=1.1 seed=12345 thr=3.0 tau=1.2904720926223125 alpha=1.4689540445100817 mean_size=33.49
+09:22:12 DONE sigma=1.1 seed=12345 thr=2.5 tau=1.4194748978257228 alpha=1.6141281736498747 mean_size=25.13
+09:22:12 DONE sigma=1.1 seed=12345 thr=2.0 tau=1.3872855200697853 alpha=1.5713338228392284 mean_size=26.71
+09:22:13   sim_s1.1_seed999_thr_sweep: sim done (0.4s) true_spikes(raster)=543138 raw=775465 rate=0.6035/ms cap_hits=360 true_mean_size_counts=389.88 true_mean_size_raster=280.11 true_n_av=1939
+09:22:14   sim_s0.9_seed999_thr_sweep: thr=2.5 events=373521 recall=0.901 precision=0.043 n_av=198003 mean_size=1.89 tau=2.1538122997475564 alpha=4.94351528990054 (223.3s)
+09:22:26   sim_s1.1_seed999_thr_sweep: synthesis done (13.2s)
+09:22:44   sim_s1.1_seed999_thr_sweep: MNE filter done (17.5s) mne=1.13.2
+09:22:45   sim_s1.1_seed999_thr_sweep: segment merge loss 0.886 (61981 segs / 543138 spikes) (0.8s)
+09:23:53   sim_s0.9_seed12345_thr_sweep: thr=2.0 events=1534097 recall=0.906 precision=0.010 n_av=134535 mean_size=11.40 tau=5.176339580580403 alpha=6.103133362497442 (447.3s)
+09:23:53 DONE sim_s0.9_seed12345_thr_sweep (856s)
+09:23:53 START sim_s1.1_seed777_thr_sweep lam=0.002168
+09:23:53 DONE sigma=0.9 seed=12345 thr=4.0 tau=1.769316726730544 alpha=2.6835349149751115 mean_size=4.29
+09:23:53 DONE sigma=0.9 seed=12345 thr=3.0 tau=3.3032902056020714 alpha=3.7521458755688677 mean_size=1.34
+09:23:53 DONE sigma=0.9 seed=12345 thr=2.5 tau=4.16841929056866 alpha=4.997690738111592 mean_size=1.98
+09:23:53 DONE sigma=0.9 seed=12345 thr=2.0 tau=5.176339580580403 alpha=6.103133362497442 mean_size=11.40
+09:23:54   sim_s1.1_seed777_thr_sweep: sim done (0.5s) true_spikes(raster)=524226 raw=744544 rate=0.5825/ms cap_hits=347 true_mean_size_counts=378.90 true_mean_size_raster=274.18 true_n_av=1912
+09:24:06   sim_s1.1_seed777_thr_sweep: synthesis done (12.0s)
+09:24:18   sim_s1.1_seed777_thr_sweep: MNE filter done (12.2s) mne=1.13.2
+09:24:18   sim_s1.1_seed777_thr_sweep: segment merge loss 0.885 (60217 segs / 524226 spikes) (0.2s)
+09:24:52   sim_s1.1_seed999_thr_sweep: thr=4.0 events=67142 recall=0.388 precision=0.999 n_av=2045 mean_size=32.83 tau=1.2945975828788012 alpha=1.4883420982107634 (127.4s)
+09:26:10   sim_s1.1_seed777_thr_sweep: thr=4.0 events=65581 recall=0.390 precision=0.999 n_av=1965 mean_size=33.37 tau=1.2833368209346554 alpha=1.4634713979672969 (111.9s)
+09:26:42   sim_s1.1_seed999_thr_sweep: thr=3.0 events=71571 recall=0.398 precision=0.991 n_av=2098 mean_size=34.11 tau=1.278894085812248 alpha=1.45261721497565 (109.4s)
+09:28:18   sim_s1.1_seed777_thr_sweep: thr=3.0 events=69248 recall=0.398 precision=0.992 n_av=1983 mean_size=34.92 tau=1.2769838439919472 alpha=1.4568955013885894 (128.1s)
+09:28:30   sim_s1.1_seed999_thr_sweep: thr=2.5 events=75153 recall=0.403 precision=0.986 n_av=2580 mean_size=29.13 tau=1.3644600956887705 alpha=1.5656696096993679 (108.4s)
+09:30:03   sim_s1.1_seed777_thr_sweep: thr=2.5 events=73471 recall=0.405 precision=0.988 n_av=2619 mean_size=28.05 tau=1.3842399850852374 alpha=1.59391679689962 (104.6s)
+09:30:10   sim_s0.9_seed777_thr_sweep: thr=2.0 events=1440387 recall=0.905 precision=0.012 n_av=145795 mean_size=9.88 tau=5.063555441743538 alpha=5.974676365799947 (495.9s)
+09:30:10 DONE sim_s0.9_seed777_thr_sweep (891s)
+09:30:10 DONE sigma=0.9 seed=777 thr=4.0 tau=1.7264951495890475 alpha=2.0940644749966477 mean_size=5.05
+09:30:10 DONE sigma=0.9 seed=777 thr=3.0 tau=3.3289086481703514 alpha=3.777702605706306 mean_size=1.38
+09:30:10 DONE sigma=0.9 seed=777 thr=2.5 tau=4.18519136093088 alpha=4.9360365878791574 mean_size=1.87
+09:30:10 DONE sigma=0.9 seed=777 thr=2.0 tau=5.063555441743538 alpha=5.974676365799947 mean_size=9.88
+09:30:19   sim_s1.1_seed999_thr_sweep: thr=2.0 events=90842 recall=0.432 precision=0.986 n_av=3464 mean_size=26.22 tau=1.390982354173534 alpha=1.5776935482131744 (109.0s)
+09:30:19 DONE sim_s1.1_seed999_thr_sweep (486s)
+09:30:19 DONE sigma=1.1 seed=999 thr=4.0 tau=1.2945975828788012 alpha=1.4883420982107634 mean_size=32.83
+09:30:19 DONE sigma=1.1 seed=999 thr=3.0 tau=1.278894085812248 alpha=1.45261721497565 mean_size=34.11
+09:30:19 DONE sigma=1.1 seed=999 thr=2.5 tau=1.3644600956887705 alpha=1.5656696096993679 mean_size=29.13
+09:30:19 DONE sigma=1.1 seed=999 thr=2.0 tau=1.390982354173534 alpha=1.5776935482131744 mean_size=26.22
+09:30:38   sim_s0.9_seed999_thr_sweep: thr=2.0 events=1456046 recall=0.901 precision=0.011 n_av=143496 mean_size=10.15 tau=5.190603024433828 alpha=6.028831994753798 (503.9s)
+09:30:38 DONE sim_s0.9_seed999_thr_sweep (923s)
+09:30:38 DONE sigma=0.9 seed=999 thr=4.0 tau=1.770893414149554 alpha=2.1570090939049633 mean_size=4.70
+09:30:38 DONE sigma=0.9 seed=999 thr=3.0 tau=3.343629251226596 alpha=3.780954736251915 mean_size=1.36
+09:30:38 DONE sigma=0.9 seed=999 thr=2.5 tau=2.1538122997475564 alpha=4.94351528990054 mean_size=1.89
+09:30:38 DONE sigma=0.9 seed=999 thr=2.0 tau=5.190603024433828 alpha=6.028831994753798 mean_size=10.15
+09:31:15   sim_s1.1_seed777_thr_sweep: thr=2.0 events=88855 recall=0.434 precision=0.988 n_av=3327 mean_size=26.71 tau=1.3819042132796162 alpha=1.5640089322816908 (72.4s)
+09:31:15 DONE sim_s1.1_seed777_thr_sweep (442s)
+09:31:15 DONE sigma=1.1 seed=777 thr=4.0 tau=1.2833368209346554 alpha=1.4634713979672969 mean_size=33.37
+09:31:15 DONE sigma=1.1 seed=777 thr=3.0 tau=1.2769838439919472 alpha=1.4568955013885894 mean_size=34.92
+09:31:15 DONE sigma=1.1 seed=777 thr=2.5 tau=1.3842399850852374 alpha=1.59391679689962 mean_size=28.05
+09:31:15 DONE sigma=1.1 seed=777 thr=2.0 tau=1.3819042132796162 alpha=1.5640089322816908 mean_size=26.71
+09:31:15 VERDICT {
+ "4.0": {
+  "gate_bar": "FAIL",
+  "tau_pass": true,
+  "alpha_pass": false,
+  "ci_pass": true,
+  "scaling_pass_all_critical": true,
+  "program_bar": "FAIL",
+  "tau_values": [
+   1.5543225077437888,
+   1.5462391689538582,
+   1.5626087422505905
+  ],
+  "alpha_values": [
+   1.757723656764078,
+   1.744239275401504,
+   1.7623364600312277
+  ],
+  "alpha_err_pct_vs_exact": [
+   15.258992772879205,
+   13.710183265530002,
+   15.438985892934804
+  ],
+  "mean_size_values": [
+   19.112382234185734,
+   19.22151045178692,
+   17.40747330960854
+  ],
+  "true_mean_size_values": [
+   74.17404580152672,
+   74.06938159879337,
+   65.44932079414838
+  ],
+  "recall_values": [
+   0.6232572417513647,
+   0.6193536461730601,
+   0.6234331088510472
+  ],
+  "precision_values": [
+   0.9720944985046677,
+   0.9704246661600713,
+   0.9719105738443705
+  ]
+ },
+ "3.0": {
+  "gate_bar": "FAIL",
+  "tau_pass": true,
+  "alpha_pass": false,
+  "ci_pass": true,
+  "scaling_pass_all_critical": true,
+  "program_bar": "FAIL",
+  "tau_values": [
+   1.4306758328201403,
+   1.5741146958723637,
+   1.4902217191699527
+  ],
+  "alpha_values": [
+   1.7288023024439496,
+   1.777828069521775,
+   1.8075202541303967
+  ],
+  "alpha_err_pct_vs_exact": [
+   4.264080033602028,
+   15.89989885613038,
+   18.398676898539275
+  ],
+  "mean_size_values": [
+   18.443082876491456,
+   18.28857779191855,
+   16.295266468056933
+  ],
+  "true_mean_size_values": [
+   74.17404580152672,
+   74.06938159879337,
+   65.44932079414838
+  ],
+  "recall_values": [
+   0.6246607745416147,
+   0.6209537784218859,
+   0.6237886582881274
+  ],
+  "precision_values": [
+   0.9687903669130402,
+   0.9663112833100151,
+   0.9665927720512304
+  ]
+ },
+ "2.5": {
+  "gate_bar": "PASS",
+  "tau_pass": true,
+  "alpha_pass": true,
+  "ci_pass": true,
+  "scaling_pass_all_critical": true,
+  "program_bar": "FAIL",
+  "tau_values": [
+   1.4312604112825613,
+   1.538832203761176,
+   1.541884417098851
+  ],
+  "alpha_values": [
+   1.7926204190276789,
+   1.8212772638592736,
+   1.8633757990164523
+  ],
+  "alpha_err_pct_vs_exact": [
+   8.112951131050965,
+   9.306818604624098,
+   8.030965726159529
+  ],
+  "mean_size_values": [
+   13.591117216117215,
+   13.699589416058394,
+   10.179278230500582
+  ],
+  "true_mean_size_values": [
+   74.17404580152672,
+   74.06938159879337,
+   65.44932079414838
+  ],
+  "recall_values": [
+   0.6246685250376465,
+   0.6209757610716911,
+   0.6237886582881274
+  ],
+  "precision_values": [
+   0.9335235846522121,
+   0.9252335709785529,
+   0.9072914601086175
+  ]
+ },
+ "2.0": {
+  "gate_bar": "FAIL",
+  "tau_pass": false,
+  "alpha_pass": false,
+  "ci_pass": false,
+  "scaling_pass_all_critical": true,
+  "program_bar": "FAIL",
+  "tau_values": [
+   2.1286773144116955,
+   2.077731133747049,
+   1.99696867168377
+  ],
+  "alpha_values": [
+   2.4454604703528697,
+   2.3829962068296533,
+   2.400142091647118
+  ],
+  "alpha_err_pct_vs_exact": [
+   57.52569242443301,
+   53.795733305553206,
+   36.97794595861985
+  ],
+  "mean_size_values": [
+   5.206107344984141,
+   5.712482279079187,
+   4.065868263473054
+  ],
+  "true_mean_size_values": [
+   74.17404580152672,
+   74.06938159879337,
+   65.44932079414838
+  ],
+  "recall_values": [
+   0.6246685250376465,
+   0.6209757610716911,
+   0.6237886582881274
+  ],
+  "precision_values": [
+   0.6634895775575125,
+   0.6578299728040193,
+   0.5456467974398439
+  ]
+ }
+}
+09:31:15 WROTE /home/reza/zfs-1tb/connectome-neurotycho/monkey_bust/step1_threshold/pathb_threshold_sweep.csv
+09:31:15 TOTAL 1299s

@@ -1,0 +1,813 @@
+09:19:46 CALIBRATION sigma=1.0 mean_size=69.19 -> lam=0.002168/ms (recorded 0.002168)
+09:19:46 PROVENANCE {"script": "run_pathb_methods.py", "source_script": "run_pathb_new_raster.py (same sim/traces/filter/fit)", "pipeline_py_md5": "bec60496ab0dd8564f2d60b1e8a78a00", "mne_version": "1.13.2", "lam_per_ms": 0.002167990345216329, "lam_recorded": 0.002168, "lam_matches_recorded": true, "target_rate_per_ms": 0.15, "T_bins": 900000, "n_units": 128, "pulse_sigma_ms": 4.0, "pulse_amp": 6.0, "pulse_half_ms": 12, "template": "Gaussian sigma 4 ms, amp 6.0, half-width 12 ms (exact sim pulse; not tuned)", "template_norm": 15.975953242146325, "thresholds": [4.0, 3.0, 2.5], "fit": "our_pipeline.fit_row_ours (own fixed-range MLE)", "traces_saved": false, "rasters_saved": false, "started_utc": "2026-11-28 09:19:46 UTC"}
+09:19:47 START sim_s1.0_seed12345_methods lam=0.002168
+09:19:47 START sim_s1.0_seed999_methods lam=0.002168
+09:19:47 START sim_s0.9_seed12345_methods lam=0.002168
+09:19:47 START sim_s1.0_seed777_methods lam=0.002168
+09:19:47   sim_s1.0_seed12345_methods: sim done (0.5s) true_spikes(raster)=113249 raw=125270 rate=0.1258/ms cap_hits=32 true_mean_size_counts=65.45 true_mean_size_raster=60.40 true_n_av=1875
+09:19:47   sim_s0.9_seed12345_methods: sim done (0.5s) true_spikes(raster)=17919 raw=18226 rate=0.0199/ms cap_hits=0 true_mean_size_counts=9.52 true_mean_size_raster=9.50 true_n_av=1887
+09:19:48   sim_s1.0_seed999_methods: sim done (1.1s) true_spikes(raster)=133448 raw=147324 rate=0.1483/ms cap_hits=40 true_mean_size_counts=74.07 true_mean_size_raster=68.09 true_n_av=1960
+09:19:48   sim_s1.0_seed777_methods: sim done (1.4s) true_spikes(raster)=132497 raw=145752 rate=0.1472/ms cap_hits=35 true_mean_size_counts=74.17 true_mean_size_raster=68.87 true_n_av=1924
+09:20:04   sim_s1.0_seed12345_methods: synthesis done (15.9s)
+09:20:04   sim_s0.9_seed12345_methods: synthesis done (16.1s)
+09:20:04   sim_s1.0_seed999_methods: synthesis done (15.9s)
+09:20:05   sim_s1.0_seed777_methods: synthesis done (15.7s)
+09:20:16   sim_s0.9_seed12345_methods: MNE filter done (12.6s) mne=1.13.2
+09:20:17   sim_s0.9_seed12345_methods: segment merge loss 0.220 (13981 segs / 17919 spikes) (0.2s)
+09:20:17   sim_s0.9_seed12345_methods: Z at true spikes median=11.08 p10=9.57 p90=20.49 frac>4=1.000
+09:20:17   sim_s1.0_seed12345_methods: MNE filter done (13.4s) mne=1.13.2
+09:20:17   sim_s1.0_seed12345_methods: segment merge loss 0.727 (30967 segs / 113249 spikes) (0.2s)
+09:20:17   sim_s1.0_seed12345_methods: Z at true spikes median=12.13 p10=5.76 p90=25.48 frac>4=0.999
+09:20:18   sim_s1.0_seed999_methods: MNE filter done (13.4s) mne=1.13.2
+09:20:18   sim_s1.0_seed999_methods: segment merge loss 0.734 (35547 segs / 133448 spikes) (0.2s)
+09:20:18   sim_s1.0_seed999_methods: Z at true spikes median=11.40 p10=5.42 p90=24.12 frac>4=0.997
+09:20:19   sim_s1.0_seed777_methods: MNE filter done (14.0s) mne=1.13.2
+09:20:19   sim_s1.0_seed777_methods: segment merge loss 0.740 (34512 segs / 132497 spikes) (0.1s)
+09:20:19   sim_s1.0_seed777_methods: Z at true spikes median=11.50 p10=5.47 p90=23.33 frac>4=0.998
+09:20:25   sim_s0.9_seed12345_methods: TRUTH events=17919 recall=1.000 precision=1.000 n_av=1887 mean_size=9.50 tau=1.8718918864290968 alpha=2.8124186293436573 (7.9s)
+09:20:26   sim_s1.0_seed12345_methods: TRUTH events=113249 recall=1.000 precision=1.000 n_av=1875 mean_size=60.40 tau=1.4558369461062037 alpha=1.756126817641872 (9.2s)
+09:20:28   sim_s1.0_seed777_methods: TRUTH events=132497 recall=1.000 precision=1.000 n_av=1924 mean_size=68.87 tau=1.4383237917870624 alpha=1.6855620782508554 (9.0s)
+09:20:32   sim_s1.0_seed999_methods: TRUTH events=133448 recall=1.000 precision=1.000 n_av=1960 mean_size=68.09 tau=1.44164888666359 alpha=1.681295100282414 (13.5s)
+09:20:43   sim_s0.9_seed12345_methods: threshold_binarize_no_coherence thr=4.0 events=182504 recall=1.000 precision=0.462 n_av=2938 mean_size=62.12 tau=1.7107074830434263 alpha=4.169902415845647 (17.9s)
+09:20:51   sim_s1.0_seed12345_methods: threshold_binarize_no_coherence thr=4.0 events=578371 recall=1.000 precision=0.724 n_av=1849 mean_size=312.80 tau=1.4307310566183218 alpha=2.4862292659032335 (24.5s)
+09:20:54   sim_s1.0_seed777_methods: threshold_binarize_no_coherence thr=4.0 events=658417 recall=0.999 precision=0.743 n_av=1892 mean_size=348.00 tau=1.4430736928565273 alpha=2.327293526006362 (25.8s)
+09:21:00   sim_s1.0_seed999_methods: threshold_binarize_no_coherence thr=4.0 events=654289 recall=0.998 precision=0.747 n_av=1936 mean_size=337.96 tau=1.452863497350298 alpha=2.0622609365658917 (27.8s)
+09:21:20   sim_s1.0_seed777_methods: threshold_binarize_no_coherence thr=3.0 events=756266 recall=1.000 precision=0.655 n_av=1982 mean_size=381.57 tau=1.4317167981826364 alpha=2.436886302035969 (26.0s)
+09:21:20   sim_s1.0_seed12345_methods: threshold_binarize_no_coherence thr=3.0 events=658691 recall=1.000 precision=0.639 n_av=2025 mean_size=325.28 tau=1.4285894193307473 alpha=2.5947231593336086 (28.8s)
+09:21:28   sim_s0.9_seed12345_methods: threshold_binarize_no_coherence thr=3.0 events=327619 recall=1.000 precision=0.257 n_av=60794 mean_size=5.39 tau=1.6922297937489421 alpha=4.508235315296609 (44.9s)
+09:21:28   sim_s1.0_seed999_methods: threshold_binarize_no_coherence thr=3.0 events=754741 recall=1.000 precision=0.656 n_av=2076 mean_size=363.56 tau=1.4466039787804255 alpha=2.070216785807212 (28.3s)
+09:21:54   sim_s1.0_seed12345_methods: threshold_binarize_no_coherence thr=2.5 events=705620 recall=1.000 precision=0.596 n_av=3764 mean_size=187.47 tau=1.4292074880671084 alpha=2.2921536438800367 (33.5s)
+09:22:02   sim_s1.0_seed12345_methods: peak_detection_find_peaks thr=4.0 events=48914 recall=0.623 precision=0.972 n_av=2809 mean_size=17.41 tau=1.5624069283420476 alpha=1.7620862541661428 (8.1s)
+09:22:04   sim_s1.0_seed777_methods: threshold_binarize_no_coherence thr=2.5 events=808686 recall=1.000 precision=0.612 n_av=3052 mean_size=264.97 tau=1.477605577399685 alpha=2.6338766652280086 (44.1s)
+09:22:05   sim_s1.0_seed999_methods: threshold_binarize_no_coherence thr=2.5 events=809576 recall=1.000 precision=0.612 n_av=3032 mean_size=267.01 tau=1.4681531540599224 alpha=2.5997965537985976 (36.7s)
+09:22:11   sim_s1.0_seed12345_methods: peak_detection_find_peaks thr=3.0 events=48984 recall=0.624 precision=0.971 n_av=2824 mean_size=17.35 tau=1.5651257362704813 alpha=1.7655405602112206 (8.1s)
+09:22:13   sim_s1.0_seed777_methods: peak_detection_find_peaks thr=4.0 events=56802 recall=0.623 precision=0.972 n_av=2972 mean_size=19.11 tau=1.5543225077437888 alpha=1.757723656764078 (8.6s)
+09:22:17   sim_s1.0_seed999_methods: peak_detection_find_peaks thr=4.0 events=57010 recall=0.619 precision=0.970 n_av=2965 mean_size=19.23 tau=1.546051336627437 alpha=1.7440075026541866 (11.5s)
+09:22:22   sim_s1.0_seed12345_methods: peak_detection_find_peaks thr=2.5 events=49138 recall=0.624 precision=0.968 n_av=2942 mean_size=16.70 tau=1.4854814103517622 alpha=1.7906152572487029 (10.7s)
+09:22:26   sim_s1.0_seed777_methods: peak_detection_find_peaks thr=3.0 events=57030 recall=0.625 precision=0.972 n_av=2985 mean_size=19.11 tau=1.5577750478318761 alpha=1.7619882636575477 (11.8s)
+09:22:29   sim_s1.0_seed12345_methods: matched filter build (6.8s) ||template||=15.98
+09:22:29   sim_s1.0_seed999_methods: peak_detection_find_peaks thr=3.0 events=57252 recall=0.621 precision=0.970 n_av=2976 mean_size=19.24 tau=1.5482687309008125 alpha=1.7462687232555594 (10.6s)
+09:22:35   sim_s1.0_seed12345_methods: MF output SD(empirical) median=50.59 SD(MAD noise) median=17.57 MF at true spikes median=642.4
+09:22:36   sim_s1.0_seed777_methods: peak_detection_find_peaks thr=2.5 events=57122 recall=0.625 precision=0.970 n_av=3051 mean_size=18.72 tau=1.5685424655111047 alpha=1.7269500025172466 (9.2s)
+09:22:40   sim_s1.0_seed999_methods: peak_detection_find_peaks thr=2.5 events=57303 recall=0.621 precision=0.969 n_av=3014 mean_size=19.01 tau=1.5550318359940642 alpha=1.7549966564392483 (10.7s)
+09:22:41   sim_s1.0_seed777_methods: matched filter build (4.9s) ||template||=15.98
+09:22:45   sim_s1.0_seed777_methods: MF output SD(empirical) median=51.18 SD(MAD noise) median=16.96 MF at true spikes median=609.6
+09:22:46   sim_s1.0_seed12345_methods: matched_filter_empirical_sd thr=4.0 events=39450 recall=0.476 precision=0.931 n_av=2690 mean_size=14.67 tau=1.4774157104385628 alpha=1.636764378664366 (10.5s)
+09:22:46   sim_s1.0_seed999_methods: matched filter build (5.7s) ||template||=15.98
+09:22:48   sim_s1.0_seed999_methods: MF output SD(empirical) median=51.24 SD(MAD noise) median=16.78 MF at true spikes median=604.5
+09:22:55   sim_s1.0_seed12345_methods: matched_filter_empirical_sd thr=3.0 events=40276 recall=0.483 precision=0.932 n_av=2688 mean_size=14.98 tau=1.4784030277634896 alpha=1.6355166369661498 (8.7s)
+09:22:55   sim_s1.0_seed777_methods: matched_filter_empirical_sd thr=4.0 events=44209 recall=0.461 precision=0.926 n_av=2844 mean_size=15.54 tau=1.4626286614042248 alpha=1.6287132974634633 (9.1s)
+09:22:57   sim_s1.0_seed999_methods: matched_filter_empirical_sd thr=4.0 events=44390 recall=0.461 precision=0.924 n_av=2987 mean_size=14.86 tau=1.4749009208964032 alpha=1.630052244532848 (8.5s)
+09:23:04   sim_s1.0_seed12345_methods: matched_filter_empirical_sd thr=2.5 events=40305 recall=0.484 precision=0.932 n_av=2704 mean_size=14.91 tau=1.4815133479901559 alpha=1.6393452594601086 (8.6s)
+09:23:05   sim_s1.0_seed777_methods: matched_filter_empirical_sd thr=3.0 events=46184 recall=0.476 precision=0.929 n_av=2817 mean_size=16.39 tau=1.4581159294472679 alpha=1.613913012767235 (8.9s)
+09:23:05   sim_s1.0_seed999_methods: matched_filter_empirical_sd thr=3.0 events=46650 recall=0.478 precision=0.927 n_av=2942 mean_size=15.86 tau=1.4616483250420422 alpha=1.6192763604917608 (7.4s)
+09:23:13   sim_s1.0_seed12345_methods: matched_filter_mad_sd_DIAGNOSTIC thr=4.0 events=40846 recall=0.484 precision=0.920 n_av=2974 mean_size=13.73 tau=1.5212736635423252 alpha=1.688497991352216 (8.4s)
+09:23:13   sim_s1.0_seed999_methods: matched_filter_empirical_sd thr=2.5 events=46758 recall=0.478 precision=0.927 n_av=2948 mean_size=15.86 tau=1.4636610805899537 alpha=2.878036638492168 (8.1s)
+09:23:14   sim_s1.0_seed777_methods: matched_filter_empirical_sd thr=2.5 events=46306 recall=0.477 precision=0.928 n_av=2840 mean_size=16.30 tau=1.4617216931968877 alpha=1.6181005024191382 (9.1s)
+09:23:20   sim_s1.0_seed999_methods: matched_filter_mad_sd_DIAGNOSTIC thr=4.0 events=47210 recall=0.478 precision=0.919 n_av=3213 mean_size=14.69 tau=1.5039689412040234 alpha=1.670473939809807 (6.6s)
+09:23:23   sim_s1.0_seed777_methods: matched_filter_mad_sd_DIAGNOSTIC thr=4.0 events=46827 recall=0.477 precision=0.918 n_av=3107 mean_size=15.07 tau=1.5008691824485678 alpha=1.665438618305388 (8.9s)
+09:23:23   sim_s1.0_seed12345_methods: matched_filter_mad_sd_DIAGNOSTIC thr=3.0 events=53488 recall=0.484 precision=0.703 n_av=14896 mean_size=3.59 tau=1.50215109786418 alpha=1.8479753182402505 (10.1s)
+09:23:28   sim_s1.0_seed999_methods: matched_filter_mad_sd_DIAGNOSTIC thr=3.0 events=57764 recall=0.478 precision=0.751 n_av=13189 mean_size=4.38 tau=1.5108778119528485 alpha=1.807420411926735 (7.5s)
+09:23:31   sim_s0.9_seed12345_methods: threshold_binarize_no_coherence thr=2.5 events=948578 recall=1.000 precision=0.089 n_av=136594 mean_size=6.94 tau=1.9218005784691208 alpha=3.6705969488497643 (123.3s)
+09:23:36   sim_s1.0_seed777_methods: matched_filter_mad_sd_DIAGNOSTIC thr=3.0 events=57215 recall=0.477 precision=0.752 n_av=12879 mean_size=4.44 tau=1.472876797655405 alpha=1.7752144448292497 (11.7s)
+09:23:38   sim_s0.9_seed12345_methods: peak_detection_find_peaks thr=4.0 events=15671 recall=0.906 precision=0.939 n_av=3244 mean_size=4.83 tau=1.773123927963119 alpha=2.113539545484226 (6.1s)
+09:23:43   sim_s1.0_seed12345_methods: matched_filter_mad_sd_DIAGNOSTIC thr=2.5 events=106638 recall=0.484 precision=0.353 n_av=60026 mean_size=1.78 tau=3.1166429788845864 alpha=3.5251344768715644 (19.6s)
+09:23:43 DONE sim_s1.0_seed12345_methods (237s)
+09:23:43 START sim_s0.9_seed999_methods lam=0.002168
+09:23:43 DONE sigma=1.0 seed=12345 method=truth thr=None tau=1.4558369461062037 alpha=1.756126817641872 (40s)
+09:23:43 DONE sigma=1.0 seed=12345 method=threshold_binarize_no_coherence thr=4.0 tau=1.4307310566183218 alpha=2.4862292659032335 (64s)
+09:23:43 DONE sigma=1.0 seed=12345 method=threshold_binarize_no_coherence thr=3.0 tau=1.4285894193307473 alpha=2.5947231593336086 (94s)
+09:23:43 DONE sigma=1.0 seed=12345 method=threshold_binarize_no_coherence thr=2.5 tau=1.4292074880671084 alpha=2.2921536438800367 (127s)
+09:23:43 DONE sigma=1.0 seed=12345 method=peak_detection_find_peaks thr=4.0 tau=1.5624069283420476 alpha=1.7620862541661428 (136s)
+09:23:43 DONE sigma=1.0 seed=12345 method=peak_detection_find_peaks thr=3.0 tau=1.5651257362704813 alpha=1.7655405602112206 (144s)
+09:23:43 DONE sigma=1.0 seed=12345 method=peak_detection_find_peaks thr=2.5 tau=1.4854814103517622 alpha=1.7906152572487029 (155s)
+09:23:43 DONE sigma=1.0 seed=12345 method=matched_filter_empirical_sd thr=4.0 tau=1.4774157104385628 alpha=1.636764378664366 (179s)
+09:23:43 DONE sigma=1.0 seed=12345 method=matched_filter_empirical_sd thr=3.0 tau=1.4784030277634896 alpha=1.6355166369661498 (188s)
+09:23:43 DONE sigma=1.0 seed=12345 method=matched_filter_empirical_sd thr=2.5 tau=1.4815133479901559 alpha=1.6393452594601086 (197s)
+09:23:43 DONE sigma=1.0 seed=12345 method=matched_filter_mad_sd_DIAGNOSTIC thr=4.0 tau=1.5212736635423252 alpha=1.688497991352216 (206s)
+09:23:43 DONE sigma=1.0 seed=12345 method=matched_filter_mad_sd_DIAGNOSTIC thr=3.0 tau=1.50215109786418 alpha=1.8479753182402505 (217s)
+09:23:43 DONE sigma=1.0 seed=12345 method=matched_filter_mad_sd_DIAGNOSTIC thr=2.5 tau=3.1166429788845864 alpha=3.5251344768715644 (237s)
+09:23:44   sim_s0.9_seed999_methods: sim done (0.3s) true_spikes(raster)=19587 raw=19969 rate=0.0218/ms cap_hits=0 true_mean_size_counts=10.04 true_mean_size_raster=9.92 true_n_av=1974
+09:23:47   sim_s1.0_seed999_methods: matched_filter_mad_sd_DIAGNOSTIC thr=2.5 events=104308 recall=0.478 precision=0.416 n_av=53367 mean_size=1.95 tau=3.084483961547815 alpha=3.4809797492164027 (18.7s)
+09:23:47 DONE sim_s1.0_seed999_methods (240s)
+09:23:47 START sim_s0.9_seed777_methods lam=0.002168
+09:23:47 DONE sigma=1.0 seed=999 method=truth thr=None tau=1.44164888666359 alpha=1.681295100282414 (45s)
+09:23:47 DONE sigma=1.0 seed=999 method=threshold_binarize_no_coherence thr=4.0 tau=1.452863497350298 alpha=2.0622609365658917 (73s)
+09:23:47 DONE sigma=1.0 seed=999 method=threshold_binarize_no_coherence thr=3.0 tau=1.4466039787804255 alpha=2.070216785807212 (101s)
+09:23:47 DONE sigma=1.0 seed=999 method=threshold_binarize_no_coherence thr=2.5 tau=1.4681531540599224 alpha=2.5997965537985976 (138s)
+09:23:47 DONE sigma=1.0 seed=999 method=peak_detection_find_peaks thr=4.0 tau=1.546051336627437 alpha=1.7440075026541866 (150s)
+09:23:47 DONE sigma=1.0 seed=999 method=peak_detection_find_peaks thr=3.0 tau=1.5482687309008125 alpha=1.7462687232555594 (162s)
+09:23:47 DONE sigma=1.0 seed=999 method=peak_detection_find_peaks thr=2.5 tau=1.5550318359940642 alpha=1.7549966564392483 (173s)
+09:23:47 DONE sigma=1.0 seed=999 method=matched_filter_empirical_sd thr=4.0 tau=1.4749009208964032 alpha=1.630052244532848 (190s)
+09:23:47 DONE sigma=1.0 seed=999 method=matched_filter_empirical_sd thr=3.0 tau=1.4616483250420422 alpha=1.6192763604917608 (198s)
+09:23:47 DONE sigma=1.0 seed=999 method=matched_filter_empirical_sd thr=2.5 tau=1.4636610805899537 alpha=2.878036638492168 (206s)
+09:23:47 DONE sigma=1.0 seed=999 method=matched_filter_mad_sd_DIAGNOSTIC thr=4.0 tau=1.5039689412040234 alpha=1.670473939809807 (213s)
+09:23:47 DONE sigma=1.0 seed=999 method=matched_filter_mad_sd_DIAGNOSTIC thr=3.0 tau=1.5108778119528485 alpha=1.807420411926735 (221s)
+09:23:47 DONE sigma=1.0 seed=999 method=matched_filter_mad_sd_DIAGNOSTIC thr=2.5 tau=3.084483961547815 alpha=3.4809797492164027 (240s)
+09:23:47   sim_s0.9_seed777_methods: sim done (0.2s) true_spikes(raster)=20605 raw=21000 rate=0.0229/ms cap_hits=0 true_mean_size_counts=10.69 true_mean_size_raster=10.60 true_n_av=1944
+09:23:49   sim_s0.9_seed999_methods: synthesis done (4.8s)
+09:23:50   sim_s0.9_seed12345_methods: peak_detection_find_peaks thr=3.0 events=49870 recall=0.906 precision=0.297 n_av=34704 mean_size=1.44 tau=2.1123400343780294 alpha=3.887617055542994 (11.6s)
+09:23:54   sim_s0.9_seed777_methods: synthesis done (6.9s)
+09:24:11   sim_s1.0_seed777_methods: matched_filter_mad_sd_DIAGNOSTIC thr=2.5 events=103550 recall=0.477 precision=0.416 n_av=53001 mean_size=1.95 tau=3.097352398550952 alpha=3.495647439561016 (34.9s)
+09:24:11 DONE sim_s1.0_seed777_methods (264s)
+09:24:11 START sim_s1.1_seed12345_methods lam=0.002168
+09:24:11 DONE sigma=1.0 seed=777 method=truth thr=None tau=1.4383237917870624 alpha=1.6855620782508554 (41s)
+09:24:11 DONE sigma=1.0 seed=777 method=threshold_binarize_no_coherence thr=4.0 tau=1.4430736928565273 alpha=2.327293526006362 (67s)
+09:24:11 DONE sigma=1.0 seed=777 method=threshold_binarize_no_coherence thr=3.0 tau=1.4317167981826364 alpha=2.436886302035969 (93s)
+09:24:11 DONE sigma=1.0 seed=777 method=threshold_binarize_no_coherence thr=2.5 tau=1.477605577399685 alpha=2.6338766652280086 (137s)
+09:24:11 DONE sigma=1.0 seed=777 method=peak_detection_find_peaks thr=4.0 tau=1.5543225077437888 alpha=1.757723656764078 (146s)
+09:24:11 DONE sigma=1.0 seed=777 method=peak_detection_find_peaks thr=3.0 tau=1.5577750478318761 alpha=1.7619882636575477 (159s)
+09:24:11 DONE sigma=1.0 seed=777 method=peak_detection_find_peaks thr=2.5 tau=1.5685424655111047 alpha=1.7269500025172466 (169s)
+09:24:11 DONE sigma=1.0 seed=777 method=matched_filter_empirical_sd thr=4.0 tau=1.4626286614042248 alpha=1.6287132974634633 (188s)
+09:24:11 DONE sigma=1.0 seed=777 method=matched_filter_empirical_sd thr=3.0 tau=1.4581159294472679 alpha=1.613913012767235 (198s)
+09:24:11 DONE sigma=1.0 seed=777 method=matched_filter_empirical_sd thr=2.5 tau=1.4617216931968877 alpha=1.6181005024191382 (207s)
+09:24:11 DONE sigma=1.0 seed=777 method=matched_filter_mad_sd_DIAGNOSTIC thr=4.0 tau=1.5008691824485678 alpha=1.665438618305388 (217s)
+09:24:11 DONE sigma=1.0 seed=777 method=matched_filter_mad_sd_DIAGNOSTIC thr=3.0 tau=1.472876797655405 alpha=1.7752144448292497 (229s)
+09:24:11 DONE sigma=1.0 seed=777 method=matched_filter_mad_sd_DIAGNOSTIC thr=2.5 tau=3.097352398550952 alpha=3.495647439561016 (264s)
+09:24:11   sim_s0.9_seed999_methods: MNE filter done (22.4s) mne=1.13.2
+09:24:11   sim_s1.1_seed12345_methods: sim done (0.5s) true_spikes(raster)=490221 raw=701886 rate=0.5447/ms cap_hits=325 true_mean_size_counts=366.71 true_mean_size_raster=263.84 true_n_av=1858
+09:24:11   sim_s0.9_seed999_methods: segment merge loss 0.238 (14935 segs / 19587 spikes) (0.2s)
+09:24:11   sim_s0.9_seed999_methods: Z at true spikes median=11.01 p10=9.49 p90=20.93 frac>4=1.000
+09:24:12   sim_s0.9_seed777_methods: MNE filter done (18.0s) mne=1.13.2
+09:24:12   sim_s0.9_seed777_methods: segment merge loss 0.223 (16017 segs / 20605 spikes) (0.2s)
+09:24:12   sim_s0.9_seed777_methods: Z at true spikes median=10.91 p10=9.46 p90=20.40 frac>4=1.000
+09:24:16   sim_s1.1_seed12345_methods: synthesis done (4.0s)
+09:24:19   sim_s0.9_seed777_methods: TRUTH events=20605 recall=1.000 precision=1.000 n_av=1944 mean_size=10.60 tau=1.6139626475848614 alpha=2.7086427398248043 (6.4s)
+09:24:20   sim_s0.9_seed999_methods: TRUTH events=19587 recall=1.000 precision=1.000 n_av=1974 mean_size=9.92 tau=1.5848093580111415 alpha=2.8432197824651833 (8.9s)
+09:24:25   sim_s1.1_seed12345_methods: MNE filter done (9.0s) mne=1.13.2
+09:24:25   sim_s1.1_seed12345_methods: segment merge loss 0.883 (57271 segs / 490221 spikes) (0.3s)
+09:24:25   sim_s1.1_seed12345_methods: Z at true spikes median=10.57 p10=3.98 p90=15.75 frac>4=0.899
+09:24:34   sim_s0.9_seed777_methods: threshold_binarize_no_coherence thr=4.0 events=206688 recall=1.000 precision=0.467 n_av=2724 mean_size=75.88 tau=1.6587817807519794 alpha=3.982587622176 (15.2s)
+09:24:39   sim_s0.9_seed999_methods: threshold_binarize_no_coherence thr=4.0 events=194984 recall=1.000 precision=0.468 n_av=2787 mean_size=69.96 tau=1.7265993274812426 alpha=4.233867492066421 (18.9s)
+09:24:41   sim_s1.1_seed12345_methods: TRUTH events=490221 recall=1.000 precision=1.000 n_av=1858 mean_size=263.84 tau=1.281691921019428 alpha=1.3132641196052843 (15.8s)
+09:24:46   sim_s0.9_seed12345_methods: peak_detection_find_peaks thr=2.5 events=199561 recall=0.906 precision=0.074 n_av=136325 mean_size=1.46 tau=3.7637410924429093 alpha=4.373290411243775 (54.7s)
+09:24:51   sim_s0.9_seed12345_methods: matched filter build (4.1s) ||template||=15.98
+09:24:52   sim_s0.9_seed12345_methods: MF output SD(empirical) median=35.44 SD(MAD noise) median=28.70 MF at true spikes median=468.8
+09:25:00   sim_s0.9_seed12345_methods: matched_filter_empirical_sd thr=4.0 events=14723 recall=0.853 precision=0.941 n_av=2478 mean_size=5.94 tau=1.645430380859771 alpha=1.797234762500378 (7.0s)
+09:25:07   sim_s0.9_seed12345_methods: matched_filter_empirical_sd thr=3.0 events=17705 recall=0.853 precision=0.783 n_av=5129 mean_size=3.45 tau=1.9821616695930167 alpha=2.3749726857702385 (6.2s)
+09:25:09   sim_s1.1_seed12345_methods: threshold_binarize_no_coherence thr=4.0 events=1042516 recall=0.919 precision=0.918 n_av=636 mean_size=1639.18 tau=1.0500336829776207 alpha=1.0500336829776207 (28.1s)
+09:25:16   sim_s0.9_seed12345_methods: matched_filter_empirical_sd thr=2.5 events=38014 recall=0.853 precision=0.370 n_av=24126 mean_size=1.58 tau=1.9615404237171712 alpha=3.64209243289696 (9.0s)
+09:25:20   sim_s0.9_seed12345_methods: matched_filter_mad_sd_DIAGNOSTIC thr=4.0 events=15779 recall=0.853 precision=0.878 n_av=3326 mean_size=4.74 tau=1.9687294268312852 alpha=2.019461487663261 (3.9s)
+09:25:21   sim_s0.9_seed777_methods: threshold_binarize_no_coherence thr=3.0 events=337773 recall=1.000 precision=0.286 n_av=53804 mean_size=6.28 tau=1.636756357375584 alpha=4.325022299580677 (46.5s)
+09:25:28   sim_s0.9_seed999_methods: threshold_binarize_no_coherence thr=3.0 events=326308 recall=1.000 precision=0.280 n_av=54830 mean_size=5.95 tau=1.687742860387869 alpha=4.524254057905617 (48.5s)
+09:25:30   sim_s1.1_seed12345_methods: threshold_binarize_no_coherence thr=3.0 events=1192711 recall=0.942 precision=0.872 n_av=607 mean_size=1964.93 tau=1.0500336829776207 alpha=1.0680362935266927 (20.9s)
+09:25:32   sim_s0.9_seed12345_methods: matched_filter_mad_sd_DIAGNOSTIC thr=3.0 events=45240 recall=0.853 precision=0.306 n_av=30647 mean_size=1.48 tau=1.812531002631421 alpha=3.773755389465795 (11.7s)
+09:25:51   sim_s1.1_seed12345_methods: threshold_binarize_no_coherence thr=2.5 events=1288243 recall=0.959 precision=0.842 n_av=1250 mean_size=1030.59 tau=1.094086761172557 alpha=1.1848056807155962 (20.9s)
+09:26:00   sim_s1.1_seed12345_methods: peak_detection_find_peaks thr=4.0 events=61702 recall=0.389 precision=0.999 n_av=1969 mean_size=31.34 tau=1.3215197875306763 alpha=1.525389444422299 (7.9s)
+09:26:08   sim_s1.1_seed12345_methods: peak_detection_find_peaks thr=3.0 events=64997 recall=0.396 precision=0.990 n_av=1941 mean_size=33.49 tau=1.2904720926223125 alpha=1.4689540445100817 (7.8s)
+09:26:10   sim_s0.9_seed12345_methods: matched_filter_mad_sd_DIAGNOSTIC thr=2.5 events=140389 recall=0.853 precision=0.099 n_av=102521 mean_size=1.37 tau=2.1572247619316984 alpha=3.3544827514105684 (36.9s)
+09:26:10 DONE sim_s0.9_seed12345_methods (383s)
+09:26:10 START sim_s1.1_seed999_methods lam=0.002168
+09:26:10 DONE sigma=0.9 seed=12345 method=truth thr=None tau=1.8718918864290968 alpha=2.8124186293436573 (38s)
+09:26:10 DONE sigma=0.9 seed=12345 method=threshold_binarize_no_coherence thr=4.0 tau=1.7107074830434263 alpha=4.169902415845647 (56s)
+09:26:10 DONE sigma=0.9 seed=12345 method=threshold_binarize_no_coherence thr=3.0 tau=1.6922297937489421 alpha=4.508235315296609 (101s)
+09:26:10 DONE sigma=0.9 seed=12345 method=threshold_binarize_no_coherence thr=2.5 tau=1.9218005784691208 alpha=3.6705969488497643 (224s)
+09:26:10 DONE sigma=0.9 seed=12345 method=peak_detection_find_peaks thr=4.0 tau=1.773123927963119 alpha=2.113539545484226 (231s)
+09:26:10 DONE sigma=0.9 seed=12345 method=peak_detection_find_peaks thr=3.0 tau=2.1123400343780294 alpha=3.887617055542994 (243s)
+09:26:10 DONE sigma=0.9 seed=12345 method=peak_detection_find_peaks thr=2.5 tau=3.7637410924429093 alpha=4.373290411243775 (300s)
+09:26:10 DONE sigma=0.9 seed=12345 method=matched_filter_empirical_sd thr=4.0 tau=1.645430380859771 alpha=1.797234762500378 (313s)
+09:26:10 DONE sigma=0.9 seed=12345 method=matched_filter_empirical_sd thr=3.0 tau=1.9821616695930167 alpha=2.3749726857702385 (320s)
+09:26:10 DONE sigma=0.9 seed=12345 method=matched_filter_empirical_sd thr=2.5 tau=1.9615404237171712 alpha=3.64209243289696 (329s)
+09:26:10 DONE sigma=0.9 seed=12345 method=matched_filter_mad_sd_DIAGNOSTIC thr=4.0 tau=1.9687294268312852 alpha=2.019461487663261 (333s)
+09:26:10 DONE sigma=0.9 seed=12345 method=matched_filter_mad_sd_DIAGNOSTIC thr=3.0 tau=1.812531002631421 alpha=3.773755389465795 (346s)
+09:26:10 DONE sigma=0.9 seed=12345 method=matched_filter_mad_sd_DIAGNOSTIC thr=2.5 tau=2.1572247619316984 alpha=3.3544827514105684 (383s)
+09:26:10   sim_s1.1_seed999_methods: sim done (0.4s) true_spikes(raster)=543138 raw=775465 rate=0.6035/ms cap_hits=360 true_mean_size_counts=389.88 true_mean_size_raster=280.11 true_n_av=1939
+09:26:16   sim_s1.1_seed12345_methods: peak_detection_find_peaks thr=2.5 events=70774 recall=0.407 precision=0.987 n_av=2816 mean_size=25.13 tau=1.4194748978257228 alpha=1.6141281736498747 (7.5s)
+09:26:19   sim_s1.1_seed999_methods: synthesis done (8.5s)
+09:26:20   sim_s1.1_seed12345_methods: matched filter build (3.6s) ||template||=15.98
+09:26:27   sim_s1.1_seed12345_methods: MF output SD(empirical) median=55.09 SD(MAD noise) median=9.91 MF at true spikes median=570.3
+09:26:33   sim_s1.1_seed12345_methods: matched_filter_empirical_sd thr=4.0 events=47358 recall=0.297 precision=0.994 n_av=1787 mean_size=26.50 tau=1.3310995269891222 alpha=1.5591489828054033 (5.1s)
+09:26:36   sim_s1.1_seed999_methods: MNE filter done (17.4s) mne=1.13.2
+09:26:37   sim_s1.1_seed999_methods: segment merge loss 0.886 (61981 segs / 543138 spikes) (0.3s)
+09:26:37   sim_s1.1_seed999_methods: Z at true spikes median=10.10 p10=3.83 p90=14.93 frac>4=0.893
+09:26:40   sim_s1.1_seed12345_methods: matched_filter_empirical_sd thr=3.0 events=51537 recall=0.310 precision=0.989 n_av=2318 mean_size=22.23 tau=1.388779103034352 alpha=1.6188445477870725 (7.0s)
+09:26:47   sim_s1.1_seed12345_methods: matched_filter_empirical_sd thr=2.5 events=52638 recall=0.311 precision=0.976 n_av=2341 mean_size=22.49 tau=1.3781699837511063 alpha=3.8617173021893234 (6.5s)
+09:26:49   sim_s1.1_seed999_methods: TRUTH events=543138 recall=1.000 precision=1.000 n_av=1939 mean_size=280.11 tau=1.270581722237705 alpha=1.3100795407980985 (12.6s)
+09:26:54   sim_s1.1_seed12345_methods: matched_filter_mad_sd_DIAGNOSTIC thr=4.0 events=69479 recall=0.344 precision=0.971 n_av=3750 mean_size=18.53 tau=1.3930897116878518 alpha=3.4980808999556925 (7.2s)
+09:27:02   sim_s1.1_seed12345_methods: matched_filter_mad_sd_DIAGNOSTIC thr=3.0 events=69784 recall=0.344 precision=0.967 n_av=3850 mean_size=18.13 tau=1.4013267444730553 alpha=3.4980808999556925 (7.6s)
+09:27:10   sim_s1.1_seed999_methods: threshold_binarize_no_coherence thr=4.0 events=1123405 recall=0.914 precision=0.927 n_av=662 mean_size=1696.99 tau=1.0500336829776207 alpha=1.3079381962199155 (20.1s)
+09:27:10   sim_s1.1_seed12345_methods: matched_filter_mad_sd_DIAGNOSTIC thr=2.5 events=71241 recall=0.344 precision=0.947 n_av=5086 mean_size=14.01 tau=1.5713348188156004 alpha=3.515666056402491 (7.7s)
+09:27:10 DONE sim_s1.1_seed12345_methods (179s)
+09:27:10 START sim_s1.1_seed777_methods lam=0.002168
+09:27:10 DONE sigma=1.1 seed=12345 method=truth thr=None tau=1.281691921019428 alpha=1.3132641196052843 (30s)
+09:27:10 DONE sigma=1.1 seed=12345 method=threshold_binarize_no_coherence thr=4.0 tau=1.0500336829776207 alpha=1.0500336829776207 (58s)
+09:27:10 DONE sigma=1.1 seed=12345 method=threshold_binarize_no_coherence thr=3.0 tau=1.0500336829776207 alpha=1.0680362935266927 (79s)
+09:27:10 DONE sigma=1.1 seed=12345 method=threshold_binarize_no_coherence thr=2.5 tau=1.094086761172557 alpha=1.1848056807155962 (101s)
+09:27:10 DONE sigma=1.1 seed=12345 method=peak_detection_find_peaks thr=4.0 tau=1.3215197875306763 alpha=1.525389444422299 (109s)
+09:27:10 DONE sigma=1.1 seed=12345 method=peak_detection_find_peaks thr=3.0 tau=1.2904720926223125 alpha=1.4689540445100817 (117s)
+09:27:10 DONE sigma=1.1 seed=12345 method=peak_detection_find_peaks thr=2.5 tau=1.4194748978257228 alpha=1.6141281736498747 (125s)
+09:27:10 DONE sigma=1.1 seed=12345 method=matched_filter_empirical_sd thr=4.0 tau=1.3310995269891222 alpha=1.5591489828054033 (142s)
+09:27:10 DONE sigma=1.1 seed=12345 method=matched_filter_empirical_sd thr=3.0 tau=1.388779103034352 alpha=1.6188445477870725 (149s)
+09:27:10 DONE sigma=1.1 seed=12345 method=matched_filter_empirical_sd thr=2.5 tau=1.3781699837511063 alpha=3.8617173021893234 (156s)
+09:27:10 DONE sigma=1.1 seed=12345 method=matched_filter_mad_sd_DIAGNOSTIC thr=4.0 tau=1.3930897116878518 alpha=3.4980808999556925 (163s)
+09:27:10 DONE sigma=1.1 seed=12345 method=matched_filter_mad_sd_DIAGNOSTIC thr=3.0 tau=1.4013267444730553 alpha=3.4980808999556925 (171s)
+09:27:10 DONE sigma=1.1 seed=12345 method=matched_filter_mad_sd_DIAGNOSTIC thr=2.5 tau=1.5713348188156004 alpha=3.515666056402491 (179s)
+09:27:11   sim_s1.1_seed777_methods: sim done (0.4s) true_spikes(raster)=524226 raw=744544 rate=0.5825/ms cap_hits=347 true_mean_size_counts=378.90 true_mean_size_raster=274.18 true_n_av=1912
+09:27:18   sim_s1.1_seed777_methods: synthesis done (7.3s)
+09:27:22   sim_s0.9_seed777_methods: threshold_binarize_no_coherence thr=2.5 events=899840 recall=1.000 precision=0.108 n_av=137088 mean_size=6.56 tau=1.801746590328639 alpha=4.991698181322782 (120.4s)
+09:27:28   sim_s0.9_seed777_methods: peak_detection_find_peaks thr=4.0 events=17723 recall=0.905 precision=0.953 n_av=3163 mean_size=5.60 tau=1.7667592426552552 alpha=1.9963412229760547 (5.6s)
+09:27:37   sim_s1.1_seed777_methods: MNE filter done (18.4s) mne=1.13.2
+09:27:37   sim_s1.1_seed777_methods: segment merge loss 0.885 (60217 segs / 524226 spikes) (0.3s)
+09:27:37   sim_s1.1_seed777_methods: Z at true spikes median=10.24 p10=3.96 p90=15.16 frac>4=0.899
+09:27:41   sim_s0.9_seed777_methods: peak_detection_find_peaks thr=3.0 events=47036 recall=0.905 precision=0.362 n_av=30357 mean_size=1.55 tau=1.8228885537423762 alpha=3.7596670677078334 (12.1s)
+09:27:42   sim_s1.1_seed999_methods: threshold_binarize_no_coherence thr=3.0 events=1297392 recall=0.941 precision=0.879 n_av=614 mean_size=2113.02 tau=1.0500336829776207 alpha=1.0500336829776207 (32.4s)
+09:27:48   sim_s0.9_seed999_methods: threshold_binarize_no_coherence thr=2.5 events=898732 recall=1.000 precision=0.102 n_av=136547 mean_size=6.58 tau=1.8939284113942032 alpha=5.113444686910033 (139.7s)
+09:27:52   sim_s1.1_seed777_methods: TRUTH events=524226 recall=1.000 precision=1.000 n_av=1912 mean_size=274.18 tau=1.2824185320954629 alpha=1.3390202420155453 (14.4s)
+09:27:56   sim_s0.9_seed999_methods: peak_detection_find_peaks thr=4.0 events=16542 recall=0.901 precision=0.955 n_av=3162 mean_size=5.23 tau=1.8164392752761125 alpha=2.057101744197711 (7.0s)
+09:28:08   sim_s0.9_seed999_methods: peak_detection_find_peaks thr=3.0 events=46613 recall=0.901 precision=0.342 n_av=31117 mean_size=1.50 tau=1.8598126204790528 alpha=3.830532404957681 (12.3s)
+09:28:13   sim_s1.1_seed777_methods: threshold_binarize_no_coherence thr=4.0 events=1100846 recall=0.919 precision=0.925 n_av=656 mean_size=1678.12 tau=1.0500336829776207 alpha=1.2082558639200107 (21.5s)
+09:28:14   sim_s1.1_seed999_methods: threshold_binarize_no_coherence thr=2.5 events=1398087 recall=0.954 precision=0.848 n_av=988 mean_size=1415.07 tau=1.0500336829776207 alpha=1.0500336829776207 (31.3s)
+09:28:21   sim_s1.1_seed999_methods: peak_detection_find_peaks thr=4.0 events=67142 recall=0.388 precision=0.999 n_av=2045 mean_size=32.83 tau=1.2945975828788012 alpha=1.4883420982107634 (7.2s)
+09:28:30   sim_s1.1_seed999_methods: peak_detection_find_peaks thr=3.0 events=71571 recall=0.398 precision=0.991 n_av=2098 mean_size=34.11 tau=1.278894085812248 alpha=1.45261721497565 (7.7s)
+09:28:33   sim_s0.9_seed777_methods: peak_detection_find_peaks thr=2.5 events=182477 recall=0.905 precision=0.093 n_av=126087 mean_size=1.45 tau=3.7864109154283727 alpha=4.360541555660699 (51.3s)
+09:28:35   sim_s0.9_seed777_methods: matched filter build (2.2s) ||template||=15.98
+09:28:36   sim_s1.1_seed999_methods: peak_detection_find_peaks thr=2.5 events=75153 recall=0.403 precision=0.986 n_av=2580 mean_size=29.13 tau=1.3644600956887705 alpha=1.5656696096993679 (6.6s)
+09:28:37   sim_s0.9_seed777_methods: MF output SD(empirical) median=36.07 SD(MAD noise) median=28.36 MF at true spikes median=461.3
+09:28:39   sim_s1.1_seed999_methods: matched filter build (2.6s) ||template||=15.98
+09:28:41   sim_s1.1_seed777_methods: threshold_binarize_no_coherence thr=3.0 events=1262956 recall=0.943 precision=0.878 n_av=603 mean_size=2094.45 tau=1.0500336829776207 alpha=1.0500336829776207 (27.2s)
+09:28:43   sim_s1.1_seed999_methods: MF output SD(empirical) median=55.14 SD(MAD noise) median=9.93 MF at true spikes median=544.6
+09:28:43   sim_s0.9_seed777_methods: matched_filter_empirical_sd thr=4.0 events=16777 recall=0.851 precision=0.945 n_av=2556 mean_size=6.56 tau=1.6740343222540797 alpha=3.285820206093733 (6.4s)
+09:28:50   sim_s0.9_seed777_methods: matched_filter_empirical_sd thr=3.0 events=18860 recall=0.851 precision=0.841 n_av=4373 mean_size=4.31 tau=1.6765586214725214 alpha=3.3138447832166364 (6.2s)
+09:28:50   sim_s1.1_seed999_methods: matched_filter_empirical_sd thr=4.0 events=52332 recall=0.299 precision=0.994 n_av=1913 mean_size=27.36 tau=1.2924292088349243 alpha=1.5125415419305845 (6.5s)
+09:28:57   sim_s1.1_seed999_methods: matched_filter_empirical_sd thr=3.0 events=56542 recall=0.311 precision=0.992 n_av=2486 mean_size=22.74 tau=1.3620942038640136 alpha=1.5905874279329764 (6.8s)
+09:28:59   sim_s0.9_seed777_methods: matched_filter_empirical_sd thr=2.5 events=34244 recall=0.851 precision=0.471 n_av=18902 mean_size=1.81 tau=1.7369636244194129 alpha=3.334773468753242 (8.8s)
+09:29:01   sim_s0.9_seed999_methods: peak_detection_find_peaks thr=2.5 events=184605 recall=0.901 precision=0.086 n_av=128203 mean_size=1.44 tau=2.065016775001526 alpha=4.384856030046379 (51.6s)
+09:29:04   sim_s0.9_seed999_methods: matched filter build (3.3s) ||template||=15.98
+09:29:04   sim_s1.1_seed999_methods: matched_filter_empirical_sd thr=2.5 events=58162 recall=0.313 precision=0.979 n_av=2531 mean_size=22.98 tau=1.3602167896373576 alpha=3.7961223935219173 (6.5s)
+09:29:04   sim_s0.9_seed777_methods: matched_filter_mad_sd_DIAGNOSTIC thr=4.0 events=17794 recall=0.851 precision=0.891 n_av=3375 mean_size=5.27 tau=1.675893803916884 alpha=3.3150345922128266 (4.7s)
+09:29:06   sim_s0.9_seed999_methods: MF output SD(empirical) median=36.02 SD(MAD noise) median=28.35 MF at true spikes median=466.1
+09:29:10   sim_s1.1_seed777_methods: threshold_binarize_no_coherence thr=2.5 events=1359344 recall=0.957 precision=0.848 n_av=1068 mean_size=1272.79 tau=1.0500336829776207 alpha=1.0500336829776207 (28.3s)
+09:29:12   sim_s0.9_seed999_methods: matched_filter_empirical_sd thr=4.0 events=15610 recall=0.842 precision=0.948 n_av=2560 mean_size=6.10 tau=1.6531265149967154 alpha=1.8105151092593963 (5.4s)
+09:29:13   sim_s1.1_seed999_methods: matched_filter_mad_sd_DIAGNOSTIC thr=4.0 events=75802 recall=0.344 precision=0.971 n_av=3968 mean_size=19.10 tau=1.3870275974686521 alpha=3.500560019981048 (7.8s)
+09:29:16   sim_s0.9_seed777_methods: matched_filter_mad_sd_DIAGNOSTIC thr=3.0 events=46831 recall=0.851 precision=0.339 n_av=30331 mean_size=1.54 tau=2.180402757414992 alpha=3.688635090526309 (11.2s)
+09:29:17   sim_s1.1_seed777_methods: peak_detection_find_peaks thr=4.0 events=65581 recall=0.390 precision=0.999 n_av=1965 mean_size=33.37 tau=1.2833368209346554 alpha=1.4634713979672969 (6.8s)
+09:29:18   sim_s0.9_seed999_methods: matched_filter_empirical_sd thr=3.0 events=17768 recall=0.842 precision=0.834 n_av=4485 mean_size=3.96 tau=1.7375910873712972 alpha=2.244490543485211 (6.0s)
+09:29:20   sim_s1.1_seed999_methods: matched_filter_mad_sd_DIAGNOSTIC thr=3.0 events=75979 recall=0.344 precision=0.969 n_av=4045 mean_size=18.78 tau=1.394418943093661 alpha=3.500560019981048 (7.1s)
+09:29:25   sim_s1.1_seed777_methods: peak_detection_find_peaks thr=3.0 events=69248 recall=0.398 precision=0.992 n_av=1983 mean_size=34.92 tau=1.2769838439919472 alpha=1.4568955013885894 (7.4s)
+09:29:26   sim_s0.9_seed999_methods: matched_filter_empirical_sd thr=2.5 events=33922 recall=0.842 precision=0.444 n_av=19734 mean_size=1.72 tau=1.8846265852190278 alpha=2.2676658165155867 (7.4s)
+09:29:30   sim_s1.1_seed999_methods: matched_filter_mad_sd_DIAGNOSTIC thr=2.5 events=76745 recall=0.344 precision=0.960 n_av=4672 mean_size=16.43 tau=1.4799584963251335 alpha=1.692930479380076 (9.2s)
+09:29:30 DONE sim_s1.1_seed999_methods (200s)
+09:29:30 DONE sigma=1.1 seed=999 method=truth thr=None tau=1.270581722237705 alpha=1.3100795407980985 (40s)
+09:29:30 DONE sigma=1.1 seed=999 method=threshold_binarize_no_coherence thr=4.0 tau=1.0500336829776207 alpha=1.3079381962199155 (60s)
+09:29:30 DONE sigma=1.1 seed=999 method=threshold_binarize_no_coherence thr=3.0 tau=1.0500336829776207 alpha=1.0500336829776207 (93s)
+09:29:30 DONE sigma=1.1 seed=999 method=threshold_binarize_no_coherence thr=2.5 tau=1.0500336829776207 alpha=1.0500336829776207 (124s)
+09:29:30 DONE sigma=1.1 seed=999 method=peak_detection_find_peaks thr=4.0 tau=1.2945975828788012 alpha=1.4883420982107634 (132s)
+09:29:30 DONE sigma=1.1 seed=999 method=peak_detection_find_peaks thr=3.0 tau=1.278894085812248 alpha=1.45261721497565 (140s)
+09:29:30 DONE sigma=1.1 seed=999 method=peak_detection_find_peaks thr=2.5 tau=1.3644600956887705 alpha=1.5656696096993679 (147s)
+09:29:30 DONE sigma=1.1 seed=999 method=matched_filter_empirical_sd thr=4.0 tau=1.2924292088349243 alpha=1.5125415419305845 (160s)
+09:29:30 DONE sigma=1.1 seed=999 method=matched_filter_empirical_sd thr=3.0 tau=1.3620942038640136 alpha=1.5905874279329764 (168s)
+09:29:30 DONE sigma=1.1 seed=999 method=matched_filter_empirical_sd thr=2.5 tau=1.3602167896373576 alpha=3.7961223935219173 (175s)
+09:29:30 DONE sigma=1.1 seed=999 method=matched_filter_mad_sd_DIAGNOSTIC thr=4.0 tau=1.3870275974686521 alpha=3.500560019981048 (183s)
+09:29:30 DONE sigma=1.1 seed=999 method=matched_filter_mad_sd_DIAGNOSTIC thr=3.0 tau=1.394418943093661 alpha=3.500560019981048 (191s)
+09:29:30 DONE sigma=1.1 seed=999 method=matched_filter_mad_sd_DIAGNOSTIC thr=2.5 tau=1.4799584963251335 alpha=1.692930479380076 (200s)
+09:29:32   sim_s0.9_seed999_methods: matched_filter_mad_sd_DIAGNOSTIC thr=4.0 events=16615 recall=0.842 precision=0.892 n_av=3402 mean_size=4.88 tau=1.8257905098707585 alpha=2.021901920771743 (5.6s)
+09:29:33   sim_s1.1_seed777_methods: peak_detection_find_peaks thr=2.5 events=73471 recall=0.405 precision=0.988 n_av=2619 mean_size=28.05 tau=1.3842399850852374 alpha=1.59391679689962 (7.4s)
+09:29:36   sim_s1.1_seed777_methods: matched filter build (2.9s) ||template||=15.98
+09:29:38   sim_s1.1_seed777_methods: MF output SD(empirical) median=55.19 SD(MAD noise) median=9.91 MF at true spikes median=553.1
+09:29:44   sim_s1.1_seed777_methods: matched_filter_empirical_sd thr=4.0 events=50425 recall=0.296 precision=0.994 n_av=1916 mean_size=26.32 tau=1.351563077103185 alpha=3.842507141626791 (5.9s)
+09:29:45   sim_s0.9_seed999_methods: matched_filter_mad_sd_DIAGNOSTIC thr=3.0 events=45946 recall=0.842 precision=0.322 n_av=30637 mean_size=1.50 tau=1.8981769677871505 alpha=3.7388755128159152 (12.1s)
+09:29:51   sim_s1.1_seed777_methods: matched_filter_empirical_sd thr=3.0 events=54532 recall=0.308 precision=0.992 n_av=2390 mean_size=22.82 tau=1.3745299741835055 alpha=1.6120536503085916 (6.5s)
+09:29:58   sim_s0.9_seed777_methods: matched_filter_mad_sd_DIAGNOSTIC thr=2.5 events=140109 recall=0.851 precision=0.113 n_av=101195 mean_size=1.38 tau=2.294718179267875 alpha=3.360515724961882 (41.2s)
+09:29:58 DONE sim_s0.9_seed777_methods (371s)
+09:29:58 DONE sigma=0.9 seed=777 method=truth thr=None tau=1.6139626475848614 alpha=2.7086427398248043 (32s)
+09:29:58 DONE sigma=0.9 seed=777 method=threshold_binarize_no_coherence thr=4.0 tau=1.6587817807519794 alpha=3.982587622176 (47s)
+09:29:58 DONE sigma=0.9 seed=777 method=threshold_binarize_no_coherence thr=3.0 tau=1.636756357375584 alpha=4.325022299580677 (94s)
+09:29:58 DONE sigma=0.9 seed=777 method=threshold_binarize_no_coherence thr=2.5 tau=1.801746590328639 alpha=4.991698181322782 (215s)
+09:29:58 DONE sigma=0.9 seed=777 method=peak_detection_find_peaks thr=4.0 tau=1.7667592426552552 alpha=1.9963412229760547 (221s)
+09:29:58 DONE sigma=0.9 seed=777 method=peak_detection_find_peaks thr=3.0 tau=1.8228885537423762 alpha=3.7596670677078334 (234s)
+09:29:58 DONE sigma=0.9 seed=777 method=peak_detection_find_peaks thr=2.5 tau=3.7864109154283727 alpha=4.360541555660699 (286s)
+09:29:58 DONE sigma=0.9 seed=777 method=matched_filter_empirical_sd thr=4.0 tau=1.6740343222540797 alpha=3.285820206093733 (297s)
+09:29:58 DONE sigma=0.9 seed=777 method=matched_filter_empirical_sd thr=3.0 tau=1.6765586214725214 alpha=3.3138447832166364 (303s)
+09:29:58 DONE sigma=0.9 seed=777 method=matched_filter_empirical_sd thr=2.5 tau=1.7369636244194129 alpha=3.334773468753242 (312s)
+09:29:58 DONE sigma=0.9 seed=777 method=matched_filter_mad_sd_DIAGNOSTIC thr=4.0 tau=1.675893803916884 alpha=3.3150345922128266 (318s)
+09:29:58 DONE sigma=0.9 seed=777 method=matched_filter_mad_sd_DIAGNOSTIC thr=3.0 tau=2.180402757414992 alpha=3.688635090526309 (329s)
+09:29:58 DONE sigma=0.9 seed=777 method=matched_filter_mad_sd_DIAGNOSTIC thr=2.5 tau=2.294718179267875 alpha=3.360515724961882 (371s)
+09:29:58   sim_s1.1_seed777_methods: matched_filter_empirical_sd thr=2.5 events=55810 recall=0.310 precision=0.980 n_av=2437 mean_size=22.90 tau=1.3636749278850377 alpha=1.59254601042336 (6.4s)
+09:30:05   sim_s1.1_seed777_methods: matched_filter_mad_sd_DIAGNOSTIC thr=4.0 events=72956 recall=0.341 precision=0.973 n_av=3925 mean_size=18.59 tau=1.4078150740049695 alpha=1.6034212485872827 (7.0s)
+09:30:12   sim_s1.1_seed777_methods: matched_filter_mad_sd_DIAGNOSTIC thr=3.0 events=73184 recall=0.341 precision=0.970 n_av=3995 mean_size=18.32 tau=1.413152470011427 alpha=1.6095196794855886 (6.1s)
+09:30:17   sim_s1.1_seed777_methods: matched_filter_mad_sd_DIAGNOSTIC thr=2.5 events=74097 recall=0.341 precision=0.959 n_av=4771 mean_size=15.53 tau=1.5193235978174344 alpha=1.739990592603062 (5.3s)
+09:30:17 DONE sim_s1.1_seed777_methods (187s)
+09:30:17 DONE sigma=1.1 seed=777 method=truth thr=None tau=1.2824185320954629 alpha=1.3390202420155453 (41s)
+09:30:17 DONE sigma=1.1 seed=777 method=threshold_binarize_no_coherence thr=4.0 tau=1.0500336829776207 alpha=1.2082558639200107 (63s)
+09:30:17 DONE sigma=1.1 seed=777 method=threshold_binarize_no_coherence thr=3.0 tau=1.0500336829776207 alpha=1.0500336829776207 (90s)
+09:30:17 DONE sigma=1.1 seed=777 method=threshold_binarize_no_coherence thr=2.5 tau=1.0500336829776207 alpha=1.0500336829776207 (120s)
+09:30:17 DONE sigma=1.1 seed=777 method=peak_detection_find_peaks thr=4.0 tau=1.2833368209346554 alpha=1.4634713979672969 (127s)
+09:30:17 DONE sigma=1.1 seed=777 method=peak_detection_find_peaks thr=3.0 tau=1.2769838439919472 alpha=1.4568955013885894 (135s)
+09:30:17 DONE sigma=1.1 seed=777 method=peak_detection_find_peaks thr=2.5 tau=1.3842399850852374 alpha=1.59391679689962 (143s)
+09:30:17 DONE sigma=1.1 seed=777 method=matched_filter_empirical_sd thr=4.0 tau=1.351563077103185 alpha=3.842507141626791 (154s)
+09:30:17 DONE sigma=1.1 seed=777 method=matched_filter_empirical_sd thr=3.0 tau=1.3745299741835055 alpha=1.6120536503085916 (161s)
+09:30:17 DONE sigma=1.1 seed=777 method=matched_filter_empirical_sd thr=2.5 tau=1.3636749278850377 alpha=1.59254601042336 (167s)
+09:30:17 DONE sigma=1.1 seed=777 method=matched_filter_mad_sd_DIAGNOSTIC thr=4.0 tau=1.4078150740049695 alpha=1.6034212485872827 (175s)
+09:30:17 DONE sigma=1.1 seed=777 method=matched_filter_mad_sd_DIAGNOSTIC thr=3.0 tau=1.413152470011427 alpha=1.6095196794855886 (181s)
+09:30:17 DONE sigma=1.1 seed=777 method=matched_filter_mad_sd_DIAGNOSTIC thr=2.5 tau=1.5193235978174344 alpha=1.739990592603062 (187s)
+09:30:20   sim_s0.9_seed999_methods: matched_filter_mad_sd_DIAGNOSTIC thr=2.5 events=139777 recall=0.842 precision=0.106 n_av=101926 mean_size=1.37 tau=1.9353945931653744 alpha=3.3679500927098505 (35.0s)
+09:30:20 DONE sim_s0.9_seed999_methods (397s)
+09:30:20 DONE sigma=0.9 seed=999 method=truth thr=None tau=1.5848093580111415 alpha=2.8432197824651833 (37s)
+09:30:20 DONE sigma=0.9 seed=999 method=threshold_binarize_no_coherence thr=4.0 tau=1.7265993274812426 alpha=4.233867492066421 (56s)
+09:30:20 DONE sigma=0.9 seed=999 method=threshold_binarize_no_coherence thr=3.0 tau=1.687742860387869 alpha=4.524254057905617 (105s)
+09:30:20 DONE sigma=0.9 seed=999 method=threshold_binarize_no_coherence thr=2.5 tau=1.8939284113942032 alpha=5.113444686910033 (245s)
+09:30:20 DONE sigma=0.9 seed=999 method=peak_detection_find_peaks thr=4.0 tau=1.8164392752761125 alpha=2.057101744197711 (252s)
+09:30:20 DONE sigma=0.9 seed=999 method=peak_detection_find_peaks thr=3.0 tau=1.8598126204790528 alpha=3.830532404957681 (265s)
+09:30:20 DONE sigma=0.9 seed=999 method=peak_detection_find_peaks thr=2.5 tau=2.065016775001526 alpha=4.384856030046379 (317s)
+09:30:20 DONE sigma=0.9 seed=999 method=matched_filter_empirical_sd thr=4.0 tau=1.6531265149967154 alpha=1.8105151092593963 (328s)
+09:30:20 DONE sigma=0.9 seed=999 method=matched_filter_empirical_sd thr=3.0 tau=1.7375910873712972 alpha=2.244490543485211 (335s)
+09:30:20 DONE sigma=0.9 seed=999 method=matched_filter_empirical_sd thr=2.5 tau=1.8846265852190278 alpha=2.2676658165155867 (343s)
+09:30:20 DONE sigma=0.9 seed=999 method=matched_filter_mad_sd_DIAGNOSTIC thr=4.0 tau=1.8257905098707585 alpha=2.021901920771743 (349s)
+09:30:20 DONE sigma=0.9 seed=999 method=matched_filter_mad_sd_DIAGNOSTIC thr=3.0 tau=1.8981769677871505 alpha=3.7388755128159152 (361s)
+09:30:20 DONE sigma=0.9 seed=999 method=matched_filter_mad_sd_DIAGNOSTIC thr=2.5 tau=1.9353945931653744 alpha=3.3679500927098505 (397s)
+09:30:20 VERDICT {
+ "matched_filter_empirical_sd@2.5": {
+  "gate_pass": false,
+  "tau_pass": true,
+  "alpha_pass_10pct": false,
+  "ci_pass": true,
+  "program_pass": false,
+  "program_alpha_5pct": false,
+  "program_mean_size_vs_counts_20pct": false,
+  "program_mean_size_vs_raster_20pct": false,
+  "scaling_pass_all_critical": true,
+  "tau_values": [
+   1.4617216931968877,
+   1.4636610805899537,
+   1.4815133479901559
+  ],
+  "alpha_values": [
+   1.6181005024191382,
+   2.878036638492168,
+   1.6393452594601086
+  ],
+  "alpha_err_pct_vs_exact": [
+   6.662117332976847,
+   52.32033226256708,
+   7.915694051095528
+  ],
+  "mean_size_values": [
+   16.30492957746479,
+   15.860922659430122,
+   14.90569526627219
+  ],
+  "recall_values": [
+   0.47677697942327735,
+   0.47833415251866157,
+   0.48355037596205974
+  ],
+  "precision_values": [
+   0.9281869555500402,
+   0.9270065179116335,
+   0.9319046961125189
+  ]
+ },
+ "matched_filter_empirical_sd@3.0": {
+  "gate_pass": true,
+  "tau_pass": true,
+  "alpha_pass_10pct": true,
+  "ci_pass": true,
+  "program_pass": false,
+  "program_alpha_5pct": false,
+  "program_mean_size_vs_counts_20pct": false,
+  "program_mean_size_vs_raster_20pct": false,
+  "scaling_pass_all_critical": true,
+  "tau_values": [
+   1.4581159294472679,
+   1.4616483250420422,
+   1.4784030277634896
+  ],
+  "alpha_values": [
+   1.613913012767235,
+   1.6192763604917608,
+   1.6355166369661498
+  ],
+  "alpha_err_pct_vs_exact": [
+   6.386085954262012,
+   7.060808117613124,
+   7.663661447645499
+  ],
+  "mean_size_values": [
+   16.394746183883566,
+   15.856560163154317,
+   14.983630952380953
+  ],
+  "recall_values": [
+   0.4761095432551383,
+   0.47761900163303606,
+   0.4834570766631067
+  ],
+  "precision_values": [
+   0.9287121780511213,
+   0.927093061670885,
+   0.9322941696883337
+  ]
+ },
+ "matched_filter_empirical_sd@4.0": {
+  "gate_pass": true,
+  "tau_pass": true,
+  "alpha_pass_10pct": true,
+  "ci_pass": true,
+  "program_pass": false,
+  "program_alpha_5pct": false,
+  "program_mean_size_vs_counts_20pct": false,
+  "program_mean_size_vs_raster_20pct": false,
+  "scaling_pass_all_critical": true,
+  "tau_values": [
+   1.4626286614042248,
+   1.4749009208964032,
+   1.4774157104385628
+  ],
+  "alpha_values": [
+   1.6287132974634633,
+   1.630052244532848,
+   1.636764378664366
+  ],
+  "alpha_err_pct_vs_exact": [
+   7.361692661305509,
+   8.048423840680911,
+   7.781564572908432
+  ],
+  "mean_size_values": [
+   15.54465541490858,
+   14.861064613324405,
+   14.66542750929368
+  ],
+  "recall_values": [
+   0.4613960474129082,
+   0.46083582114485977,
+   0.47634204246269574
+  ],
+  "precision_values": [
+   0.9258768691958112,
+   0.9236803797372071,
+   0.9311118609569686
+  ]
+ },
+ "matched_filter_mad_sd_DIAGNOSTIC@2.5": {
+  "gate_pass": false,
+  "tau_pass": false,
+  "alpha_pass_10pct": false,
+  "ci_pass": true,
+  "program_pass": false,
+  "program_alpha_5pct": false,
+  "program_mean_size_vs_counts_20pct": false,
+  "program_mean_size_vs_raster_20pct": false,
+  "scaling_pass_all_critical": true,
+  "tau_values": [
+   3.097352398550952,
+   3.084483961547815,
+   3.1166429788845864
+  ],
+  "alpha_values": [
+   3.495647439561016,
+   3.4809797492164027,
+   3.5251344768715644
+  ],
+  "alpha_err_pct_vs_exact": [
+   130.42645175361093,
+   130.05831929045686,
+   132.05443240207046
+  ],
+  "mean_size_values": [
+   1.9537367219486426,
+   1.9545411958701069,
+   1.7765301702595542
+  ],
+  "recall_values": [
+   0.4769055978265564,
+   0.478468361897038,
+   0.483558722650094
+  ],
+  "precision_values": [
+   0.41559102599385367,
+   0.41598224564994424,
+   0.3525593627783452
+  ]
+ },
+ "matched_filter_mad_sd_DIAGNOSTIC@3.0": {
+  "gate_pass": false,
+  "tau_pass": true,
+  "alpha_pass_10pct": false,
+  "ci_pass": true,
+  "program_pass": false,
+  "program_alpha_5pct": false,
+  "program_mean_size_vs_counts_20pct": false,
+  "program_mean_size_vs_raster_20pct": false,
+  "scaling_pass_all_critical": true,
+  "tau_values": [
+   1.472876797655405,
+   1.5108778119528485,
+   1.50215109786418
+  ],
+  "alpha_values": [
+   1.7752144448292497,
+   1.807420411926735,
+   1.8479753182402505
+  ],
+  "alpha_err_pct_vs_exact": [
+   7.5387218263949345,
+   9.731444361129013,
+   11.817843246068847
+  ],
+  "mean_size_values": [
+   4.442503299945648,
+   4.379710364697854,
+   3.590762620837809
+  ],
+  "recall_values": [
+   0.4769055978265564,
+   0.478468361897038,
+   0.483558722650094
+  ],
+  "precision_values": [
+   0.7518625999551313,
+   0.7509558171687598,
+   0.7026927483380556
+  ]
+ },
+ "matched_filter_mad_sd_DIAGNOSTIC@4.0": {
+  "gate_pass": false,
+  "tau_pass": true,
+  "alpha_pass_10pct": false,
+  "ci_pass": true,
+  "program_pass": false,
+  "program_alpha_5pct": false,
+  "program_mean_size_vs_counts_20pct": false,
+  "program_mean_size_vs_raster_20pct": false,
+  "scaling_pass_all_critical": true,
+  "tau_values": [
+   1.5008691824485678,
+   1.5039689412040234,
+   1.5212736635423252
+  ],
+  "alpha_values": [
+   1.665438618305388,
+   1.670473939809807,
+   1.688497991352216
+  ],
+  "alpha_err_pct_vs_exact": [
+   9.782556182994174,
+   10.401799119245826,
+   11.151346300696137
+  ],
+  "mean_size_values": [
+   15.07145156099131,
+   14.693432928727047,
+   13.734364492266309
+  ],
+  "recall_values": [
+   0.4769055978265564,
+   0.478468361897038,
+   0.483558722650094
+  ],
+  "precision_values": [
+   0.9183405374717591,
+   0.9186065808681264,
+   0.9198519532318002
+  ]
+ },
+ "peak_detection_find_peaks@2.5": {
+  "gate_pass": false,
+  "tau_pass": true,
+  "alpha_pass_10pct": false,
+  "ci_pass": true,
+  "program_pass": false,
+  "program_alpha_5pct": false,
+  "program_mean_size_vs_counts_20pct": false,
+  "program_mean_size_vs_raster_20pct": false,
+  "scaling_pass_all_critical": true,
+  "tau_values": [
+   1.5685424655111047,
+   1.5550318359940642,
+   1.4854814103517622
+  ],
+  "alpha_values": [
+   1.7269500025172466,
+   1.7549966564392483,
+   1.7906152572487029
+  ],
+  "alpha_err_pct_vs_exact": [
+   4.15236781090833,
+   14.411476824567353,
+   17.291342549619667
+  ],
+  "mean_size_values": [
+   18.722386102917078,
+   19.01227604512276,
+   16.70224337185588
+  ],
+  "recall_values": [
+   0.6246685250376465,
+   0.6209757610716911,
+   0.6237886582881274
+  ],
+  "precision_values": [
+   0.9700058762256974,
+   0.9693475561452927,
+   0.9683856528790415
+  ]
+ },
+ "peak_detection_find_peaks@3.0": {
+  "gate_pass": false,
+  "tau_pass": true,
+  "alpha_pass_10pct": false,
+  "ci_pass": true,
+  "program_pass": false,
+  "program_alpha_5pct": false,
+  "program_mean_size_vs_counts_20pct": false,
+  "program_mean_size_vs_raster_20pct": false,
+  "scaling_pass_all_critical": true,
+  "tau_values": [
+   1.5577750478318761,
+   1.5482687309008125,
+   1.5651257362704813
+  ],
+  "alpha_values": [
+   1.7619882636575477,
+   1.7462687232555594,
+   1.7655405602112206
+  ],
+  "alpha_err_pct_vs_exact": [
+   15.538635305550411,
+   13.842486723356545,
+   15.648865268335802
+  ],
+  "mean_size_values": [
+   19.105527638190956,
+   19.237903225806452,
+   17.345609065155806
+  ],
+  "recall_values": [
+   0.6246607745416147,
+   0.6209537784218859,
+   0.6237886582881274
+  ],
+  "precision_values": [
+   0.9715415404814254,
+   0.9701479912119624,
+   0.971401124404726
+  ]
+ },
+ "peak_detection_find_peaks@4.0": {
+  "gate_pass": false,
+  "tau_pass": true,
+  "alpha_pass_10pct": false,
+  "ci_pass": true,
+  "program_pass": false,
+  "program_alpha_5pct": false,
+  "program_mean_size_vs_counts_20pct": false,
+  "program_mean_size_vs_raster_20pct": false,
+  "scaling_pass_all_critical": true,
+  "tau_values": [
+   1.5543225077437888,
+   1.546051336627437,
+   1.5624069283420476
+  ],
+  "alpha_values": [
+   1.757723656764078,
+   1.7440075026541866,
+   1.7620862541661428
+  ],
+  "alpha_err_pct_vs_exact": [
+   15.258992772879205,
+   13.695073571610662,
+   15.422596564344653
+  ],
+  "mean_size_values": [
+   19.112382234185734,
+   19.227655986509276,
+   17.413314346742613
+  ],
+  "recall_values": [
+   0.6232572417513647,
+   0.6193536461730601,
+   0.6234331088510472
+  ],
+  "precision_values": [
+   0.9720944985046677,
+   0.9704419256639203,
+   0.971931785192038
+  ]
+ },
+ "threshold_binarize_no_coherence@2.5": {
+  "gate_pass": false,
+  "tau_pass": true,
+  "alpha_pass_10pct": false,
+  "ci_pass": true,
+  "program_pass": false,
+  "program_alpha_5pct": false,
+  "program_mean_size_vs_counts_20pct": false,
+  "program_mean_size_vs_raster_20pct": false,
+  "scaling_pass_all_critical": true,
+  "tau_values": [
+   1.477605577399685,
+   1.4681531540599224,
+   1.4292074880671084
+  ],
+  "alpha_values": [
+   2.6338766652280086,
+   2.5997965537985976,
+   2.2921536438800367
+  ],
+  "alpha_err_pct_vs_exact": [
+   37.38598653181783,
+   35.41656283893747,
+   19.52222723482882
+  ],
+  "mean_size_values": [
+   264.9692005242464,
+   267.0105540897098,
+   187.46546227417642
+  ],
+  "recall_values": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "precision_values": [
+   0.6124277410626038,
+   0.6122473919230913,
+   0.5964616226279505
+  ]
+ },
+ "threshold_binarize_no_coherence@3.0": {
+  "gate_pass": false,
+  "tau_pass": true,
+  "alpha_pass_10pct": false,
+  "ci_pass": true,
+  "program_pass": false,
+  "program_alpha_5pct": false,
+  "program_mean_size_vs_counts_20pct": false,
+  "program_mean_size_vs_raster_20pct": false,
+  "scaling_pass_all_critical": false,
+  "tau_values": [
+   1.4317167981826364,
+   1.4466039787804255,
+   1.4285894193307473
+  ],
+  "alpha_values": [
+   2.436886302035969,
+   2.070216785807212,
+   2.5947231593336086
+  ],
+  "alpha_err_pct_vs_exact": [
+   28.852058406223332,
+   8.442351601864601,
+   37.055245926667325
+  ],
+  "mean_size_values": [
+   381.56710393541874,
+   363.5553949903661,
+   325.2795061728395
+  ],
+  "recall_values": [
+   0.9999922495039683,
+   0.9999780173501951,
+   1.0
+  ],
+  "precision_values": [
+   0.6546419577568755,
+   0.6564640471264034,
+   0.6388809041481328
+  ]
+ },
+ "threshold_binarize_no_coherence@4.0": {
+  "gate_pass": false,
+  "tau_pass": true,
+  "alpha_pass_10pct": false,
+  "ci_pass": true,
+  "program_pass": false,
+  "program_alpha_5pct": false,
+  "program_mean_size_vs_counts_20pct": false,
+  "program_mean_size_vs_raster_20pct": false,
+  "scaling_pass_all_critical": true,
+  "tau_values": [
+   1.4430736928565273,
+   1.452863497350298,
+   1.4307310566183218
+  ],
+  "alpha_values": [
+   2.327293526006362,
+   2.0622609365658917,
+   2.4862292659032335
+  ],
+  "alpha_err_pct_vs_exact": [
+   24.630800363048987,
+   9.034865976653563,
+   32.97621831090376
+  ],
+  "mean_size_values": [
+   348.00052854122623,
+   337.95919421487605,
+   312.802055164954
+  ],
+  "recall_values": [
+   0.9985592531103242,
+   0.9983261583848813,
+   0.9996268638646517
+  ],
+  "precision_values": [
+   0.7428602501926627,
+   0.7470390681046584,
+   0.7236006372495583
+  ]
+ }
+}
+09:30:20 WROTE /home/reza/zfs-1tb/connectome-neurotycho/monkey_bust/step1_methods/pathb_methods.csv
+09:30:20 TOTAL 634s

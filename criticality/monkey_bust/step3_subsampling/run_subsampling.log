@@ -1,0 +1,11 @@
+{'tag': 'real-1014_r0.9_s1', 'skipped': False, 'verified': True, 'repro_maxdiff': 0.0, 'full_tau': 1.496596077817567, 'full_mean': 11.814500417478431, 'seconds': 25.7}
+{'tag': 'real-1014_r0.9_s3', 'skipped': False, 'verified': True, 'repro_maxdiff': 0.0, 'full_tau': 1.5024386774676817, 'full_mean': 10.130629408572979, 'seconds': 25.8}
+{'tag': 'real-1014_r0.9_s2', 'skipped': False, 'verified': True, 'repro_maxdiff': 0.0, 'full_tau': 1.4602091513435709, 'full_mean': 12.239910937934873, 'seconds': 27.3}
+{'tag': 'real-1014_r1.1_s1', 'skipped': False, 'verified': True, 'repro_maxdiff': 0.0, 'full_tau': None, 'full_mean': 667801.3333333334, 'seconds': 10.6}
+{'tag': 'real-1014_r1.1_s2', 'skipped': False, 'verified': True, 'repro_maxdiff': 0.0, 'full_tau': None, 'full_mean': 160134.56, 'seconds': 10.2}
+{'tag': 'real-1014_r1.1_s3', 'skipped': False, 'verified': True, 'repro_maxdiff': 0.0, 'full_tau': None, 'full_mean': 446012.22222222225, 'seconds': 14.3}
+{'tag': 'real-1014_r1.0_s1', 'skipped': False, 'verified': True, 'repro_maxdiff': 0.0, 'full_tau': 1.2946004679095748, 'full_mean': 77.32889584964761, 'seconds': 62.7}
+{'tag': 'real-1014_r1.0_s2', 'skipped': False, 'verified': True, 'repro_maxdiff': 0.0, 'full_tau': 1.141681696121889, 'full_mean': 75.83428011753183, 'seconds': 56.8}
+{'tag': 'real-1014_r1.0_s3', 'skipped': False, 'verified': True, 'repro_maxdiff': 0.0, 'full_tau': 1.1523532683636897, 'full_mean': 74.75360905189231, 'seconds': 62.2}
+subsampling_control.csv rows: 63
+SUBSAMPLING RUN DONE

@@ -1,0 +1,631 @@
+
+== 1A thr=2.0 SD (all sigma) (n=9) ==
+  recall_2ms: mean=0.6537 range=[0.4319, 0.9057] n=9
+  precision_2ms: mean=0.5400 range=[0.0096, 0.9876] n=9
+  segment_merge_loss: mean=0.6149 range=[0.2198, 0.8859] n=9
+  tau: mean=2.8660 range=[1.3819, 5.1906] n=9
+  alpha_err_pct_vs_exact: mean=89.1305 range=[3.9157, 217.5699] n=9
+  mean_size: mean=14.0060 range=[4.0659, 26.7081] n=9
+  true_mean_size_raster: mean=116.1668 range=[9.4960, 280.1124] n=9
+  br_mr: mean=0.7465 range=[0.6178, 0.8316] n=9
+  scaling_rel_diff: mean=0.0716 range=[0.0002, 0.1913] n=9
+
+== 1A thr=2.0 SD sigma=1.0 only (n=3) ==
+  recall_2ms: mean=0.6231 range=[0.6210, 0.6247] n=3
+  tau: mean=2.0678 range=[1.9970, 2.1287] n=3
+  alpha_err_pct_vs_exact: mean=49.4331 range=[36.9779, 57.5257] n=3
+  mean_size: mean=4.9948 range=[4.0659, 5.7125] n=3
+  true_mean_size_raster: mean=65.7835 range=[60.3995, 68.8654] n=3
+  br_mr: mean=0.7857 range=[0.7655, 0.7998] n=3
+
+== 1A thr=2.0 SD sigma=0.9 only (n=3) ==
+  alpha: mean=6.0355 range=[5.9747, 6.1031] n=3
+  tau: mean=5.1435 range=[5.0636, 5.1906] n=3
+  mean_size: mean=10.4765 range=[9.8795, 11.4030] n=3
+
+== 1A thr=2.5 SD (all sigma) (n=9) ==
+  recall_2ms: mean=0.6441 range=[0.4034, 0.9057] n=9
+  precision_2ms: mean=0.6502 range=[0.0367, 0.9875] n=9
+  segment_merge_loss: mean=0.6149 range=[0.2198, 0.8859] n=9
+  tau: mean=2.1320 range=[1.3645, 4.1852] n=9
+  alpha_err_pct_vs_exact: mean=64.8598 range=[3.5585, 182.0165] n=9
+  mean_size: mean=13.9468 range=[1.8740, 29.1291] n=9
+  true_mean_size_raster: mean=116.1668 range=[9.4960, 280.1124] n=9
+  br_mr: mean=0.6706 range=[0.3497, 0.8337] n=9
+  scaling_rel_diff: mean=0.1057 range=[0.0301, 0.2193] n=9
+
+== 1A thr=2.5 SD sigma=1.0 only (n=3) ==
+  recall_2ms: mean=0.6231 range=[0.6210, 0.6247] n=3
+  tau: mean=1.5040 range=[1.4313, 1.5419] n=3
+  alpha_err_pct_vs_exact: mean=8.4836 range=[8.0310, 9.3068] n=3
+  mean_size: mean=12.4900 range=[10.1793, 13.6996] n=3
+  true_mean_size_raster: mean=65.7835 range=[60.3995, 68.8654] n=3
+  br_mr: mean=0.8271 range=[0.8230, 0.8302] n=3
+
+== 1A thr=2.5 SD sigma=0.9 only (n=3) ==
+  alpha: mean=4.9591 range=[4.9360, 4.9977] n=3
+  tau: mean=3.5025 range=[2.1538, 4.1852] n=3
+  mean_size: mean=1.9120 range=[1.8740, 1.9757] n=3
+
+== 1A thr=3.0 SD (all sigma) (n=9) ==
+  recall_2ms: mean=0.6414 range=[0.3961, 0.9057] n=9
+  precision_2ms: mean=0.7164 range=[0.1664, 0.9917] n=9
+  segment_merge_loss: mean=0.6149 range=[0.2198, 0.8859] n=9
+  tau: mean=2.0352 range=[1.2770, 3.3436] n=9
+  alpha_err_pct_vs_exact: mean=54.1212 range=[-3.1786, 155.2577] n=9
+  mean_size: mean=17.7374 range=[1.3416, 34.9208] n=9
+  true_mean_size_raster: mean=116.1668 range=[9.4960, 280.1124] n=9
+  br_mr: mean=0.6859 range=[0.3660, 0.8350] n=9
+  scaling_rel_diff: mean=0.0916 range=[0.0307, 0.2176] n=9
+
+== 1A thr=3.0 SD sigma=1.0 only (n=3) ==
+  recall_2ms: mean=0.6231 range=[0.6210, 0.6247] n=3
+  tau: mean=1.4983 range=[1.4307, 1.5741] n=3
+  alpha_err_pct_vs_exact: mean=12.8542 range=[4.2641, 18.3987] n=3
+  mean_size: mean=17.6756 range=[16.2953, 18.4431] n=3
+  true_mean_size_raster: mean=65.7835 range=[60.3995, 68.8654] n=3
+  br_mr: mean=0.8323 range=[0.8304, 0.8348] n=3
+
+== 1A thr=3.0 SD sigma=0.9 only (n=3) ==
+  alpha: mean=3.7703 range=[3.7521, 3.7810] n=3
+  tau: mean=3.3253 range=[3.3033, 3.3436] n=3
+  mean_size: mean=1.3630 range=[1.3416, 1.3847] n=3
+
+== 1A thr=4.0 SD (all sigma) (n=9) ==
+  recall_2ms: mean=0.6384 range=[0.3880, 0.9057] n=9
+  precision_2ms: mean=0.9609 range=[0.8947, 0.9992] n=9
+  segment_merge_loss: mean=0.6149 range=[0.2198, 0.8859] n=9
+  tau: mean=1.5366 range=[1.2833, 1.7709] n=9
+  alpha_err_pct_vs_exact: mean=20.3634 range=[-1.6876, 51.8376] n=9
+  mean_size: mean=18.5922 range=[4.2939, 33.3746] n=9
+  true_mean_size_raster: mean=116.1668 range=[9.4960, 280.1124] n=9
+  br_mr: mean=0.7931 range=[0.7032, 0.8354] n=9
+  scaling_rel_diff: mean=0.0896 range=[0.0319, 0.2145] n=9
+
+== 1A thr=4.0 SD sigma=1.0 only (n=3) ==
+  recall_2ms: mean=0.6220 range=[0.6194, 0.6234] n=3
+  tau: mean=1.5544 range=[1.5462, 1.5626] n=3
+  alpha_err_pct_vs_exact: mean=14.8027 range=[13.7102, 15.4390] n=3
+  mean_size: mean=18.5805 range=[17.4075, 19.2215] n=3
+  true_mean_size_raster: mean=65.7835 range=[60.3995, 68.8654] n=3
+  br_mr: mean=0.8324 range=[0.8309, 0.8349] n=3
+
+== 1A thr=4.0 SD sigma=0.9 only (n=3) ==
+  alpha: mean=2.3115 range=[2.0941, 2.6835] n=3
+  tau: mean=1.7556 range=[1.7265, 1.7709] n=3
+  mean_size: mean=4.6816 range=[4.2939, 5.0527] n=3
+
+== 1B matched_filter_empirical_sd thr=2.5 (n=9) ==
+  recall_2ms: mean=0.5464 range=[0.3096, 0.8532] n=9
+  precision_2ms: mean=0.7787 range=[0.3704, 0.9803] n=9
+  tau: mean=1.5658 range=[1.3602, 1.9615] n=9
+  alpha_err_pct_vs_exact: mean=63.0462 range=[6.6621, 148.5261] n=9
+  mean_size: mean=13.3938 range=[1.5756, 22.9798] n=9
+  true_mean_size_raster: mean=116.1668 range=[9.4960, 280.1124] n=9
+  br_mr: mean=0.7421 range=[0.5261, 0.8486] n=9
+  z_at_true_median: mean=10.9935 range=[10.1049, 12.1301] n=9
+
+== 1B matched_filter_empirical_sd thr=2.5 sigma=1.0 only (n=3) ==
+  recall_2ms: mean=0.4796 range=[0.4768, 0.4836] n=3
+  precision_2ms: mean=0.9290 range=[0.9270, 0.9319] n=3
+  tau: mean=1.4690 range=[1.4617, 1.4815] n=3
+  alpha_err_pct_vs_exact: mean=22.2994 range=[6.6621, 52.3203] n=3
+  mean_size: mean=15.6905 range=[14.9057, 16.3049] n=3
+  true_mean_size_raster: mean=65.7835 range=[60.3995, 68.8654] n=3
+  br_mr: mean=0.8161 range=[0.8103, 0.8209] n=3
+
+== 1B matched_filter_empirical_sd thr=3.0 (n=9) ==
+  recall_2ms: mean=0.5457 range=[0.3080, 0.8532] n=9
+  precision_2ms: mean=0.9133 range=[0.7832, 0.9923] n=9
+  tau: mean=1.5467 range=[1.3621, 1.9822] n=9
+  alpha_err_pct_vs_exact: mean=27.3863 range=[6.3861, 82.7113] n=9
+  mean_size: mean=14.0840 range=[3.4519, 22.8167] n=9
+  true_mean_size_raster: mean=116.1668 range=[9.4960, 280.1124] n=9
+  br_mr: mean=0.7934 range=[0.7044, 0.8491] n=9
+  z_at_true_median: mean=10.9935 range=[10.1049, 12.1301] n=9
+
+== 1B matched_filter_empirical_sd thr=3.0 sigma=1.0 only (n=3) ==
+  recall_2ms: mean=0.4791 range=[0.4761, 0.4835] n=3
+  precision_2ms: mean=0.9294 range=[0.9271, 0.9323] n=3
+  tau: mean=1.4661 range=[1.4581, 1.4784] n=3
+  alpha_err_pct_vs_exact: mean=7.0369 range=[6.3861, 7.6637] n=3
+  mean_size: mean=15.7450 range=[14.9836, 16.3947] n=3
+  true_mean_size_raster: mean=65.7835 range=[60.3995, 68.8654] n=3
+  br_mr: mean=0.8158 range=[0.8103, 0.8205] n=3
+
+== 1B matched_filter_empirical_sd thr=4.0 (n=9) ==
+  recall_2ms: mean=0.5372 range=[0.2955, 0.8532] n=9
+  precision_2ms: mean=0.9552 range=[0.9237, 0.9944] n=9
+  tau: mean=1.4847 range=[1.2924, 1.6740] n=9
+  alpha_err_pct_vs_exact: mean=30.1828 range=[4.1086, 110.9065] n=9
+  mean_size: mean=15.9833 range=[5.9415, 27.3560] n=9
+  true_mean_size_raster: mean=116.1668 range=[9.4960, 280.1124] n=9
+  br_mr: mean=0.8029 range=[0.7422, 0.8513] n=9
+  z_at_true_median: mean=10.9935 range=[10.1049, 12.1301] n=9
+
+== 1B matched_filter_empirical_sd thr=4.0 sigma=1.0 only (n=3) ==
+  recall_2ms: mean=0.4662 range=[0.4608, 0.4763] n=3
+  precision_2ms: mean=0.9269 range=[0.9237, 0.9311] n=3
+  tau: mean=1.4716 range=[1.4626, 1.4774] n=3
+  alpha_err_pct_vs_exact: mean=7.7306 range=[7.3617, 8.0484] n=3
+  mean_size: mean=15.0237 range=[14.6654, 15.5447] n=3
+  true_mean_size_raster: mean=65.7835 range=[60.3995, 68.8654] n=3
+  br_mr: mean=0.8137 range=[0.8100, 0.8170] n=3
+
+== 1B matched_filter_mad_sd_DIAGNOSTIC thr=2.5 (n=9) ==
+  recall_2ms: mean=0.5570 range=[0.3407, 0.8532] n=9
+  precision_2ms: mean=0.4853 range=[0.0987, 0.9596] n=9
+  tau: mean=2.2507 range=[1.4800, 3.1166] n=9
+  alpha_err_pct_vs_exact: mean=99.8223 range=[13.5591, 132.0544] n=9
+  mean_size: mean=6.1972 range=[1.3694, 16.4266] n=9
+  true_mean_size_raster: mean=116.1668 range=[9.4960, 280.1124] n=9
+  br_mr: mean=0.6056 range=[0.3050, 0.8432] n=9
+  z_at_true_median: mean=10.9935 range=[10.1049, 12.1301] n=9
+
+== 1B matched_filter_mad_sd_DIAGNOSTIC thr=2.5 sigma=1.0 only (n=3) ==
+  recall_2ms: mean=0.4796 range=[0.4769, 0.4836] n=3
+  precision_2ms: mean=0.3947 range=[0.3526, 0.4160] n=3
+  tau: mean=3.0995 range=[3.0845, 3.1166] n=3
+  alpha_err_pct_vs_exact: mean=130.8464 range=[130.0583, 132.0544] n=3
+  mean_size: mean=1.8949 range=[1.7765, 1.9545] n=3
+  true_mean_size_raster: mean=65.7835 range=[60.3995, 68.8654] n=3
+  br_mr: mean=0.6610 range=[0.6307, 0.6792] n=3
+
+== 1B matched_filter_mad_sd_DIAGNOSTIC thr=3.0 (n=9) ==
+  recall_2ms: mean=0.5570 range=[0.3407, 0.8532] n=9
+  precision_2ms: mean=0.6755 range=[0.3064, 0.9705] n=9
+  tau: mean=1.6207 range=[1.3944, 2.1804] n=9
+  alpha_err_pct_vs_exact: mean=75.1716 range=[7.5387, 157.5104] n=9
+  mean_size: mean=8.0179 range=[1.4762, 18.7834] n=9
+  true_mean_size_raster: mean=116.1668 range=[9.4960, 280.1124] n=9
+  br_mr: mean=0.7076 range=[0.4852, 0.8439] n=9
+  z_at_true_median: mean=10.9935 range=[10.1049, 12.1301] n=9
+
+== 1B matched_filter_mad_sd_DIAGNOSTIC thr=3.0 sigma=1.0 only (n=3) ==
+  recall_2ms: mean=0.4796 range=[0.4769, 0.4836] n=3
+  precision_2ms: mean=0.7352 range=[0.7027, 0.7519] n=3
+  tau: mean=1.4953 range=[1.4729, 1.5109] n=3
+  alpha_err_pct_vs_exact: mean=9.6960 range=[7.5387, 11.8178] n=3
+  mean_size: mean=4.1377 range=[3.5908, 4.4425] n=3
+  true_mean_size_raster: mean=65.7835 range=[60.3995, 68.8654] n=3
+  br_mr: mean=0.7793 range=[0.7650, 0.7886] n=3
+
+== 1B matched_filter_mad_sd_DIAGNOSTIC thr=4.0 (n=9) ==
+  recall_2ms: mean=0.5570 range=[0.3407, 0.8532] n=9
+  precision_2ms: mean=0.9260 range=[0.8783, 0.9734] n=9
+  tau: mean=1.5761 range=[1.3870, 1.9687] n=9
+  alpha_err_pct_vs_exact: mean=41.6544 range=[7.1929, 89.3882] n=9
+  mean_size: mean=12.7354 range=[4.7441, 19.1033] n=9
+  true_mean_size_raster: mean=116.1668 range=[9.4960, 280.1124] n=9
+  br_mr: mean=0.7970 range=[0.7288, 0.8441] n=9
+  z_at_true_median: mean=10.9935 range=[10.1049, 12.1301] n=9
+
+== 1B matched_filter_mad_sd_DIAGNOSTIC thr=4.0 sigma=1.0 only (n=3) ==
+  recall_2ms: mean=0.4796 range=[0.4769, 0.4836] n=3
+  precision_2ms: mean=0.9189 range=[0.9183, 0.9199] n=3
+  tau: mean=1.5087 range=[1.5009, 1.5213] n=3
+  alpha_err_pct_vs_exact: mean=10.4452 range=[9.7826, 11.1513] n=3
+  mean_size: mean=14.4997 range=[13.7344, 15.0715] n=3
+  true_mean_size_raster: mean=65.7835 range=[60.3995, 68.8654] n=3
+  br_mr: mean=0.8148 range=[0.8086, 0.8198] n=3
+
+== 1B peak_detection_find_peaks thr=2.5 (n=9) ==
+  recall_2ms: mean=0.6441 range=[0.4034, 0.9057] n=9
+  precision_2ms: mean=0.6802 range=[0.0743, 0.9875] n=9
+  tau: mean=2.0436 range=[1.3645, 3.7864] n=9
+  alpha_err_pct_vs_exact: mean=62.6597 range=[3.5585, 171.0884] n=9
+  mean_size: mean=15.6781 range=[1.4399, 29.1291] n=9
+  true_mean_size_raster: mean=116.1668 range=[9.4960, 280.1124] n=9
+  br_mr: mean=0.6573 range=[0.2983, 0.8352] n=9
+  z_at_true_median: mean=10.9935 range=[10.1049, 12.1301] n=9
+
+== 1B peak_detection_find_peaks thr=2.5 sigma=1.0 only (n=3) ==
+  recall_2ms: mean=0.6231 range=[0.6210, 0.6247] n=3
+  precision_2ms: mean=0.9692 range=[0.9684, 0.9700] n=3
+  tau: mean=1.5364 range=[1.4855, 1.5685] n=3
+  alpha_err_pct_vs_exact: mean=11.9517 range=[4.1524, 17.2913] n=3
+  mean_size: mean=18.1456 range=[16.7022, 19.0123] n=3
+  true_mean_size_raster: mean=65.7835 range=[60.3995, 68.8654] n=3
+  br_mr: mean=0.8326 range=[0.8307, 0.8352] n=3
+
+== 1B peak_detection_find_peaks thr=3.0 (n=9) ==
+  recall_2ms: mean=0.6414 range=[0.3961, 0.9057] n=9
+  precision_2ms: mean=0.7652 range=[0.2970, 0.9917] n=9
+  tau: mean=1.5903 range=[1.2770, 2.1123] n=9
+  alpha_err_pct_vs_exact: mean=56.8637 range=[-3.1786, 161.1604] n=9
+  mean_size: mean=18.0772 range=[1.4370, 34.9208] n=9
+  true_mean_size_raster: mean=116.1668 range=[9.4960, 280.1124] n=9
+  br_mr: mean=0.7202 range=[0.4636, 0.8353] n=9
+  z_at_true_median: mean=10.9935 range=[10.1049, 12.1301] n=9
+
+== 1B peak_detection_find_peaks thr=3.0 sigma=1.0 only (n=3) ==
+  recall_2ms: mean=0.6231 range=[0.6210, 0.6247] n=3
+  precision_2ms: mean=0.9710 range=[0.9701, 0.9715] n=3
+  tau: mean=1.5571 range=[1.5483, 1.5651] n=3
+  alpha_err_pct_vs_exact: mean=15.0100 range=[13.8425, 15.6489] n=3
+  mean_size: mean=18.5630 range=[17.3456, 19.2379] n=3
+  true_mean_size_raster: mean=65.7835 range=[60.3995, 68.8654] n=3
+  br_mr: mean=0.8328 range=[0.8310, 0.8353] n=3
+
+== 1B peak_detection_find_peaks thr=4.0 (n=9) ==
+  recall_2ms: mean=0.6384 range=[0.3880, 0.9057] n=9
+  precision_2ms: mean=0.9732 range=[0.9391, 0.9992] n=9
+  tau: mean=1.5465 range=[1.2833, 1.8164] n=9
+  alpha_err_pct_vs_exact: mean=17.9892 range=[-1.6876, 43.8689] n=9
+  mean_size: mean=18.7736 range=[4.8308, 33.3746] n=9
+  true_mean_size_raster: mean=116.1668 range=[9.4960, 280.1124] n=9
+  br_mr: mean=0.7952 range=[0.7110, 0.8354] n=9
+  z_at_true_median: mean=10.9935 range=[10.1049, 12.1301] n=9
+
+== 1B peak_detection_find_peaks thr=4.0 sigma=1.0 only (n=3) ==
+  recall_2ms: mean=0.6220 range=[0.6194, 0.6234] n=3
+  precision_2ms: mean=0.9715 range=[0.9704, 0.9721] n=3
+  tau: mean=1.5543 range=[1.5461, 1.5624] n=3
+  alpha_err_pct_vs_exact: mean=14.7922 range=[13.6951, 15.4226] n=3
+  mean_size: mean=18.5845 range=[17.4133, 19.2277] n=3
+  true_mean_size_raster: mean=65.7835 range=[60.3995, 68.8654] n=3
+  br_mr: mean=0.8324 range=[0.8309, 0.8349] n=3
+
+== 1B threshold_binarize_no_coherence thr=2.5 (n=9) ==
+  recall_2ms: mean=0.9856 range=[0.9539, 1.0000] n=9
+  precision_2ms: mean=0.5176 range=[0.0893, 0.8482] n=9
+  tau: mean=1.4652 range=[1.0500, 1.9218] n=9
+  alpha_err_pct_vs_exact: mean=45.6040 range=[-36.6279, 164.9525] n=9
+  mean_size: mean=495.3324 range=[6.5640, 1415.0678] n=9
+  true_mean_size_raster: mean=116.1668 range=[9.4960, 280.1124] n=9
+  br_mr: mean=0.9801 range=[0.9461, 0.9972] n=9
+  z_at_true_median: mean=10.9935 range=[10.1049, 12.1301] n=9
+
+== 1B threshold_binarize_no_coherence thr=2.5 sigma=1.0 only (n=3) ==
+  recall_2ms: mean=1.0000 range=[1.0000, 1.0000] n=3
+  precision_2ms: mean=0.6070 range=[0.5965, 0.6124] n=3
+  tau: mean=1.4583 range=[1.4292, 1.4776] n=3
+  alpha_err_pct_vs_exact: mean=30.7749 range=[19.5222, 37.3860] n=3
+  mean_size: mean=239.8151 range=[187.4655, 267.0106] n=3
+  true_mean_size_raster: mean=65.7835 range=[60.3995, 68.8654] n=3
+  br_mr: mean=0.9971 range=[0.9970, 0.9972] n=3
+
+== 1B threshold_binarize_no_coherence thr=3.0 (n=9) ==
+  recall_2ms: mean=0.9806 range=[0.9406, 1.0000] n=9
+  precision_2ms: mean=0.6002 range=[0.2574, 0.8788] n=9
+  tau: mean=1.3860 range=[1.0500, 1.6922] n=9
+  alpha_err_pct_vs_exact: mean=38.7102 range=[-42.4640, 136.9831] n=9
+  mean_size: mean=806.7131 range=[5.3890, 2113.0163] n=9
+  true_mean_size_raster: mean=116.1668 range=[9.4960, 280.1124] n=9
+  br_mr: mean=0.9900 range=[0.9804, 0.9971] n=9
+  z_at_true_median: mean=10.9935 range=[10.1049, 12.1301] n=9
+
+== 1B threshold_binarize_no_coherence thr=3.0 sigma=1.0 only (n=3) ==
+  recall_2ms: mean=1.0000 range=[1.0000, 1.0000] n=3
+  precision_2ms: mean=0.6500 range=[0.6389, 0.6565] n=3
+  tau: mean=1.4356 range=[1.4286, 1.4466] n=3
+  alpha_err_pct_vs_exact: mean=24.7832 range=[8.4424, 37.0552] n=3
+  mean_size: mean=356.8007 range=[325.2795, 381.5671] n=3
+  true_mean_size_raster: mean=65.7835 range=[60.3995, 68.8654] n=3
+  br_mr: mean=0.9970 range=[0.9969, 0.9971] n=3
+
+== 1B threshold_binarize_no_coherence thr=4.0 (n=9) ==
+  recall_2ms: mean=0.9720 range=[0.9139, 1.0000] n=9
+  precision_2ms: mean=0.7088 range=[0.4618, 0.9265] n=9
+  tau: mean=1.3970 range=[1.0500, 1.7266] n=9
+  alpha_err_pct_vs_exact: mean=35.0490 range=[-40.4090, 124.5490] n=9
+  mean_size: mean=691.2223 range=[62.1184, 1696.9864] n=9
+  true_mean_size_raster: mean=116.1668 range=[9.4960, 280.1124] n=9
+  br_mr: mean=0.9927 range=[0.9901, 0.9967] n=9
+  z_at_true_median: mean=10.9935 range=[10.1049, 12.1301] n=9
+
+== 1B threshold_binarize_no_coherence thr=4.0 sigma=1.0 only (n=3) ==
+  recall_2ms: mean=0.9988 range=[0.9983, 0.9996] n=3
+  precision_2ms: mean=0.7378 range=[0.7236, 0.7470] n=3
+  tau: mean=1.4422 range=[1.4307, 1.4529] n=3
+  alpha_err_pct_vs_exact: mean=22.2140 range=[9.0349, 32.9762] n=3
+  mean_size: mean=332.9206 range=[312.8021, 348.0005] n=3
+  true_mean_size_raster: mean=65.7835 range=[60.3995, 68.8654] n=3
+  br_mr: mean=0.9966 range=[0.9965, 0.9967] n=3
+
+== 1B truth thr= (n=9) ==
+  recall_2ms: mean=1.0000 range=[1.0000, 1.0000] n=9
+  precision_2ms: mean=1.0000 range=[1.0000, 1.0000] n=9
+  tau: mean=1.4712 range=[1.2706, 1.8719] n=9
+  alpha_err_pct_vs_exact: mean=11.9250 range=[-13.8426, 54.2483] n=9
+  mean_size: mean=116.1668 range=[9.4960, 280.1124] n=9
+  true_mean_size_raster: mean=116.1668 range=[9.4960, 280.1124] n=9
+  br_mr: mean=0.9352 range=[0.8941, 0.9688] n=9
+  z_at_true_median: mean=10.9935 range=[10.1049, 12.1301] n=9
+
+== 1B truth thr= sigma=1.0 only (n=3) ==
+  recall_2ms: mean=1.0000 range=[1.0000, 1.0000] n=3
+  precision_2ms: mean=1.0000 range=[1.0000, 1.0000] n=3
+  tau: mean=1.4453 range=[1.4383, 1.4558] n=3
+  alpha_err_pct_vs_exact: mean=-2.3345 range=[-3.1029, -1.0806] n=3
+  mean_size: mean=65.7835 range=[60.3995, 68.8654] n=3
+  true_mean_size_raster: mean=65.7835 range=[60.3995, 68.8654] n=3
+  br_mr: mean=0.9668 range=[0.9645, 0.9688] n=3
+
+== 1B truth sigma=1.0 (n=3) ==
+  tau: mean=1.4453 range=[1.4383, 1.4558] n=3
+  alpha_err_pct_vs_exact: mean=-2.3345 range=[-3.1029, -1.0806] n=3
+  mean_size: mean=65.7835 range=[60.3995, 68.8654] n=3
+  true_mean_size_raster: mean=65.7835 range=[60.3995, 68.8654] n=3
+  br_mr: mean=0.9668 range=[0.9645, 0.9688] n=3
+1B matched_filter_empirical_sd z_at_true_median overall median=11.01 range=[10.10,12.13]
+1B threshold_binarize_no_coherence z_at_true_median overall median=11.01 range=[10.10,12.13]
+1B peak_detection_find_peaks z_at_true_median overall median=11.01 range=[10.10,12.13]
+
+== 2 varley_4.0_baseline whole128 awake (n=8) ==
+  tau: mean=2.4111 range=[2.2127, 2.8034] n=8
+  alpha: mean=2.8680 range=[2.5675, 3.8084] n=8
+  br_mr: mean=0.4201 range=[0.3086, 0.5146] n=8
+  mean_size: mean=2.0255 range=[1.6431, 2.3996] n=8
+  n_events: mean=22116.0000 range=[14190.0000, 30231.0000] n=8
+  scaling_rel_diff: mean=0.0443 range=[0.0271, 0.0682] n=7
+
+== 2 varley_4.0_baseline whole128 awake_closed (n=4) ==
+  tau: mean=2.3831 range=[2.2127, 2.6519] n=4
+  alpha: mean=2.7207 range=[2.5675, 2.8819] n=4
+  br_mr: mean=0.4293 range=[0.3321, 0.4881] n=4
+  mean_size: mean=2.0553 range=[1.6800, 2.3996] n=4
+  n_events: mean=20532.5000 range=[15445.0000, 28699.0000] n=4
+  scaling_rel_diff: mean=0.0428 range=[0.0271, 0.0682] n=4
+
+== 2 varley_4.0_baseline whole128 awake_open (n=4) ==
+  tau: mean=2.4391 range=[2.2141, 2.8034] n=4
+  alpha: mean=3.0153 range=[2.5804, 3.8084] n=4
+  br_mr: mean=0.4108 range=[0.3086, 0.5146] n=4
+  mean_size: mean=1.9957 range=[1.6431, 2.3222] n=4
+  n_events: mean=23699.5000 range=[14190.0000, 30231.0000] n=4
+  scaling_rel_diff: mean=0.0462 range=[0.0420, 0.0530] n=3
+
+== 2 varley_4.0_baseline whole128 anesthetized (n=4) ==
+  tau: mean=2.4888 range=[2.0809, 2.8777] n=4
+  alpha: mean=2.8097 range=[2.3350, 3.2866] n=4
+  br_mr: mean=0.3876 range=[0.1896, 0.5668] n=4
+  mean_size: mean=2.1092 range=[1.3395, 2.9508] n=4
+  n_events: mean=10093.0000 range=[801.0000, 19567.0000] n=4
+  scaling_rel_diff: mean=0.0492 range=[0.0439, 0.0545] n=2
+
+== 2 varley_4.0_baseline whole128 recovery_closed (n=4) ==
+  tau: mean=2.2817 range=[2.2002, 2.3724] n=4
+  alpha: mean=2.8905 range=[2.5687, 3.7044] n=4
+  br_mr: mean=0.4594 range=[0.3941, 0.5150] n=4
+  mean_size: mean=2.1091 range=[1.8371, 2.3179] n=4
+  n_events: mean=18488.2500 range=[11546.0000, 26039.0000] n=4
+  scaling_rel_diff: mean=0.0465 range=[0.0234, 0.0891] n=4
+
+== 2 varley_4.0_baseline whole128 recovery_open (n=4) ==
+  tau: mean=2.5148 range=[2.3270, 2.7794] n=4
+  alpha: mean=3.3202 range=[2.7374, 4.0449] n=4
+  br_mr: mean=0.3952 range=[0.3450, 0.4767] n=4
+  mean_size: mean=1.9679 range=[1.7162, 2.2603] n=4
+  n_events: mean=20673.7500 range=[10472.0000, 25134.0000] n=4
+  scaling_rel_diff: mean=0.0241 range=[0.0144, 0.0342] n=3
+
+== 2 varley_4.0_baseline FPN-noPCC awake (n=8) ==
+  tau: mean=3.3614 range=[3.0013, 3.7070] n=8
+  alpha: mean=3.5689 range=[3.1924, 4.2118] n=8
+  br_mr: mean=0.1565 range=[0.1243, 0.1973] n=8
+  mean_size: mean=1.2749 range=[1.2261, 1.3667] n=8
+
+== 2 varley_2.5 whole128 awake (n=8) ==
+  tau: mean=2.8882 range=[2.1161, 3.7514] n=8
+  alpha: mean=3.7380 range=[3.1454, 4.3343] n=8
+  br_mr: mean=0.5143 range=[0.4568, 0.5717] n=8
+  mean_size: mean=2.6986 range=[2.4253, 3.0919] n=8
+  n_events: mean=223045.6250 range=[172564.0000, 250649.0000] n=8
+  scaling_rel_diff: mean=0.0203 range=[0.0099, 0.0319] n=8
+
+== 2 varley_2.5 whole128 awake_closed (n=4) ==
+  tau: mean=2.7839 range=[2.2345, 3.7514] n=4
+  alpha: mean=3.6155 range=[3.1454, 4.1283] n=4
+  br_mr: mean=0.5144 range=[0.4708, 0.5436] n=4
+  mean_size: mean=2.6896 range=[2.4635, 2.9456] n=4
+  n_events: mean=216358.7500 range=[172564.0000, 236254.0000] n=4
+  scaling_rel_diff: mean=0.0198 range=[0.0149, 0.0319] n=4
+
+== 2 varley_2.5 whole128 awake_open (n=4) ==
+  tau: mean=2.9924 range=[2.1161, 3.6909] n=4
+  alpha: mean=3.8604 range=[3.3983, 4.3343] n=4
+  br_mr: mean=0.5141 range=[0.4568, 0.5717] n=4
+  mean_size: mean=2.7077 range=[2.4253, 3.0919] n=4
+  n_events: mean=229732.5000 range=[180322.0000, 250649.0000] n=4
+  scaling_rel_diff: mean=0.0208 range=[0.0099, 0.0280] n=4
+
+== 2 varley_2.5 whole128 anesthetized (n=4) ==
+  tau: mean=2.1188 range=[1.8679, 2.3690] n=4
+  alpha: mean=3.3675 range=[2.7577, 4.0066] n=4
+  br_mr: mean=0.5797 range=[0.4562, 0.6971] n=4
+  mean_size: mean=3.5753 range=[2.1606, 5.0346] n=4
+  n_events: mean=114160.5000 range=[72443.0000, 154560.0000] n=4
+  scaling_rel_diff: mean=0.0357 range=[0.0285, 0.0407] n=4
+
+== 2 varley_2.5 whole128 recovery_closed (n=4) ==
+  tau: mean=2.4744 range=[2.1329, 3.2954] n=4
+  alpha: mean=3.6115 range=[3.2824, 3.7800] n=4
+  br_mr: mean=0.5602 range=[0.5201, 0.5918] n=4
+  mean_size: mean=2.9372 range=[2.7900, 3.1397] n=4
+  n_events: mean=217737.5000 range=[168529.0000, 302204.0000] n=4
+  scaling_rel_diff: mean=0.0227 range=[0.0155, 0.0270] n=4
+
+== 2 varley_2.5 whole128 recovery_open (n=4) ==
+  tau: mean=2.9283 range=[2.2936, 3.3514] n=4
+  alpha: mean=3.8180 range=[3.4255, 4.1157] n=4
+  br_mr: mean=0.4949 range=[0.4375, 0.5549] n=4
+  mean_size: mean=2.7073 range=[2.5264, 2.9489] n=4
+  n_events: mean=263131.0000 range=[179693.0000, 336144.0000] n=4
+  scaling_rel_diff: mean=0.0148 range=[0.0079, 0.0184] n=4
+
+== 2 varley_2.5 FPN-noPCC awake (n=8) ==
+  tau: mean=3.9504 range=[3.1567, 4.7667] n=8
+  alpha: mean=3.3404 range=[2.8241, 4.6657] n=8
+  br_mr: mean=0.2332 range=[0.2111, 0.2695] n=8
+  mean_size: mean=1.4889 range=[1.4364, 1.5927] n=8
+
+== 2 matched_filter_empirical_sd_3.0 whole128 awake (n=8) ==
+  tau: mean=2.5164 range=[2.3152, 2.8510] n=8
+  alpha: mean=2.8004 range=[2.6511, 3.0370] n=8
+  br_mr: mean=0.4087 range=[0.3111, 0.4994] n=8
+  mean_size: mean=1.8412 range=[1.5409, 2.1330] n=8
+  n_events: mean=24089.2500 range=[17929.0000, 30667.0000] n=8
+  scaling_rel_diff: mean=0.0322 range=[0.0228, 0.0437] n=8
+
+== 2 matched_filter_empirical_sd_3.0 whole128 awake_closed (n=4) ==
+  tau: mean=2.4288 range=[2.3152, 2.5498] n=4
+  alpha: mean=2.7503 range=[2.6511, 2.9086] n=4
+  br_mr: mean=0.4239 range=[0.3218, 0.4994] n=4
+  mean_size: mean=1.9002 range=[1.6132, 2.1330] n=4
+  n_events: mean=22982.5000 range=[18488.0000, 27840.0000] n=4
+  scaling_rel_diff: mean=0.0286 range=[0.0228, 0.0355] n=4
+
+== 2 matched_filter_empirical_sd_3.0 whole128 awake_open (n=4) ==
+  tau: mean=2.6040 range=[2.3174, 2.8510] n=4
+  alpha: mean=2.8504 range=[2.6587, 3.0370] n=4
+  br_mr: mean=0.3935 range=[0.3111, 0.4752] n=4
+  mean_size: mean=1.7823 range=[1.5409, 2.0593] n=4
+  n_events: mean=25196.0000 range=[17929.0000, 30667.0000] n=4
+  scaling_rel_diff: mean=0.0357 range=[0.0260, 0.0437] n=4
+
+== 2 matched_filter_empirical_sd_3.0 whole128 anesthetized (n=4) ==
+  tau: mean=2.4769 range=[2.0364, 3.0864] n=4
+  alpha: mean=2.8294 range=[2.2535, 3.6403] n=4
+  br_mr: mean=0.4170 range=[0.2272, 0.5976] n=4
+  mean_size: mean=2.2842 range=[1.4132, 3.1737] n=4
+  n_events: mean=19195.7500 range=[5831.0000, 32838.0000] n=4
+  scaling_rel_diff: mean=0.0382 range=[0.0349, 0.0415] n=2
+
+== 2 matched_filter_empirical_sd_3.0 whole128 recovery_closed (n=4) ==
+  tau: mean=2.3259 range=[2.1563, 2.5064] n=4
+  alpha: mean=2.6867 range=[2.4079, 2.9656] n=4
+  br_mr: mean=0.4684 range=[0.4097, 0.5266] n=4
+  mean_size: mean=2.1473 range=[1.8785, 2.5120] n=4
+  n_events: mean=28870.0000 range=[21964.0000, 37965.0000] n=4
+  scaling_rel_diff: mean=0.0228 range=[0.0205, 0.0262] n=4
+
+== 2 matched_filter_empirical_sd_3.0 whole128 recovery_open (n=4) ==
+  tau: mean=2.4548 range=[2.2392, 2.6731] n=4
+  alpha: mean=2.8039 range=[2.5755, 2.9760] n=4
+  br_mr: mean=0.4160 range=[0.3404, 0.4809] n=4
+  mean_size: mean=1.9075 range=[1.6314, 2.1953] n=4
+  n_events: mean=28878.0000 range=[19631.0000, 33060.0000] n=4
+  scaling_rel_diff: mean=0.0216 range=[0.0186, 0.0271] n=4
+
+== 2 matched_filter_empirical_sd_3.0 FPN-noPCC awake (n=8) ==
+  tau: mean=3.6021 range=[3.0312, 4.6337] n=8
+  alpha: mean=3.6997 range=[3.4544, 4.3333] n=8
+  br_mr: mean=0.1398 range=[0.1119, 0.1667] n=8
+  mean_size: mean=1.2365 range=[1.1826, 1.2808] n=8
+
+== 2 matched_filter_empirical_sd_4.0 whole128 awake (n=8) ==
+  tau: mean=2.4729 range=[2.2703, 2.8770] n=8
+  alpha: mean=2.8386 range=[2.6057, 3.3143] n=8
+  br_mr: mean=0.4110 range=[0.2617, 0.5220] n=8
+  mean_size: mean=1.8705 range=[1.4101, 2.1956] n=8
+  n_events: mean=5348.1250 range=[2720.0000, 8103.0000] n=8
+  scaling_rel_diff: mean=0.0374 range=[0.0194, 0.0484] n=5
+
+== 2 matched_filter_empirical_sd_4.0 whole128 awake_closed (n=4) ==
+  tau: mean=2.3963 range=[2.2703, 2.6729] n=4
+  alpha: mean=2.7422 range=[2.6057, 3.0560] n=4
+  br_mr: mean=0.4299 range=[0.2954, 0.4988] n=4
+  mean_size: mean=1.9489 range=[1.5151, 2.1875] n=4
+  n_events: mean=5083.7500 range=[3606.0000, 7595.0000] n=4
+  scaling_rel_diff: mean=0.0349 range=[0.0194, 0.0444] n=3
+
+== 2 matched_filter_empirical_sd_4.0 whole128 awake_open (n=4) ==
+  tau: mean=2.5494 range=[2.3087, 2.8770] n=4
+  alpha: mean=2.9351 range=[2.6547, 3.3143] n=4
+  br_mr: mean=0.3921 range=[0.2617, 0.5220] n=4
+  mean_size: mean=1.7920 range=[1.4101, 2.1956] n=4
+  n_events: mean=5612.5000 range=[2720.0000, 8103.0000] n=4
+  scaling_rel_diff: mean=0.0410 range=[0.0337, 0.0484] n=2
+
+== 2 matched_filter_empirical_sd_4.0 whole128 anesthetized (n=4) ==
+  tau: mean=2.2394 range=[2.1894, 2.2894] n=2
+  alpha: mean=2.4216 range=[2.3433, 2.4999] n=2
+  br_mr: mean=0.3178 range=[0.1450, 0.5047] n=4
+  mean_size: mean=1.7925 range=[1.2537, 2.4102] n=4
+  n_events: mean=4664.5000 range=[279.0000, 9472.0000] n=4
+  scaling_rel_diff: mean=0.0265 range=[0.0177, 0.0353] n=2
+
+== 2 matched_filter_empirical_sd_4.0 whole128 recovery_closed (n=4) ==
+  tau: mean=2.3626 range=[2.1364, 2.5654] n=4
+  alpha: mean=2.7027 range=[2.4435, 2.9126] n=4
+  br_mr: mean=0.4193 range=[0.3500, 0.4820] n=4
+  mean_size: mean=1.9395 range=[1.6657, 2.2527] n=4
+  n_events: mean=6439.2500 range=[4235.0000, 7802.0000] n=4
+  scaling_rel_diff: mean=0.0413 range=[0.0343, 0.0565] n=4
+
+== 2 matched_filter_empirical_sd_4.0 whole128 recovery_open (n=4) ==
+  tau: mean=2.4047 range=[2.2073, 2.6794] n=4
+  alpha: mean=2.7975 range=[2.6040, 3.0076] n=4
+  br_mr: mean=0.4083 range=[0.3389, 0.4662] n=4
+  mean_size: mean=1.8651 range=[1.5719, 2.0948] n=4
+  n_events: mean=5461.5000 range=[3353.0000, 7537.0000] n=4
+  scaling_rel_diff: mean=0.0259 range=[0.0259, 0.0259] n=1
+
+== 2 matched_filter_empirical_sd_4.0 FPN-noPCC awake (n=8) ==
+  tau: mean=3.4249 range=[3.0419, 3.8965] n=8
+  alpha: mean=3.8061 range=[3.4390, 4.3498] n=8
+  br_mr: mean=0.1282 range=[0.0791, 0.1798] n=8
+  mean_size: mean=1.2043 range=[1.1183, 1.2853] n=8
+
+2 MF3.0 mf_sd_median distinct per-scan values: min=32.76 max=96.61 n_distinct=20
+2 varley_2.5 whole128 awake n_events mean=223046 range=[172564,250649]
+2 MF4.0 whole128 anesthetized n_events mean=4664 range=[279,9472]
+
+== 3 full sigma=0.9 (n=3) ==
+  own_tau: mean=1.4864 range=[1.4602, 1.5024] n=3
+  own_alpha: mean=2.1932 range=[2.1405, 2.2725] n=3
+  own_br_mr: mean=0.8980 range=[0.8940, 0.9021] n=3
+  own_mean_size: mean=11.3950 range=[10.1306, 12.2399] n=3
+  own_alpha_err_pct_vs_exact: mean=40.0357 range=[36.1908, 42.8709] n=3
+  own_tau_err_pct_vs_exact: mean=-0.7364 range=[-2.4995, 0.3436] n=3
+  scaling_dist_mf: mean=0.0985 range=[0.0723, 0.1249] n=3
+
+== 3 full sigma=1.0 (n=3) ==
+  own_tau: mean=1.1962 range=[1.1417, 1.2946] n=3
+  own_alpha: mean=2.0375 range=[2.0275, 2.0442] n=3
+  own_br_mr: mean=0.9578 range=[0.9569, 0.9595] n=3
+  own_mean_size: mean=75.9723 range=[74.7536, 77.3289] n=3
+  own_alpha_err_pct_vs_exact: mean=29.7688 range=[29.2482, 30.1894] n=3
+  own_tau_err_pct_vs_exact: mean=-20.1972 range=[-23.8628, -13.5826] n=3
+  scaling_dist_mf: mean=0.2885 range=[0.1960, 0.3403] n=3
+
+== 3 full sigma=1.1 (n=3) ==
+  own_tau: EMPTY
+  own_alpha: EMPTY
+  own_br_mr: mean=0.9923 range=[0.9922, 0.9924] n=3
+  own_mean_size: mean=424649.3719 range=[160134.5600, 667801.3333] n=3
+  own_alpha_err_pct_vs_exact: EMPTY
+  own_tau_err_pct_vs_exact: EMPTY
+  scaling_dist_mf: EMPTY
+
+== 3 subset sigma=0.9 (n=18) ==
+  own_tau: mean=1.8523 range=[1.5757, 2.0891] n=18
+  own_alpha: mean=2.1782 range=[1.8832, 2.3912] n=18
+  own_br_mr: mean=0.6673 range=[0.5594, 0.8641] n=18
+  own_mean_size: mean=4.8139 range=[3.0480, 10.3135] n=18
+  own_alpha_err_pct_vs_exact: mean=45.7644 range=[23.8457, 63.1696] n=18
+  own_tau_err_pct_vs_exact: mean=24.2978 range=[5.4892, 39.6189] n=18
+  scaling_dist_mf: mean=0.2354 range=[0.1200, 0.3907] n=18
+
+== 3 subset sigma=1.0 (n=18) ==
+  own_tau: mean=1.3979 range=[1.1153, 1.4952] n=18
+  own_alpha: mean=1.6414 range=[1.4496, 1.8024] n=18
+  own_br_mr: mean=0.8288 range=[0.7732, 0.9352] n=18
+  own_mean_size: mean=25.5168 range=[14.2700, 61.6059] n=18
+  own_alpha_err_pct_vs_exact: mean=-2.5272 range=[-19.1431, 16.0591] n=18
+  own_tau_err_pct_vs_exact: mean=-6.3875 range=[-25.5891, 0.2601] n=18
+  scaling_dist_mf: mean=0.1046 range=[0.0211, 0.2009] n=18
+
+== 3 subset sigma=1.1 (n=18) ==
+  own_tau: EMPTY
+  own_alpha: EMPTY
+  own_br_mr: mean=0.9487 range=[0.9319, 0.9804] n=18
+  own_mean_size: mean=148969.3712 range=[40552.2308, 289283.5000] n=18
+  own_alpha_err_pct_vs_exact: EMPTY
+  own_tau_err_pct_vs_exact: EMPTY
+  scaling_dist_mf: EMPTY
+
+3 full-1014 seeds: ['1', '2', '3']
+3 subset seeds: ['1', '2', '3']
+3 subset ids: ['rand128_s2001', 'rand128_s2002', 'rand128_s2003', 'rand128_s2004', 'rand128_s2005', 'score152_ref']

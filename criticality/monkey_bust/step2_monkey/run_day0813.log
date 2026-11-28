@@ -1,0 +1,86 @@
+09:46:13 PROVENANCE {"script": "run_step2_monkey.py", "filter": "pipeline.filter_session_mne (REAL MNE), per-condition ICA fits loaded, never refit", "mne_version": "1.13.2", "template": "Gaussian sigma 4 ms, amp 6.0, half-width 12 ms (exact sim pulse; NOT tuned to monkey data)", "template_norm": 15.975953242146325, "methods": ["matched_filter_empirical_sd_3.0", "matched_filter_empirical_sd_4.0", "varley_2.5"], "fit": "our_pipeline.fit_row_ours(seed=0)", "mr": "pipeline.branching_estimates one-step (br_mr); br_beggs is the branching parameter sigma (Beggs & Plenz 2003)", "baseline": "copied from mr_percondition/mr_results.csv + avalanche_fits.csv + avalanche_fits_detail.json; tau_exact/alpha_exact recomputed from RECORDED xmin/xmax via our_pipeline.exact_*_target; gamma_collapse/collapse_error/scaling_rel_diff from detail JSON gamma_collapse_op (fit_row_ours definition, same as new methods)", "started_utc": "2026-11-28 09:46:13 UTC"}
+09:46:13 START day-20120813KT
+09:47:30   day-20120813KT Session1: MNE filtered (128, 3353640) (76s)
+09:47:31   day-20120813KT Session1 awake_open: cleaned (128, 682015) removed=5 (78s)
+09:47:33   day-20120813KT Session1 awake_open: MF build (2s) SD(emp) median=51.96 p10=47.64 p90=60.06
+09:47:58   day-20120813KT Session1 awake_open: varley 2.5 SD events=180322 (24s)
+09:47:58   day-20120813KT Session1 awake_open: matched_filter_empirical_sd_3.0 events=17929 saved 20120813KT_Session1_awake_open_mf_emp3.0.npy
+09:48:00     awake_open whole128 matched_filter_empirical_sd_3.0: tau=2.851033323667723 alpha=2.926045788903621 mr=0.31658926249303365 mean_size=1.5976653003029764 n_av=11222 missing=0
+09:48:00     awake_open FPN-noPCC matched_filter_empirical_sd_3.0: tau=3.2555271831115102 alpha=3.685706260680771 mr=0.11948391922213912 mean_size=1.1968503937007875 n_av=3937 missing=0
+09:48:01     awake_open FTN-noPCC matched_filter_empirical_sd_3.0: tau=2.7200913097563753 alpha=3.090274116589158 mr=0.2454657510125022 mean_size=1.437799043062201 n_av=2926 missing=0
+09:48:01   day-20120813KT Session1 awake_open: matched_filter_empirical_sd_4.0 events=2720 saved 20120813KT_Session1_awake_open_mf_emp4.0.npy
+09:48:02     awake_open whole128 matched_filter_empirical_sd_4.0: tau=2.876952417601736 alpha=3.314258276818622 mr=0.2616675406397483 mean_size=1.410057024364956 n_av=1929 missing=0
+09:48:02     awake_open FPN-noPCC matched_filter_empirical_sd_4.0: tau=3.8964610138320595 alpha=4.349752116686796 mr=0.07914572864321608 mean_size=1.118279569892473 n_av=651 missing=0
+09:48:02     awake_open FTN-noPCC matched_filter_empirical_sd_4.0: tau=None alpha=None mr=0.2315340909090909 mean_size=1.4277929155313351 n_av=367 missing=1
+09:48:02   day-20120813KT Session1 awake_open: varley_2.5 events=180322 saved 20120813KT_Session1_awake_open_varley2.5.npy
+09:48:31     awake_open whole128 varley_2.5: tau=3.690903916986334 alpha=4.334277770845106 mr=0.47435456110154905 mean_size=2.5232564647934623 n_av=71464 missing=0
+09:48:36     awake_open FPN-noPCC varley_2.5: tau=3.1567489737505787 alpha=2.989809299590446 mr=0.219481966081486 mean_size=1.457646097509306 n_av=33043 missing=0
+09:48:44     awake_open FTN-noPCC varley_2.5: tau=2.3769369003067062 alpha=2.779427462956306 mr=0.30281874029383066 mean_size=1.670871891266628 n_av=27664 missing=0
+09:48:46   day-20120813KT Session1 awake_closed: cleaned (128, 698932) removed=4 (152s)
+09:48:50   day-20120813KT Session1 awake_closed: MF build (4s) SD(emp) median=54.21 p10=51.49 p90=58.66
+09:49:32   day-20120813KT Session1 awake_closed: varley 2.5 SD events=172564 (41s)
+09:49:32   day-20120813KT Session1 awake_closed: matched_filter_empirical_sd_3.0 events=18488 saved 20120813KT_Session1_awake_closed_mf_emp3.0.npy
+09:49:37     awake_closed whole128 matched_filter_empirical_sd_3.0: tau=2.3647379927762384 alpha=2.7133588809806746 mr=0.4417203042715038 mean_size=1.9588895952532317 n_av=9438 missing=0
+09:49:38     awake_closed FPN-noPCC matched_filter_empirical_sd_3.0: tau=3.5575079733292614 alpha=3.5663792208889933 mr=0.15320874471086038 mean_size=1.2635782747603834 n_av=3756 missing=0
+09:49:39     awake_closed FTN-noPCC matched_filter_empirical_sd_3.0: tau=2.460784217512594 alpha=2.8534381649001674 mr=0.3027624309392265 mean_size=1.6312104034678225 n_av=2999 missing=0
+09:49:39   day-20120813KT Session1 awake_closed: matched_filter_empirical_sd_4.0 events=4145 saved 20120813KT_Session1_awake_closed_mf_emp4.0.npy
+09:49:42     awake_closed whole128 matched_filter_empirical_sd_4.0: tau=2.3121212121367347 alpha=2.6318443006122973 mr=0.46194623248769406 mean_size=2.0683632734530937 n_av=2004 missing=0
+09:49:43     awake_closed FPN-noPCC matched_filter_empirical_sd_4.0: tau=3.0418670749145145 alpha=3.4389850840052105 mr=0.1797945205479452 mean_size=1.2853403141361257 n_av=764 missing=0
+09:49:43     awake_closed FTN-noPCC matched_filter_empirical_sd_4.0: tau=2.303183390514699 alpha=2.6748009057103856 mr=0.3314253005151689 mean_size=1.7294469357249627 n_av=669 missing=0
+09:49:43   day-20120813KT Session1 awake_closed: varley_2.5 events=172564 saved 20120813KT_Session1_awake_closed_varley2.5.npy
+09:50:12     awake_closed whole128 varley_2.5: tau=2.5017801962476263 alpha=3.5297928101844205 mr=0.5333804597544894 mean_size=2.6671818729810353 n_av=64699 missing=0
+09:50:19     awake_closed FPN-noPCC varley_2.5: tau=4.104623623820261 alpha=4.665674778471392 mr=0.23277839680146817 mean_size=1.4768870684610884 n_av=30762 missing=0
+09:50:23     awake_closed FTN-noPCC varley_2.5: tau=2.431186008832267 alpha=2.666442466366012 mr=0.3791811242192922 mean_size=1.903015621084287 n_av=23942 missing=0
+09:51:19   day-20120813KT Session2: MNE filtered (128, 3533856) (305s)
+09:51:20   day-20120813KT Session2 anesthetized: cleaned (128, 574007) removed=5 (307s)
+09:51:22   day-20120813KT Session2 anesthetized: MF build (2s) SD(emp) median=75.02 p10=67.94 p90=83.17
+09:51:45   day-20120813KT Session2 anesthetized: varley 2.5 SD events=150665 (23s)
+09:51:46   day-20120813KT Session2 anesthetized: matched_filter_empirical_sd_3.0 events=32838 saved 20120813KT_Session2_anesthetized_mf_emp3.0.npy
+09:51:52     anesthetized whole128 matched_filter_empirical_sd_3.0: tau=2.0494953860629943 alpha=2.2584137173217456 mr=0.5976406951317758 mean_size=3.1736735285590028 n_av=10347 missing=0
+09:51:54     anesthetized FPN-noPCC matched_filter_empirical_sd_3.0: tau=3.1477443293776317 alpha=2.9634881881191797 mr=0.2217895465559017 mean_size=1.443245011449133 n_av=6114 missing=0
+09:51:56     anesthetized FTN-noPCC matched_filter_empirical_sd_3.0: tau=1.9890364973363137 alpha=2.309877500932381 mr=0.43508114856429464 mean_size=2.293116985082439 n_av=3821 missing=0
+09:51:56   day-20120813KT Session2 anesthetized: matched_filter_empirical_sd_4.0 events=9472 saved 20120813KT_Session2_anesthetized_mf_emp4.0.npy
+09:51:58     anesthetized whole128 matched_filter_empirical_sd_4.0: tau=2.1894294873633955 alpha=2.3432922564814476 mr=0.5046724276527331 mean_size=2.410178117048346 n_av=3930 missing=0
+09:51:59     anesthetized FPN-noPCC matched_filter_empirical_sd_4.0: tau=3.609313184287673 alpha=3.3965932878841074 mr=0.15457950289410963 mean_size=1.2752341311134234 n_av=1922 missing=0
+09:52:00     anesthetized FTN-noPCC matched_filter_empirical_sd_4.0: tau=2.112455122780974 alpha=2.4652306300019724 mr=0.3551020408163265 mean_size=1.9454265949269793 n_av=1301 missing=0
+09:52:00   day-20120813KT Session2 anesthetized: varley_2.5 events=150665 saved 20120813KT_Session2_anesthetized_varley2.5.npy
+09:52:14     anesthetized whole128 varley_2.5: tau=1.8679122550391445 alpha=2.7688567591618387 mr=0.6971491663630094 mean_size=5.0345853104324 n_av=29926 missing=0
+09:52:17     anesthetized FPN-noPCC varley_2.5: tau=2.1362902858272297 alpha=2.468606955888511 mr=0.36165771761324966 mean_size=1.9594006527544259 n_av=20222 missing=0
+09:52:21     anesthetized FTN-noPCC varley_2.5: tau=1.8385756261931825 alpha=2.152118443093734 mr=0.5260470310179213 mean_size=3.1381238524453345 n_av=11982 missing=0
+09:52:23   day-20120813KT Session2 recovery_closed: cleaned (128, 600600) removed=5 (370s)
+09:52:25   day-20120813KT Session2 recovery_closed: MF build (2s) SD(emp) median=36.07 p10=28.20 p90=51.05
+09:52:57   day-20120813KT Session2 recovery_closed: varley 2.5 SD events=168529 (31s)
+09:52:57   day-20120813KT Session2 recovery_closed: matched_filter_empirical_sd_3.0 events=26700 saved 20120813KT_Session2_recovery_closed_mf_emp3.0.npy
+09:53:02     recovery_closed whole128 matched_filter_empirical_sd_3.0: tau=2.156348997022895 alpha=2.407865197857092 mr=0.5265614883974512 mean_size=2.5119954840530623 n_av=10629 missing=0
+09:53:03     recovery_closed FPN-noPCC matched_filter_empirical_sd_3.0: tau=2.6952766891817896 alpha=3.0815152667401615 mr=0.2036480686695279 mean_size=1.3782592728608152 n_av=5446 missing=0
+09:53:05     recovery_closed FTN-noPCC matched_filter_empirical_sd_3.0: tau=2.4599084702021585 alpha=2.6298417959139417 mr=0.34030738720872583 mean_size=1.7866776768510872 n_av=3633 missing=0
+09:53:05   day-20120813KT Session2 recovery_closed: matched_filter_empirical_sd_4.0 events=6945 saved 20120813KT_Session2_recovery_closed_mf_emp4.0.npy
+09:53:08     recovery_closed whole128 matched_filter_empirical_sd_4.0: tau=2.136383293238402 alpha=2.4435187463369172 mr=0.4819777857398782 mean_size=2.252675964969186 n_av=3083 missing=0
+09:53:08     recovery_closed FPN-noPCC matched_filter_empirical_sd_4.0: tau=2.9289272143603196 alpha=3.194156164572719 mr=0.16795983569146508 mean_size=1.2794316644113668 n_av=1478 missing=0
+09:53:09     recovery_closed FTN-noPCC matched_filter_empirical_sd_4.0: tau=2.706173257564334 alpha=3.381275805621004 mr=0.3264949803579223 mean_size=1.672077922077922 n_av=924 missing=0
+09:53:09   day-20120813KT Session2 recovery_closed: varley_2.5 events=168529 saved 20120813KT_Session2_recovery_closed_varley2.5.npy
+09:53:35     recovery_closed whole128 varley_2.5: tau=2.2793502424085097 alpha=3.282380405279184 mr=0.5848484784127665 mean_size=3.009338952180279 n_av=56002 missing=0
+09:53:40     recovery_closed FPN-noPCC varley_2.5: tau=2.4186441609228617 alpha=2.805450580105313 mr=0.2764164810352927 mean_size=1.6087201720066264 n_av=28371 missing=0
+09:53:44     recovery_closed FTN-noPCC varley_2.5: tau=2.600570523007247 alpha=2.6528829227850204 mr=0.36683982220318107 mean_size=1.8540264860926585 n_av=23333 missing=0
+09:53:50   day-20120813KT Session3: MNE filtered (128, 983265) (456s)
+09:53:53   day-20120813KT Session3 recovery_open: cleaned (128, 898198) removed=5 (459s)
+09:53:59   day-20120813KT Session3 recovery_open: MF build (6s) SD(emp) median=54.15 p10=50.77 p90=57.80
+09:54:52   day-20120813KT Session3 recovery_open: varley 2.5 SD events=271173 (53s)
+09:54:52   day-20120813KT Session3 recovery_open: matched_filter_empirical_sd_3.0 events=33000 saved 20120813KT_Session3_recovery_open_mf_emp3.0.npy
+09:54:57     recovery_open whole128 matched_filter_empirical_sd_3.0: tau=2.2392132893685672 alpha=2.5755152742139713 mr=0.4809437660183929 mean_size=2.1953166577967003 n_av=15032 missing=0
+09:54:58     recovery_open FPN-noPCC matched_filter_empirical_sd_3.0: tau=3.9637911905950465 alpha=3.2204643125955372 mr=0.18616330418218027 mean_size=1.3496533795493935 n_av=6924 missing=0
+09:55:00     recovery_open FTN-noPCC matched_filter_empirical_sd_3.0: tau=2.4139623822829654 alpha=3.2488664831270664 mr=0.3100558659217877 mean_size=1.6530066815144766 n_av=4490 missing=0
+09:55:00   day-20120813KT Session3 recovery_open: matched_filter_empirical_sd_4.0 events=7537 saved 20120813KT_Session3_recovery_open_mf_emp4.0.npy
+09:55:03     recovery_open whole128 matched_filter_empirical_sd_4.0: tau=2.2560904467476792 alpha=2.6040178766640225 mr=0.4535302848257827 mean_size=2.094774874930517 n_av=3598 missing=0
+09:55:03     recovery_open FPN-noPCC matched_filter_empirical_sd_4.0: tau=2.963124007538348 alpha=3.339383460676008 mr=0.15252248728979273 mean_size=1.2697406340057638 n_av=1735 missing=0
+09:55:04     recovery_open FTN-noPCC matched_filter_empirical_sd_4.0: tau=2.337826927251472 alpha=2.7623072699134297 mr=0.27937219730941704 mean_size=1.6377118644067796 n_av=944 missing=0
+09:55:04   day-20120813KT Session3 recovery_open: varley_2.5 events=271173 saved 20120813KT_Session3_recovery_open_varley2.5.npy
+09:55:52     recovery_open whole128 varley_2.5: tau=2.7691175406123607 alpha=3.652585624158028 mr=0.5548720652215956 mean_size=2.9488788359903433 n_av=91958 missing=0
+09:56:05     recovery_open FPN-noPCC varley_2.5: tau=2.3830031040022708 alpha=2.794020581486222 mr=0.280017855841411 mean_size=1.6290075347049806 n_av=46319 missing=0
+09:56:16     recovery_open FTN-noPCC varley_2.5: tau=3.911275884469996 alpha=2.6832310425611032 mr=0.3364420695473886 mean_size=1.8032720608053474 n_av=37102 missing=0
+09:56:16 DONE day-20120813KT (603s) rows=45
+09:56:16 DAY DONE 20120813KT rows=45
+09:56:16 WROTE /home/reza/zfs-1tb/connectome-neurotycho/monkey_bust/step2_monkey/threshold_sweep_new.csv rows=45
+09:56:17 BASELINE rows copied=60
+09:56:17 WROTE /home/reza/zfs-1tb/connectome-neurotycho/monkey_bust/step2_monkey/threshold_sweep.csv rows=105
+09:56:17 TOTAL 604s

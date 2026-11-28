@@ -1,0 +1,7 @@
+p= 0.02843289 n_steps= 40000
+adj loaded 0.0s
+regen 1.3s shape=(1014, 40000) n_events=394996
+verified sizes: True durs: True moff: True
+full fit 21.7s tau=1.2946004679095748 alpha=2.0275342998299006 mean=77.3 mr=0.959 n_av=5108
+subset128 fit 5.8s tau=1.3501081909649282 alpha=1.6328759609313273 mean=20.2 mr=0.829 n_av=2609
+PROBE DONE

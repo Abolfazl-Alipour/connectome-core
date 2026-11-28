@@ -1,0 +1,136 @@
+09:03:40 CALIBRATION sigma=1.0 mean_size=69.19 -> lam=0.002168/ms (recorded 0.002168)
+09:03:40 PROVENANCE {"script": "run_pathb_threshold_sweep.py", "source_script": "run_pathb_new_raster.py (copied, threshold sweep only)", "pipeline_py_md5": "bec60496ab0dd8564f2d60b1e8a78a00", "mne_version": "1.13.2", "lam_per_ms": 0.002167990345216329, "lam_recorded": 0.002168, "lam_matches_recorded": true, "target_rate_per_ms": 0.15, "T_bins": 900000, "n_units": 128, "pulse_sigma_ms": 4.0, "pulse_amp": 6.0, "thresholds": [4.0, 3.0, 2.5, 2.0], "R": 0.75, "raster": "pipeline.coherence_raster (per-pulse, Nov 27 2026)", "fit": "our_pipeline.fit_row_ours (own fixed-range MLE)", "traces_saved": false, "started_utc": "2026-11-28 09:03:40 UTC"}
+09:03:41 START sim_s1.0_seed12345_thr_sweep lam=0.002168
+09:03:42   sim_s1.0_seed12345_thr_sweep: sim done (0.9s) true_spikes(raster)=113249 raw=125270 rate=0.1258/ms cap_hits=32 true_mean_size_counts=65.45 true_mean_size_raster=60.40 true_n_av=1875
+09:03:51   sim_s1.0_seed12345_thr_sweep: synthesis done (8.8s)
+09:04:00   sim_s1.0_seed12345_thr_sweep: MNE filter done (9.2s) mne=1.13.2
+09:04:00   sim_s1.0_seed12345_thr_sweep: segment merge loss 0.727 (30967 segs / 113249 spikes) (0.2s)
+09:05:03   sim_s1.0_seed12345_thr_sweep: thr=4.0 events=48915 recall=0.623 precision=0.972 n_av=2810 mean_size=17.41 tau=1.5626087422505905 alpha=1.7623364600312277 (62.7s)
+09:06:10   sim_s1.0_seed12345_thr_sweep: thr=3.0 events=49228 recall=0.624 precision=0.967 n_av=3021 mean_size=16.30 tau=1.4902217191699527 alpha=1.8075202541303967 (67.0s)
+09:07:17   sim_s1.0_seed12345_thr_sweep: thr=2.5 events=52464 recall=0.624 precision=0.907 n_av=5154 mean_size=10.18 tau=1.541884417098851 alpha=1.8633757990164523 (66.9s)
+09:08:41   sim_s1.0_seed12345_thr_sweep: thr=2.0 events=87591 recall=0.624 precision=0.546 n_av=21543 mean_size=4.07 tau=1.99696867168377 alpha=2.400142091647118 (84.0s)
+09:08:41 DONE sim_s1.0_seed12345_thr_sweep (300s)
+09:08:41 DONE sigma=1.0 seed=12345 thr=4.0 tau=1.5626087422505905 alpha=1.7623364600312277 mean_size=17.41
+09:08:41 DONE sigma=1.0 seed=12345 thr=3.0 tau=1.4902217191699527 alpha=1.8075202541303967 mean_size=16.30
+09:08:41 DONE sigma=1.0 seed=12345 thr=2.5 tau=1.541884417098851 alpha=1.8633757990164523 mean_size=10.18
+09:08:41 DONE sigma=1.0 seed=12345 thr=2.0 tau=1.99696867168377 alpha=2.400142091647118 mean_size=4.07
+09:08:41 VERDICT {
+ "4.0": {
+  "gate_bar": "FAIL",
+  "tau_pass": true,
+  "alpha_pass": false,
+  "ci_pass": null,
+  "scaling_pass_all_critical": true,
+  "program_bar": "FAIL",
+  "tau_values": [
+   1.5626087422505905
+  ],
+  "alpha_values": [
+   1.7623364600312277
+  ],
+  "alpha_err_pct_vs_exact": [
+   15.438985892934804
+  ],
+  "mean_size_values": [
+   17.40747330960854
+  ],
+  "true_mean_size_values": [
+   65.44932079414838
+  ],
+  "recall_values": [
+   0.6234331088510472
+  ],
+  "precision_values": [
+   0.9719105738443705
+  ]
+ },
+ "3.0": {
+  "gate_bar": "FAIL",
+  "tau_pass": true,
+  "alpha_pass": false,
+  "ci_pass": null,
+  "scaling_pass_all_critical": true,
+  "program_bar": "FAIL",
+  "tau_values": [
+   1.4902217191699527
+  ],
+  "alpha_values": [
+   1.8075202541303967
+  ],
+  "alpha_err_pct_vs_exact": [
+   18.398676898539275
+  ],
+  "mean_size_values": [
+   16.295266468056933
+  ],
+  "true_mean_size_values": [
+   65.44932079414838
+  ],
+  "recall_values": [
+   0.6237886582881274
+  ],
+  "precision_values": [
+   0.9665927720512304
+  ]
+ },
+ "2.5": {
+  "gate_bar": "FAIL",
+  "tau_pass": true,
+  "alpha_pass": true,
+  "ci_pass": null,
+  "scaling_pass_all_critical": true,
+  "program_bar": "FAIL",
+  "tau_values": [
+   1.541884417098851
+  ],
+  "alpha_values": [
+   1.8633757990164523
+  ],
+  "alpha_err_pct_vs_exact": [
+   8.030965726159529
+  ],
+  "mean_size_values": [
+   10.179278230500582
+  ],
+  "true_mean_size_values": [
+   65.44932079414838
+  ],
+  "recall_values": [
+   0.6237886582881274
+  ],
+  "precision_values": [
+   0.9072914601086175
+  ]
+ },
+ "2.0": {
+  "gate_bar": "FAIL",
+  "tau_pass": false,
+  "alpha_pass": false,
+  "ci_pass": null,
+  "scaling_pass_all_critical": true,
+  "program_bar": "FAIL",
+  "tau_values": [
+   1.99696867168377
+  ],
+  "alpha_values": [
+   2.400142091647118
+  ],
+  "alpha_err_pct_vs_exact": [
+   36.97794595861985
+  ],
+  "mean_size_values": [
+   4.065868263473054
+  ],
+  "true_mean_size_values": [
+   65.44932079414838
+  ],
+  "recall_values": [
+   0.6237886582881274
+  ],
+  "precision_values": [
+   0.5456467974398439
+  ]
+ }
+}
+09:08:41 WROTE /home/reza/zfs-1tb/connectome-neurotycho/monkey_bust/step1_threshold/pathb_threshold_sweep.csv
+09:08:41 TOTAL 301s

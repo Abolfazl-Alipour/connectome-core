@@ -1,0 +1,229 @@
+CSV rows: 63  errors: 0
+regen_verified False count: 0
+repro maxdiff nonzero: []
+
+== full sigma=0.9 n_cells=3 ==
+  own_tau              mean 1.4864  min 1.4602  max 1.5024  sd 0.0229  n=3
+  own_alpha            mean 2.1932  min 2.1405  max 2.2725  sd 0.0699  n=3
+  own_br_mr            mean 0.8980  min 0.8940  max 0.9021  sd 0.0040  n=3
+  own_br_beggs         mean 1.3817  min 1.3762  max 1.3912  sd 0.0082  n=3
+  own_mean_size        mean 11.3950  min 10.1306  max 12.2399  sd 1.1155  n=3
+  own_gamma_collapse   mean 2.1067  min 2.0900  max 2.1200  sd 0.0153  n=3
+  own_collapse_error   mean 0.0233  min 0.0217  max 0.0263  sd 0.0026  n=3
+  exp_rel_resid        mean 0.2263  min 0.1523  max 0.2818  sd 0.0667  n=3
+  scaling_dist_mf      mean 0.0985  min 0.0723  max 0.1249  sd 0.0263  n=3
+  scaling_pos_mf       mean 1.2848  min 1.2259  max 1.3602  sd 0.0687  n=3
+  own_n_avalanches     mean 7248.0000  min 7186.0000  max 7372.0000  sd 107.3872  n=3
+  own_gamma_reg        mean 2.0016  min 1.9907  max 2.0150  sd 0.0123  n=3
+
+== full sigma=1.0 n_cells=3 ==
+  own_tau              mean 1.1962  min 1.1417  max 1.2946  sd 0.0854  n=3
+  own_alpha            mean 2.0375  min 2.0275  max 2.0442  sd 0.0088  n=3
+  own_br_mr            mean 0.9578  min 0.9569  max 0.9595  sd 0.0015  n=3
+  own_br_beggs         mean 1.2220  min 1.2170  max 1.2300  sd 0.0071  n=3
+  own_mean_size        mean 75.9723  min 74.7536  max 77.3289  sd 1.2932  n=3
+  own_gamma_collapse   mean 2.0700  min 2.0000  max 2.1400  sd 0.0700  n=3
+  own_collapse_error   mean 0.0207  min 0.0157  max 0.0256  sd 0.0050  n=3
+  exp_rel_resid        mean 2.0491  min 0.7347  max 2.8572  sd 1.1482  n=3
+  scaling_dist_mf      mean 0.2885  min 0.1960  max 0.3403  sd 0.0803  n=3
+  scaling_pos_mf       mean 1.0157  min 0.9974  max 1.0508  sd 0.0304  n=3
+  own_n_avalanches     mean 5113.0000  min 5105.0000  max 5126.0000  sd 11.3578  n=3
+  own_gamma_reg        mean 1.9476  min 1.9108  max 2.0106  sd 0.0548  n=3
+
+== full sigma=1.1 n_cells=3 ==
+  own_tau              n=0
+  own_alpha            n=0
+  own_br_mr            mean 0.9923  min 0.9922  max 0.9924  sd 0.0001  n=3
+  own_br_beggs         mean 1.0090  min 1.0088  max 1.0091  sd 0.0002  n=3
+  own_mean_size        mean 424649.3719  min 160134.5600  max 667801.3333  sd 254506.7125  n=3
+  own_gamma_collapse   n=0
+  own_collapse_error   n=0
+  exp_rel_resid        n=0
+  scaling_dist_mf      n=0
+  scaling_pos_mf       n=0
+  own_n_avalanches     mean 13.3333  min 6.0000  max 25.0000  sd 10.2144  n=3
+  own_gamma_reg        n=0
+
+== rand128 sigma=0.9 n_cells=15 ==
+  own_tau              mean 1.9020  min 1.7665  max 2.0891  sd 0.1116  n=15
+  own_alpha            mean 2.2344  min 2.0249  max 2.3912  sd 0.1009  n=15
+  own_br_mr            mean 0.6292  min 0.5594  max 0.6705  sd 0.0329  n=15
+  own_br_beggs         mean 1.2752  min 1.2581  max 1.2998  sd 0.0112  n=15
+  own_mean_size        mean 3.8442  min 3.0480  max 4.3998  sd 0.3861  n=15
+  own_gamma_collapse   mean 1.3553  min 1.2700  max 1.4500  sd 0.0434  n=15
+  own_collapse_error   mean 0.0062  min 0.0044  max 0.0104  sd 0.0016  n=15
+  exp_rel_resid        mean 0.0728  min 0.0126  max 0.1926  sd 0.0577  n=15
+  scaling_dist_mf      mean 0.2547  min 0.1581  max 0.3907  sd 0.0732  n=15
+  scaling_pos_mf       mean 1.5074  min 1.2602  max 1.7152  sd 0.1314  n=15
+  own_n_avalanches     mean 2771.7333  min 2642.0000  max 2846.0000  sd 67.2994  n=15
+  own_gamma_reg        mean 1.3176  min 1.2363  max 1.4124  sd 0.0443  n=15
+  per-subset-mean own_tau        mean 1.9020 min 1.8420 max 1.9656
+  per-subset-mean own_mean_size  mean 3.8442 min 3.3398 max 4.1297
+  per-subset-mean own_br_mr      mean 0.6292 min 0.5753 max 0.6581
+
+== rand128 sigma=1.0 n_cells=15 ==
+  own_tau              mean 1.4399  min 1.3501  max 1.4952  sd 0.0470  n=15
+  own_alpha            mean 1.6469  min 1.5696  max 1.8024  sd 0.0574  n=15
+  own_br_mr            mean 0.8080  min 0.7732  max 0.8293  sd 0.0166  n=15
+  own_br_beggs         mean 1.3005  min 1.2722  max 1.3178  sd 0.0133  n=15
+  own_mean_size        mean 18.5019  min 14.2700  max 21.6569  sd 2.2540  n=15
+  own_gamma_collapse   mean 1.4140  min 1.3700  max 1.4700  sd 0.0244  n=15
+  own_collapse_error   mean 0.0089  min 0.0066  max 0.0121  sd 0.0017  n=15
+  exp_rel_resid        mean 0.0758  min 0.0055  max 0.2975  sd 0.0951  n=15
+  scaling_dist_mf      mean 0.1042  min 0.0211  max 0.1331  sd 0.0356  n=15
+  scaling_pos_mf       mean 0.7754  min 0.6860  max 0.9369  sd 0.0651  n=15
+  own_n_avalanches     mean 2738.5333  min 2609.0000  max 3060.0000  sd 148.2232  n=15
+  own_gamma_reg        mean 1.3886  min 1.3459  max 1.4380  sd 0.0229  n=15
+  per-subset-mean own_tau        mean 1.4399 min 1.3856 max 1.4782
+  per-subset-mean own_mean_size  mean 18.5019 min 14.6665 max 20.8720
+  per-subset-mean own_br_mr      mean 0.8080 min 0.7789 max 0.8253
+
+== rand128 sigma=1.1 n_cells=15 ==
+  own_tau              n=0
+  own_alpha            n=0
+  own_br_mr            mean 0.9424  min 0.9319  max 0.9474  sd 0.0055  n=15
+  own_br_beggs         mean 1.0774  min 1.0686  max 1.0964  sd 0.0096  n=15
+  own_mean_size        mean 132073.7430  min 40552.2308  max 289283.5000  sd 70384.8169  n=15
+  own_gamma_collapse   n=0
+  own_collapse_error   n=0
+  exp_rel_resid        n=0
+  scaling_dist_mf      n=0
+  scaling_pos_mf       n=0
+  own_n_avalanches     mean 5.0667  min 2.0000  max 13.0000  sd 2.8402  n=15
+  own_gamma_reg        n=0
+  per-subset-mean own_mean_size  mean 132073.7430 min 96298.8500 max 181749.3222
+  per-subset-mean own_br_mr      mean 0.9424 min 0.9329 max 0.9472
+
+== score152_ref sigma=0.9 n_cells=3 ==
+  own_tau              mean 1.6042  min 1.5757  max 1.6437  sd 0.0353  n=3
+  own_alpha            mean 1.8975  min 1.8832  max 1.9116  sd 0.0142  n=3
+  own_br_mr            mean 0.8578  min 0.8492  max 0.8641  sd 0.0077  n=3
+  own_br_beggs         mean 1.2537  min 1.2481  max 1.2592  sd 0.0056  n=3
+  own_mean_size        mean 9.6628  min 8.5733  max 10.3135  sd 0.9494  n=3
+  own_gamma_collapse   mean 1.5333  min 1.5100  max 1.5600  sd 0.0252  n=3
+  own_collapse_error   mean 0.0098  min 0.0094  max 0.0103  sd 0.0005  n=3
+  exp_rel_resid        mean 0.0150  min 0.0012  max 0.0370  sd 0.0192  n=3
+  scaling_dist_mf      mean 0.1391  min 0.1200  max 0.1681  sd 0.0255  n=3
+  scaling_pos_mf       mean 1.0730  min 1.0474  max 1.1033  sd 0.0282  n=3
+  own_n_avalanches     mean 2379.6667  min 2345.0000  max 2421.0000  sd 38.4361  n=3
+  own_gamma_reg        mean 1.5019  min 1.4706  max 1.5322  sd 0.0308  n=3
+
+== score152_ref sigma=1.0 n_cells=3 ==
+  own_tau              mean 1.1878  min 1.1153  max 1.3036  sd 0.1014  n=3
+  own_alpha            mean 1.6140  min 1.4496  max 1.7125  sd 0.1433  n=3
+  own_br_mr            mean 0.9327  min 0.9303  max 0.9352  sd 0.0024  n=3
+  own_br_beggs         mean 1.1691  min 1.1638  max 1.1742  sd 0.0052  n=3
+  own_mean_size        mean 60.5913  min 59.5835  max 61.6059  sd 1.0112  n=3
+  own_gamma_collapse   mean 1.5400  min 1.4900  max 1.6200  sd 0.0700  n=3
+  own_collapse_error   mean 0.0092  min 0.0079  max 0.0104  sd 0.0012  n=3
+  exp_rel_resid        mean 1.5424  min 0.5025  max 2.9985  sd 1.2990  n=3
+  scaling_dist_mf      mean 0.1066  min 0.0470  max 0.2009  sd 0.0826  n=3
+  scaling_pos_mf       mean 0.6331  min 0.4668  max 0.7730  sd 0.1548  n=3
+  own_n_avalanches     mean 1834.0000  min 1807.0000  max 1868.0000  sd 31.0966  n=3
+  own_gamma_reg        mean 1.4999  min 1.4635  max 1.5617  sd 0.0538  n=3
+
+== score152_ref sigma=1.1 n_cells=3 ==
+  own_tau              n=0
+  own_alpha            n=0
+  own_br_mr            mean 0.9803  min 0.9801  max 0.9804  sd 0.0002  n=3
+  own_br_beggs         mean 1.0226  min 1.0223  max 1.0227  sd 0.0002  n=3
+  own_mean_size        mean 233447.5119  min 155303.2857  max 272659.0000  sd 67675.0286  n=3
+  own_gamma_collapse   n=0
+  own_collapse_error   n=0
+  exp_rel_resid        n=0
+  scaling_dist_mf      n=0
+  scaling_pos_mf       n=0
+  own_n_avalanches     mean 5.0000  min 4.0000  max 7.0000  sd 1.7321  n=3
+  own_gamma_reg        n=0
+
+== monkey whole128 AWAKE (8) ==
+  tau           mean 2.4111  min 2.2127  max 2.8034  sd 0.2155  n=8
+  alpha         mean 2.8680  min 2.5675  max 3.8084  sd 0.3976  n=8
+  mean_size     mean 2.0255  min 1.6431  max 2.3996  sd 0.3111  n=8
+  gamma_coll    mean 1.4250  min 1.3000  max 1.5000  sd 0.0707  n=8
+  collapse_err  mean 0.0170  min 0.0058  max 0.0251  sd 0.0068  n=8
+  MR            mean 0.4201  min 0.3086  max 0.5146  sd 0.0807  n=8
+  beggs         mean 1.2233  min 1.1588  max 1.2621  sd 0.0449  n=8
+  n_av          mean 10794.5000  min 7369.0000  max 13103.0000  sd 2051.1298  n=8
+  scaling_dist_MF mean 0.4564  min 0.1187  max 0.7995  sd 0.1993  n=8
+  scaling_pos_MF  mean 2.3018  min 1.9444  max 3.0805  sd 0.3672  n=8
+  exp_rel_resid mean 0.1889  min 0.0611  max 0.5526  sd 0.1557  n=8
+    20120719KT awake_closed     tau=2.348 alpha=2.734 distMF=0.430 mr=0.4293 mean=2.045
+    20120719KT awake_open       tau=2.272 alpha=3.808 distMF=0.119 mr=0.4782 mean=2.307
+    20120730PF awake_closed     tau=2.213 alpha=2.568 distMF=0.384 mr=0.4880 mean=2.399
+    20120730PF awake_open       tau=2.214 alpha=2.580 distMF=0.379 mr=0.5146 mean=2.322
+    20120802PF awake_closed     tau=2.652 alpha=2.882 distMF=0.636 mr=0.3320 mean=1.680
+    20120802PF awake_open       tau=2.803 alpha=2.819 distMF=0.800 mr=0.3419 mean=1.710
+    20120813KT awake_closed     tau=2.320 alpha=2.699 distMF=0.421 mr=0.4678 mean=2.095
+    20120813KT awake_open       tau=2.468 alpha=2.853 distMF=0.484 mr=0.3086 mean=1.643
+
+== monkey whole128 ALL (20) ==
+  tau           mean 2.4215  min 2.0809  max 2.8777  sd 0.2482  n=20
+  alpha         mean 2.9513  min 2.3350  max 4.0449  sd 0.4892  n=20
+  mean_size     mean 2.0475  min 1.3395  max 2.9508  sd 0.4193  n=20
+  gamma_coll    mean 1.4250  min 1.2500  max 1.5000  sd 0.0716  n=20
+  collapse_err  mean 0.0147  min 0.0002  max 0.0251  sd 0.0076  n=20
+  MR            mean 0.4165  min 0.1896  max 0.5668  sd 0.1027  n=20
+  beggs         mean 1.2232  min 1.1588  max 1.2728  sd 0.0371  n=20
+  n_av          mean 8909.8000  min 598.0000  max 13916.0000  sd 3826.6922  n=20
+  scaling_dist_MF mean 0.4202  min 0.0181  max 0.7995  sd 0.1898  n=20
+  scaling_pos_MF  mean 2.3810  min 1.6774  max 3.3566  sd 0.4965  n=20
+  exp_rel_resid mean 0.1908  min 0.0291  max 0.6654  sd 0.1743  n=18
+    20120719KT awake_closed     tau=2.348 alpha=2.734 distMF=0.430 mr=0.4293 mean=2.045
+    20120719KT awake_open       tau=2.272 alpha=3.808 distMF=0.119 mr=0.4782 mean=2.307
+    20120719KT anesthetized     tau=2.136 alpha=2.379 distMF=0.400 mr=0.5541 mean=2.757
+    20120719KT recovery_closed  tau=2.372 alpha=3.704 distMF=0.018 mr=0.3940 mean=1.837
+    20120719KT recovery_open    tau=2.537 alpha=2.968 distMF=0.494 mr=0.3449 mean=1.716
+    20120730PF awake_closed     tau=2.213 alpha=2.568 distMF=0.384 mr=0.4880 mean=2.399
+    20120730PF awake_open       tau=2.214 alpha=2.580 distMF=0.379 mr=0.5146 mean=2.322
+    20120730PF anesthetized     tau=2.860 alpha=3.287 distMF=0.641 mr=0.2397 mean=1.389
+    20120730PF recovery_closed  tau=2.318 alpha=2.688 distMF=0.424 mr=0.4192 mean=1.976
+    20120730PF recovery_open    tau=2.416 alpha=4.045 distMF=0.095 mr=0.3794 mean=1.806
+    20120802PF awake_closed     tau=2.652 alpha=2.882 distMF=0.636 mr=0.3320 mean=1.680
+    20120802PF awake_open       tau=2.803 alpha=2.819 distMF=0.800 mr=0.3419 mean=1.710
+    20120802PF anesthetized     tau=2.878 alpha=3.239 distMF=0.678 mr=0.1896 mean=1.339
+    20120802PF recovery_closed  tau=2.237 alpha=2.601 distMF=0.390 mr=0.5149 mean=2.317
+    20120802PF recovery_open    tau=2.327 alpha=2.737 distMF=0.410 mr=0.3795 mean=2.089
+    20120813KT awake_closed     tau=2.320 alpha=2.699 distMF=0.421 mr=0.4678 mean=2.095
+    20120813KT awake_open       tau=2.468 alpha=2.853 distMF=0.484 mr=0.3086 mean=1.643
+    20120813KT anesthetized     tau=2.081 alpha=2.335 distMF=0.370 mr=0.5668 mean=2.950
+    20120813KT recovery_closed  tau=2.200 alpha=2.569 distMF=0.372 mr=0.5094 mean=2.305
+    20120813KT recovery_open    tau=2.779 alpha=3.531 distMF=0.460 mr=0.4766 mean=2.260
+
+== Allen allen_region_results.csv: quotable rows: 36 of 70  ==
+  stored scaling_dist (slope 1.218): mean 0.4383  min 0.0000  max 2.3704  sd 0.5045  n=36
+  recomputed MF dist (slope 2.0):   mean 1.0070  min 0.0000  max 1.9744  sd 0.6029  n=36
+  recomputed slope-1.218 dist (check vs stored): mean 0.4383  min 0.0000  max 2.3705  sd 0.5045  n=36
+    VIShigher FULL     tau=1.0 alpha=1.0 stored=0.000 MF=0.000
+    THAL FULL     tau=4.5250 alpha=5.0000 stored=0.186 MF=1.364
+    VISam FULL     tau=4.9280 alpha=5.0000 stored=0.498 MF=1.724
+    VIShigher FULL     tau=2.3959 alpha=5.0000 stored=1.459 MF=0.540
+    THAL FULL     tau=4.1230 alpha=4.6050 stored=0.126 MF=1.181
+    THAL PASSIVE  tau=3.88 alpha=4.9260 stored=0.265 MF=0.820
+    THAL SPONT    tau=1.2169 alpha=5.0000 stored=2.370 MF=1.595
+    THAL TASK     tau=4.1420 alpha=4.6330 stored=0.123 MF=1.186
+    VISal FULL     tau=3.4009 alpha=5.0000 stored=0.682 MF=0.359
+    VISal PASSIVE  tau=3.4089 alpha=4.1440 stored=0.133 MF=0.749
+    VISal SPONT    tau=4.3960 alpha=4.9910 stored=0.092 MF=1.253
+    VISal TASK     tau=3.569 alpha=4.2040 stored=0.047 MF=0.865
+    VISam PASSIVE  tau=4.2630 alpha=5.0000 stored=0.016 MF=1.130
+    VISam SPONT    tau=5.0000 alpha=5.0000 stored=0.554 MF=1.789
+    VISam TASK     tau=4.4030 alpha=5.0000 stored=0.092 MF=1.255
+    VIShigher FULL     tau=1.8399 alpha=2.3069 stored=0.180 MF=0.167
+    VIShigher PASSIVE  tau=1.8909 alpha=2.4519 stored=0.233 MF=0.148
+    VIShigher SPONT    tau=3.3979 alpha=4.0530 stored=0.084 MF=0.779
+    VIShigher TASK     tau=2.3619 alpha=2.7249 stored=0.042 MF=0.447
+    VISl FULL     tau=3.4369 alpha=4.0940 stored=0.080 MF=0.796
+    VISl PASSIVE  tau=3.3249 alpha=3.9580 stored=0.080 MF=0.757
+    VISl SPONT    tau=4.2230 alpha=4.9760 stored=0.032 MF=1.105
+    VISl TASK     tau=3.869 alpha=4.6290 stored=0.085 MF=0.943
+    VISp FULL     tau=4.3090 alpha=3.8229 stored=0.766 MF=1.697
+    VISp PASSIVE  tau=4.4990 alpha=3.7169 stored=0.980 MF=1.915
+    VISp SPONT    tau=4.6750 alpha=5.0000 stored=0.302 MF=1.498
+    VISp TASK     tau=3.779 alpha=4.4270 stored=0.027 MF=0.953
+    VISrl FULL     tau=3.586 alpha=4.3770 stored=0.144 MF=0.803
+    VISrl PASSIVE  tau=2.7569 alpha=3.9339 stored=0.504 MF=0.259
+    VISrl SPONT    tau=2.4209 alpha=3.989 stored=0.798 MF=0.066
+    VISrl TASK     tau=2.5559 alpha=3.8239 stored=0.589 MF=0.129
+
+ANALYSIS DONE
