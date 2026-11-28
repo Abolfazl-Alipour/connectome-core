@@ -1,0 +1,196 @@
+{
+ "tag": "real-1014_r1.1_s1",
+ "sigma_target": 1.1,
+ "seed": 1,
+ "p": 0.03489120542713877,
+ "n_steps": 40000,
+ "regen_verified": true,
+ "repro_vs_r1_maxdiff": 0.0,
+ "error": "",
+ "sim_seconds": 10.550692558288574,
+ "parent": {
+  "graph": "real-1014",
+  "n_nodes": 1014,
+  "mean_degree": 18.599605522682445,
+  "harness_moff": 1.1277531885198808,
+  "true_moff": 0.9999985025486622,
+  "n_cascades": 6,
+  "mean_cascade_size": 667801.3333333334
+ },
+ "fits": {
+  "full": {
+   "row": {
+    "n_avalanches": 6,
+    "mean_size": 667801.3333333334,
+    "max_size": 4006799,
+    "mean_duration_ms": 6664.166666666667,
+    "max_duration_ms": 39976,
+    "n_events": 4006808,
+    "n_bins": 40000,
+    "exponent_not_estimable": true,
+    "exponent_reason": "n_avalanches=6<500",
+    "mean_size_ci_lo": 1.1666666666666667,
+    "mean_size_ci_hi": 2003400.5,
+    "br_beggs": 1.009141642435367,
+    "br_mr": 0.9921980428163918
+   },
+   "detail": {
+    "n_avalanches": 6,
+    "mean_size_ci": {
+     "mean": 667801.3333333334,
+     "lo": 1.1666666666666667,
+     "hi": 2003400.5
+    },
+    "branching": {
+     "beggs": 1.009141642435367,
+     "mr": 0.9921980428163918
+    }
+   }
+  },
+  "rand128_s2001": {
+   "row": {
+    "n_avalanches": 3,
+    "mean_size": 175591.66666666666,
+    "max_size": 526773,
+    "mean_duration_ms": 13325.0,
+    "max_duration_ms": 39973,
+    "n_events": 526775,
+    "n_bins": 40000,
+    "exponent_not_estimable": true,
+    "exponent_reason": "n_avalanches=3<500",
+    "mean_size_ci_lo": 1.0,
+    "mean_size_ci_hi": 526773.0,
+    "br_beggs": 1.0694886590159416,
+    "br_mr": 0.9468974516760688
+   },
+   "detail": {
+    "n_avalanches": 3,
+    "mean_size_ci": {
+     "mean": 175591.66666666666,
+     "lo": 1.0,
+     "hi": 526773.0
+    },
+    "branching": {
+     "beggs": 1.0694886590159416,
+     "mr": 0.9468974516760688
+    }
+   }
+  },
+  "rand128_s2002": {
+   "row": {
+    "n_avalanches": 2,
+    "mean_size": 289283.5,
+    "max_size": 578565,
+    "mean_duration_ms": 19986.5,
+    "max_duration_ms": 39971,
+    "n_events": 578567,
+    "n_bins": 40000,
+    "exponent_not_estimable": true,
+    "exponent_reason": "n_avalanches=2<500",
+    "mean_size_ci_lo": 2.0,
+    "mean_size_ci_hi": 578565.0,
+    "br_beggs": 1.0694501625787898,
+    "br_mr": 0.9471767174386074
+   },
+   "detail": {
+    "n_avalanches": 2,
+    "mean_size_ci": {
+     "mean": 289283.5,
+     "lo": 2.0,
+     "hi": 578565.0
+    },
+    "branching": {
+     "beggs": 1.0694501625787898,
+     "mr": 0.9471767174386074
+    }
+   }
+  },
+  "rand128_s2003": {
+   "row": {
+    "n_avalanches": 3,
+    "mean_size": 154225.66666666666,
+    "max_size": 332349,
+    "mean_duration_ms": 13324.666666666666,
+    "max_duration_ms": 28705,
+    "n_events": 462677,
+    "n_bins": 40000,
+    "exponent_not_estimable": true,
+    "exponent_reason": "n_avalanches=3<500",
+    "mean_size_ci_lo": 1.0,
+    "mean_size_ci_hi": 332349.0,
+    "br_beggs": 1.0964038548542532,
+    "br_mr": 0.9319086271398187
+   },
+   "detail": {
+    "n_avalanches": 3,
+    "mean_size_ci": {
+     "mean": 154225.66666666666,
+     "lo": 1.0,
+     "hi": 332349.0
+    },
+    "branching": {
+     "beggs": 1.0964038548542532,
+     "mr": 0.9319086271398187
+    }
+   }
+  },
+  "rand128_s2004": {
+   "row": {
+    "n_avalanches": 3,
+    "mean_size": 176328.66666666666,
+    "max_size": 528984,
+    "mean_duration_ms": 13325.333333333334,
+    "max_duration_ms": 39974,
+    "n_events": 528986,
+    "n_bins": 40000,
+    "exponent_not_estimable": true,
+    "exponent_reason": "n_avalanches=3<500",
+    "mean_size_ci_lo": 1.0,
+    "mean_size_ci_hi": 528984.0,
+    "br_beggs": 1.0743926402616308,
+    "br_mr": 0.9443074514486414
+   },
+   "detail": {
+    "n_avalanches": 3,
+    "mean_size_ci": {
+     "mean": 176328.66666666666,
+     "lo": 1.0,
+     "hi": 528984.0
+    },
+    "branching": {
+     "beggs": 1.0743926402616308,
+     "mr": 0.9443074514486414
+    }
+   }
+  },
+  "rand128_s2005": {
+   "row": {
+    "n_avalanches": 4,
+    "mean_size": 125540.25,
+    "max_size": 482503,
+    "mean_duration_ms": 9993.75,
+    "max_duration_ms": 38399,
+    "n_events": 502161,
+    "n_bins": 40000,
+    "exponent_not_estimable": true,
+    "exponent_reason": "n_avalanches=4<500",
+    "mean_size_ci_lo": 1.0,
+    "mean_size_ci_hi": 361877.5,
+    "br_beggs": 1.0806904128326962,
+    "br_mr": 0.9402388297819535
+   },
+   "detail": {
+    "n_avalanches": 4,
+    "mean_size_ci": {
+     "mean": 125540.25,
+     "lo": 1.0,
+     "hi": 361877.5
+    },
+    "branching": {
+     "beggs": 1.0806904128326962,
+     "mr": 0.9402388297819535
+    }
+   }
+  }
+ }
+}

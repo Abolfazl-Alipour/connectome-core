@@ -1,0 +1,192 @@
+{
+  "network": "score-152",
+  "Tc": 124.34511,
+  "meta": {
+    "N": 152,
+    "nnz": 2000,
+    "T": 124.34511,
+    "seed": 20261128,
+    "burn_flips": 500000,
+    "n_cascades": 1000,
+    "decorr_sweeps": 200,
+    "baseline_sweeps": 200,
+    "baseline_b": 63.53,
+    "baseline_sigma_b": 10.3219,
+    "n_capped_A": 935,
+    "n_capped_B": 0,
+    "n_B_1sweep": 527,
+    "frac_B_1sweep": 0.527,
+    "n_snapshots": 200,
+    "n_clusters": 2516,
+    "t0_rule": "dE0<=0 (as specified)",
+    "max_sweeps_per_cascade": 10000,
+    "elapsed_s": 29
+  },
+  "t0_rule": "dE0<=0 (as specified)",
+  "t0_strict": false,
+  "start_absM_A_first_half_mean": 0.5750526442,
+  "start_absM_A_second_half_mean": 0.5791578980000001,
+  "start_absM_B_first_half_mean": 0.57105264,
+  "start_absM_B_second_half_mean": 0.5667105438000001,
+  "method_A": {
+    "tau_fit": {
+      "tau": 1.0500336829776207,
+      "xmin": 40,
+      "xmax": 82525,
+      "ks": 0.6971408976007081,
+      "n_fit": 1000,
+      "estimable": true,
+      "p": 0.0,
+      "tau_se": 0.007724939639872668,
+      "accepted": false,
+      "p_method": "clauset_full_refit",
+      "n_boot_ok": 500
+    },
+    "alpha_fit": {
+      "tau": 1.0500336829776207,
+      "xmin": 5,
+      "xmax": 10001,
+      "ks": 0.9349893625829471,
+      "n_fit": 1000,
+      "estimable": true,
+      "p": 0.0,
+      "tau_se": 0.01241720869200017,
+      "accepted": false,
+      "p_method": "clauset_full_refit",
+      "n_boot_ok": 500
+    },
+    "gamma_regression": {
+      "estimable": false,
+      "reason": "only 2 durations with >=10"
+    },
+    "gamma_collapse": {
+      "estimable": false,
+      "reason": "only 2 durations with >=10 avalanches (need >= 5)",
+      "n_profiles": 2
+    },
+    "ncc_g": null,
+    "ncc_error": null,
+    "ncc_curvature": null,
+    "ncc_n_durations": 1,
+    "ncc_durations": [
+      10001
+    ],
+    "mean_size": 27360.363,
+    "mean_size_ci": {
+      "mean": 27360.363,
+      "lo": 26387.936325,
+      "hi": 28312.292149999997
+    },
+    "max_size": 82525,
+    "frac_size_1": 0.0,
+    "mean_duration": 9351.566,
+    "max_duration": 10001,
+    "gamma_implied": 1.0,
+    "frac_capped": 0.935,
+    "mean_distinct_spins": 100.066,
+    "n": 1000
+  },
+  "method_B": {
+    "n": 1000,
+    "frac_duration_1": 0.527,
+    "duration_counts": {
+      "1": 527,
+      "2": 162,
+      "3": 111,
+      "4": 68,
+      "5": 33,
+      "6": 29,
+      "7": 19,
+      "8": 14,
+      "9": 12,
+      "10": 3
+    },
+    "excess_size_min": -31.53,
+    "excess_size_max": 441.34,
+    "excess_size_mean": 8.44205,
+    "raw_size_min": 32,
+    "raw_size_max": 2610,
+    "raw_size_mean": 168.22,
+    "frac_capped": 0.0,
+    "baseline_b": 63.53,
+    "baseline_sigma_b": 10.3219,
+    "degenerate": false,
+    "tau_fit_raw": {
+      "tau": 1.8060173923891392,
+      "xmin": 37,
+      "xmax": 2610,
+      "ks": 0.15462328372053014,
+      "n_fit": 999,
+      "estimable": true,
+      "p": 0.0,
+      "tau_se": 0.03631632297580354,
+      "accepted": false,
+      "p_method": "clauset_full_refit",
+      "n_boot_ok": 500
+    },
+    "alpha_fit": {
+      "tau": 3.2898037967193665,
+      "xmin": 6,
+      "xmax": 35,
+      "ks": 0.02854766636989059,
+      "n_fit": 99,
+      "estimable": true,
+      "p": 0.866,
+      "tau_se": 0.3551005126362808,
+      "accepted": true,
+      "p_method": "clauset_full_refit",
+      "n_boot_ok": 500
+    },
+    "gamma_regression": {
+      "estimable": true,
+      "slope": 1.0852599849999705,
+      "intercept": 4.113302192907648,
+      "se": 0.005784302453715445,
+      "n_points": 7,
+      "durmin": 3,
+      "durmax": 9
+    },
+    "gamma_collapse": {
+      "estimable": true,
+      "gamma": 1.600000000000001,
+      "error": 0.03836830067835194,
+      "error_m02": 0.0427764659078328,
+      "error_p02": 0.04247354286784777,
+      "n_profiles": 7,
+      "durations": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "se": 0.07224222294136728,
+      "n_trials": 50
+    }
+  },
+  "method_C": {
+    "tau_fit": {
+      "tau": 1.594901594449168,
+      "xmin": 1,
+      "xmax": 134,
+      "ks": 0.07095032007043822,
+      "n_fit": 2516,
+      "estimable": true,
+      "p": 0.0,
+      "tau_se": 0.0234471508894799,
+      "accepted": false,
+      "p_method": "clauset_full_refit",
+      "n_boot_ok": 500
+    },
+    "n_clusters": 2516,
+    "mean_size": 12.082670906200319,
+    "max_size": 134,
+    "frac_size_1": 0.4542925278219396,
+    "n_snapshots": 200,
+    "fisher_tau_2d": 2.0549450549450547,
+    "tau_minus_fisher": -0.46004346049588674,
+    "tau_within_se_of_fisher": false
+  }
+}

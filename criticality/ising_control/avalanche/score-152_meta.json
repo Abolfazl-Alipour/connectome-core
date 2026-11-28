@@ -1,0 +1,21 @@
+{
+  "N": 152,
+  "nnz": 2000,
+  "T": 124.34511,
+  "seed": 20261128,
+  "burn_flips": 500000,
+  "n_cascades": 1000,
+  "decorr_sweeps": 200,
+  "baseline_sweeps": 200,
+  "baseline_b": 63.53,
+  "baseline_sigma_b": 10.3219,
+  "n_capped_A": 935,
+  "n_capped_B": 0,
+  "n_B_1sweep": 527,
+  "frac_B_1sweep": 0.527,
+  "n_snapshots": 200,
+  "n_clusters": 2516,
+  "t0_rule": "dE0<=0 (as specified)",
+  "max_sweeps_per_cascade": 10000,
+  "elapsed_s": 29
+}
