@@ -95,14 +95,7 @@ and the round-1 / round-2 diagnostic and control runners.
 Large data are deliberately excluded: the monkey ECoG rasters and raw
 recordings, the HCP connectome raw edge files, the saved branching
 cascades (`.npz`), and the per-condition ICA fit objects. Those live on
-the lab compute server (Beast) and the analysis VM. Only summary tables
-(CSVs), reports, and code are committed here. The figure PNGs and the
-report `.docx` are also absent from this push, for a tooling reason, not
-a policy one: the GitHub connector used for this upload transports UTF-8
-text only, and its single-file tool double-encodes binary content
-(verified with a probe file, since removed). The PNGs are referenced by
-name in the reports above and live on the analysis VM; they can be added
-later with a plain `git` push from a cloned checkout.
+the lab compute server (Beast) and the analysis VM. Summary tables (CSVs), reports, code, the figure PNGs, and the report `.docx` are committed here. The PNGs and `.docx` were added in a follow-up plain `git` push from a cloned checkout, because the GitHub connector used for the first upload transports UTF-8 text only and double-encodes binary content.
 
 ## Terminology
 
