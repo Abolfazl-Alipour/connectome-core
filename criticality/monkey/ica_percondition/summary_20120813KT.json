@@ -1,0 +1,228 @@
+{
+ "20120813KT_Session1_awake_open": {
+  "day": "20120813KT",
+  "session": "Session1",
+  "condition": "awake_open",
+  "status": "done",
+  "segment_s": 682.015,
+  "segment_points": 682015,
+  "subsample_n": 100000,
+  "subsample_seed": 0,
+  "subsample_full_segment": false,
+  "ica_converged": true,
+  "ica_n_iter": 187,
+  "algebra_ok": true,
+  "algebra_max_abs_diff_transform": 0.0,
+  "algebra_max_abs_diff_roundtrip": 1.4765966227514582e-14,
+  "ica_fit": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_fits/ica_20120813KT_Session1_awake_open.npz",
+  "ica_fit_pickle": null,
+  "features_csv": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_features_20120813KT_Session1_awake_open.csv",
+  "picks_json": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_picks_20120813KT_awake_open.json",
+  "n_removed": 5,
+  "components_removed": [
+   30,
+   38,
+   75,
+   101,
+   117
+  ],
+  "per_component_rules": {
+   "30": [
+    "R7"
+   ],
+   "38": [
+    "R7"
+   ],
+   "75": [
+    "R1",
+    "R7"
+   ],
+   "101": [
+    "R3"
+   ],
+   "117": [
+    "R5"
+   ]
+  }
+ },
+ "20120813KT_Session1_awake_closed": {
+  "day": "20120813KT",
+  "session": "Session1",
+  "condition": "awake_closed",
+  "status": "done",
+  "segment_s": 698.932,
+  "segment_points": 698932,
+  "subsample_n": 100000,
+  "subsample_seed": 0,
+  "subsample_full_segment": false,
+  "ica_converged": true,
+  "ica_n_iter": 163,
+  "algebra_ok": true,
+  "algebra_max_abs_diff_transform": 0.0,
+  "algebra_max_abs_diff_roundtrip": 1.7541523789077473e-14,
+  "ica_fit": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_fits/ica_20120813KT_Session1_awake_closed.npz",
+  "ica_fit_pickle": null,
+  "features_csv": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_features_20120813KT_Session1_awake_closed.csv",
+  "picks_json": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_picks_20120813KT_awake_closed.json",
+  "n_removed": 4,
+  "components_removed": [
+   21,
+   29,
+   34,
+   61
+  ],
+  "per_component_rules": {
+   "21": [
+    "R1"
+   ],
+   "29": [
+    "R7"
+   ],
+   "34": [
+    "R1"
+   ],
+   "61": [
+    "R3"
+   ]
+  }
+ },
+ "20120813KT_Session2_anesthetized": {
+  "day": "20120813KT",
+  "session": "Session2",
+  "condition": "anesthetized",
+  "status": "done",
+  "segment_s": 574.007,
+  "segment_points": 574007,
+  "subsample_n": 100000,
+  "subsample_seed": 0,
+  "subsample_full_segment": false,
+  "ica_converged": true,
+  "ica_n_iter": 143,
+  "algebra_ok": true,
+  "algebra_max_abs_diff_transform": 0.0,
+  "algebra_max_abs_diff_roundtrip": 3.197442310920451e-14,
+  "ica_fit": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_fits/ica_20120813KT_Session2_anesthetized.npz",
+  "ica_fit_pickle": null,
+  "features_csv": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_features_20120813KT_Session2_anesthetized.csv",
+  "picks_json": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_picks_20120813KT_anesthetized.json",
+  "n_removed": 5,
+  "components_removed": [
+   26,
+   32,
+   75,
+   82,
+   108
+  ],
+  "per_component_rules": {
+   "26": [
+    "R1"
+   ],
+   "32": [
+    "R1"
+   ],
+   "75": [
+    "R1"
+   ],
+   "82": [
+    "R1"
+   ],
+   "108": [
+    "R1"
+   ]
+  }
+ },
+ "20120813KT_Session2_recovery_closed": {
+  "day": "20120813KT",
+  "session": "Session2",
+  "condition": "recovery_closed",
+  "status": "done",
+  "segment_s": 600.6,
+  "segment_points": 600600,
+  "subsample_n": 100000,
+  "subsample_seed": 0,
+  "subsample_full_segment": false,
+  "ica_converged": true,
+  "ica_n_iter": 134,
+  "algebra_ok": true,
+  "algebra_max_abs_diff_transform": 0.0,
+  "algebra_max_abs_diff_roundtrip": 1.9761969838327786e-14,
+  "ica_fit": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_fits/ica_20120813KT_Session2_recovery_closed.npz",
+  "ica_fit_pickle": null,
+  "features_csv": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_features_20120813KT_Session2_recovery_closed.csv",
+  "picks_json": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_picks_20120813KT_recovery_closed.json",
+  "n_removed": 5,
+  "components_removed": [
+   47,
+   61,
+   69,
+   76,
+   86
+  ],
+  "per_component_rules": {
+   "47": [
+    "R1",
+    "R7"
+   ],
+   "61": [
+    "R1",
+    "R3"
+   ],
+   "69": [
+    "R1"
+   ],
+   "76": [
+    "R1"
+   ],
+   "86": [
+    "R1"
+   ]
+  }
+ },
+ "20120813KT_Session3_recovery_open": {
+  "day": "20120813KT",
+  "session": "Session3",
+  "condition": "recovery_open",
+  "status": "done",
+  "segment_s": 898.198,
+  "segment_points": 898198,
+  "subsample_n": 100000,
+  "subsample_seed": 0,
+  "subsample_full_segment": false,
+  "ica_converged": true,
+  "ica_n_iter": 200,
+  "algebra_ok": true,
+  "algebra_max_abs_diff_transform": 0.0,
+  "algebra_max_abs_diff_roundtrip": 1.2101430968414206e-14,
+  "ica_fit": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_fits/ica_20120813KT_Session3_recovery_open.npz",
+  "ica_fit_pickle": null,
+  "features_csv": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_features_20120813KT_Session3_recovery_open.csv",
+  "picks_json": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_picks_20120813KT_recovery_open.json",
+  "n_removed": 5,
+  "components_removed": [
+   41,
+   51,
+   69,
+   102,
+   124
+  ],
+  "per_component_rules": {
+   "41": [
+    "R7"
+   ],
+   "51": [
+    "R1",
+    "R5"
+   ],
+   "69": [
+    "R7"
+   ],
+   "102": [
+    "R1"
+   ],
+   "124": [
+    "R1",
+    "R7"
+   ]
+  }
+ }
+}

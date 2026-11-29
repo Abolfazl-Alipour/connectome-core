@@ -1,0 +1,263 @@
+{
+ "20120719KT_Session1_awake_open": {
+  "day": "20120719KT",
+  "session": "Session1",
+  "condition": "awake_open",
+  "status": "done",
+  "segment_s": 888.122,
+  "segment_points": 888122,
+  "subsample_n": 100000,
+  "subsample_seed": 0,
+  "subsample_full_segment": false,
+  "ica_converged": true,
+  "ica_n_iter": 170,
+  "algebra_ok": true,
+  "algebra_max_abs_diff_transform": 0.0,
+  "algebra_max_abs_diff_roundtrip": 1.0824674490095276e-14,
+  "ica_fit": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_fits/ica_20120719KT_Session1_awake_open.npz",
+  "ica_fit_pickle": null,
+  "features_csv": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_features_20120719KT_Session1_awake_open.csv",
+  "picks_json": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_picks_20120719KT_awake_open.json",
+  "n_removed": 12,
+  "components_removed": [
+   9,
+   24,
+   32,
+   36,
+   37,
+   40,
+   52,
+   54,
+   61,
+   77,
+   93,
+   127
+  ],
+  "per_component_rules": {
+   "9": [
+    "R1",
+    "R5"
+   ],
+   "24": [
+    "R1",
+    "R7"
+   ],
+   "32": [
+    "R1",
+    "R7"
+   ],
+   "36": [
+    "R2"
+   ],
+   "37": [
+    "R7"
+   ],
+   "40": [
+    "R1"
+   ],
+   "52": [
+    "R1"
+   ],
+   "54": [
+    "R1",
+    "R7"
+   ],
+   "61": [
+    "R1"
+   ],
+   "77": [
+    "R7"
+   ],
+   "93": [
+    "R1"
+   ],
+   "127": [
+    "R5",
+    "R7"
+   ]
+  }
+ },
+ "20120719KT_Session1_awake_closed": {
+  "day": "20120719KT",
+  "session": "Session1",
+  "condition": "awake_closed",
+  "status": "done",
+  "segment_s": 895.663,
+  "segment_points": 895663,
+  "subsample_n": 100000,
+  "subsample_seed": 0,
+  "subsample_full_segment": false,
+  "ica_converged": true,
+  "ica_n_iter": 126,
+  "algebra_ok": true,
+  "algebra_max_abs_diff_transform": 0.0,
+  "algebra_max_abs_diff_roundtrip": 2.398081733190338e-14,
+  "ica_fit": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_fits/ica_20120719KT_Session1_awake_closed.npz",
+  "ica_fit_pickle": null,
+  "features_csv": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_features_20120719KT_Session1_awake_closed.csv",
+  "picks_json": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_picks_20120719KT_awake_closed.json",
+  "n_removed": 6,
+  "components_removed": [
+   12,
+   18,
+   21,
+   41,
+   110,
+   117
+  ],
+  "per_component_rules": {
+   "12": [
+    "R1",
+    "R7"
+   ],
+   "18": [
+    "R1",
+    "R5",
+    "R7"
+   ],
+   "21": [
+    "R7"
+   ],
+   "41": [
+    "R1"
+   ],
+   "110": [
+    "R1",
+    "R7"
+   ],
+   "117": [
+    "R5",
+    "R7"
+   ]
+  }
+ },
+ "20120719KT_Session2_anesthetized": {
+  "day": "20120719KT",
+  "session": "Session2",
+  "condition": "anesthetized",
+  "status": "done",
+  "segment_s": 585.519,
+  "segment_points": 585519,
+  "subsample_n": 100000,
+  "subsample_seed": 0,
+  "subsample_full_segment": false,
+  "ica_converged": true,
+  "ica_n_iter": 125,
+  "algebra_ok": true,
+  "algebra_max_abs_diff_transform": 0.0,
+  "algebra_max_abs_diff_roundtrip": 5.995204332975845e-14,
+  "ica_fit": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_fits/ica_20120719KT_Session2_anesthetized.npz",
+  "ica_fit_pickle": null,
+  "features_csv": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_features_20120719KT_Session2_anesthetized.csv",
+  "picks_json": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_picks_20120719KT_anesthetized.json",
+  "n_removed": 6,
+  "components_removed": [
+   31,
+   40,
+   52,
+   53,
+   66,
+   94
+  ],
+  "per_component_rules": {
+   "31": [
+    "R1"
+   ],
+   "40": [
+    "R1"
+   ],
+   "52": [
+    "R1"
+   ],
+   "53": [
+    "R1"
+   ],
+   "66": [
+    "R7"
+   ],
+   "94": [
+    "R7"
+   ]
+  }
+ },
+ "20120719KT_Session2_recovery_closed": {
+  "day": "20120719KT",
+  "session": "Session2",
+  "condition": "recovery_closed",
+  "status": "done",
+  "segment_s": 600.601,
+  "segment_points": 600601,
+  "subsample_n": 100000,
+  "subsample_seed": 0,
+  "subsample_full_segment": false,
+  "ica_converged": true,
+  "ica_n_iter": 150,
+  "algebra_ok": true,
+  "algebra_max_abs_diff_transform": 0.0,
+  "algebra_max_abs_diff_roundtrip": 1.354472090042691e-14,
+  "ica_fit": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_fits/ica_20120719KT_Session2_recovery_closed.npz",
+  "ica_fit_pickle": null,
+  "features_csv": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_features_20120719KT_Session2_recovery_closed.csv",
+  "picks_json": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_picks_20120719KT_recovery_closed.json",
+  "n_removed": 4,
+  "components_removed": [
+   16,
+   19,
+   87,
+   107
+  ],
+  "per_component_rules": {
+   "16": [
+    "R1",
+    "R3"
+   ],
+   "19": [
+    "R1",
+    "R7"
+   ],
+   "87": [
+    "R5"
+   ],
+   "107": [
+    "R1"
+   ]
+  }
+ },
+ "20120719KT_Session3_recovery_open": {
+  "day": "20120719KT",
+  "session": "Session3",
+  "condition": "recovery_open",
+  "status": "done",
+  "segment_s": 610.544,
+  "segment_points": 610544,
+  "subsample_n": 100000,
+  "subsample_seed": 0,
+  "subsample_full_segment": false,
+  "ica_converged": true,
+  "ica_n_iter": 178,
+  "algebra_ok": true,
+  "algebra_max_abs_diff_transform": 0.0,
+  "algebra_max_abs_diff_roundtrip": 1.7319479184152442e-14,
+  "ica_fit": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_fits/ica_20120719KT_Session3_recovery_open.npz",
+  "ica_fit_pickle": null,
+  "features_csv": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_features_20120719KT_Session3_recovery_open.csv",
+  "picks_json": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_picks_20120719KT_recovery_open.json",
+  "n_removed": 3,
+  "components_removed": [
+   11,
+   64,
+   84
+  ],
+  "per_component_rules": {
+   "11": [
+    "R1"
+   ],
+   "64": [
+    "R1"
+   ],
+   "84": [
+    "R5"
+   ]
+  }
+ }
+}

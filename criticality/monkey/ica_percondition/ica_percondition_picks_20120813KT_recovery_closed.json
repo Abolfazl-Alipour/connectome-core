@@ -1,0 +1,44 @@
+{
+ "day": "20120813KT",
+ "session": "Session2",
+ "condition": "recovery_closed",
+ "method": "per-condition ICA fit (cut first, fit on the condition segment alone) + rules-only numeric R1,R2,R3,R5,R6,R7 (BEST_PRACTICES_ICA.md sec 3); R4 deleted; R5 visual clause dropped; no floor, no visual-spike override, no cross-condition rule, no hand forcing; Reza order Nov 27 2026",
+ "ica_fit": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_fits/ica_20120813KT_Session2_recovery_closed.npz",
+ "ica_fit_pickle": null,
+ "components_removed": [
+  47,
+  61,
+  69,
+  76,
+  86
+ ],
+ "n_components_removed": 5,
+ "per_component_rules": {
+  "47": [
+   "R1",
+   "R7"
+  ],
+  "61": [
+   "R1",
+   "R3"
+  ],
+  "69": [
+   "R1"
+  ],
+  "76": [
+   "R1"
+  ],
+  "86": [
+   "R1"
+  ]
+ },
+ "segment_s": 600.6,
+ "segment_points": 600600,
+ "subsample_n": 100000,
+ "subsample_seed": 0,
+ "subsample_full_segment": false,
+ "ica_converged": true,
+ "ica_n_iter": 134,
+ "algebra_max_abs_diff_transform": 0.0,
+ "algebra_max_abs_diff_roundtrip": 1.9761969838327786e-14
+}
