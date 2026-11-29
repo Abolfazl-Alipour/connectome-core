@@ -1,0 +1,87 @@
+20:35:34 == per-condition ICA, day 20120802PF (Reza order Nov 27 2026)
+20:37:28   sessions: ['Session1', 'Session2', 'Session3']
+20:37:28   -- Session1: T=1979237 labels=['AwakeEyesOpened-Start', 'AwakeEyesOpened-End', 'AwakeEyesClosed-Start', 'AwakeEyesClosed-End']
+20:38:35      MNE filtered: (128, 1979237) (67s)
+20:38:35      awake_open: segment (128, 929796) (929.8s)
+20:38:38      FastICA fit on 100000 points of this segment only (seed 0, full_segment=False)
+20:40:27      FastICA fitted: converged=True n_iter=234 (109s)
+20:40:28      algebra check (first 1000 pts): max|direct - sklearn.transform| = 0.00e+00, max|roundtrip - Z| = 1.15e-14
+20:40:28      fit saved: /home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_fits/ica_20120802PF_Session1_awake_open.npz (mixing_/components_/mean_; MR worker reuses without refitting: S=(Z-mean)@components_.T, Z=S@mixing_.T+mean_)
+20:40:35      sources (128, 929796)
+20:41:41      features saved: /home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_features_20120802PF_Session1_awake_open.csv
+20:41:41      rules-only removals (9): [36, 38, 56, 57, 62, 66, 92, 101, 124]
+20:41:41        comp 36: ['R1']
+20:41:41        comp 38: ['R1', 'R5', 'R7']
+20:41:41        comp 56: ['R1']
+20:41:41        comp 57: ['R1']
+20:41:41        comp 62: ['R7']
+20:41:41        comp 66: ['R7']
+20:41:41        comp 92: ['R1', 'R7']
+20:41:41        comp 101: ['R2']
+20:41:41        comp 124: ['R7']
+20:41:41      picks saved: /home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_picks_20120802PF_awake_open.json
+20:41:42      awake_closed: segment (128, 905405) (905.4s)
+20:41:42      FastICA fit on 100000 points of this segment only (seed 0, full_segment=False)
+20:43:02      FastICA fitted: converged=True n_iter=253 (80s)
+20:43:02      algebra check (first 1000 pts): max|direct - sklearn.transform| = 0.00e+00, max|roundtrip - Z| = 1.95e-14
+20:43:02      fit saved: /home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_fits/ica_20120802PF_Session1_awake_closed.npz (mixing_/components_/mean_; MR worker reuses without refitting: S=(Z-mean)@components_.T, Z=S@mixing_.T+mean_)
+20:43:05      sources (128, 905405)
+20:43:48      features saved: /home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_features_20120802PF_Session1_awake_closed.csv
+20:43:48      rules-only removals (13): [26, 27, 37, 43, 45, 58, 59, 60, 78, 79, 91, 94, 124]
+20:43:48        comp 26: ['R1']
+20:43:48        comp 27: ['R7']
+20:43:48        comp 37: ['R1', 'R2']
+20:43:48        comp 43: ['R1', 'R7']
+20:43:48        comp 45: ['R5']
+20:43:48        comp 58: ['R1']
+20:43:48        comp 59: ['R7']
+20:43:48        comp 60: ['R7']
+20:43:48        comp 78: ['R1', 'R3', 'R7']
+20:43:48        comp 79: ['R1']
+20:43:48        comp 91: ['R7']
+20:43:48        comp 94: ['R7']
+20:43:48        comp 124: ['R1']
+20:43:48      picks saved: /home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_picks_20120802PF_awake_closed.json
+20:43:48   -- Session2: T=3708844 labels=['AnestheticInjection', 'Anesthetized-Start', 'Anesthetized-End', 'RecoveryEyesClosed-Start', 'RecoveryEyesClosed-End']
+20:45:55      MNE filtered: (128, 3708844) (127s)
+20:45:55      anesthetized: segment (128, 650650) (650.6s)
+20:45:55      FastICA fit on 100000 points of this segment only (seed 0, full_segment=False)
+20:46:53      FastICA fitted: converged=True n_iter=222 (58s)
+20:46:53      algebra check (first 1000 pts): max|direct - sklearn.transform| = 0.00e+00, max|roundtrip - Z| = 2.99e-14
+20:46:53      fit saved: /home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_fits/ica_20120802PF_Session2_anesthetized.npz (mixing_/components_/mean_; MR worker reuses without refitting: S=(Z-mean)@components_.T, Z=S@mixing_.T+mean_)
+20:46:54      sources (128, 650650)
+20:47:11      features saved: /home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_features_20120802PF_Session2_anesthetized.csv
+20:47:11      rules-only removals (3): [48, 88, 121]
+20:47:11        comp 48: ['R7']
+20:47:11        comp 88: ['R5']
+20:47:11        comp 121: ['R7']
+20:47:11      picks saved: /home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_picks_20120802PF_anesthetized.json
+20:47:12      recovery_closed: segment (128, 900901) (900.9s)
+20:47:12      FastICA fit on 100000 points of this segment only (seed 0, full_segment=False)
+20:48:01      FastICA fitted: converged=True n_iter=185 (49s)
+20:48:01      algebra check (first 1000 pts): max|direct - sklearn.transform| = 0.00e+00, max|roundtrip - Z| = 1.75e-14
+20:48:01      fit saved: /home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_fits/ica_20120802PF_Session2_recovery_closed.npz (mixing_/components_/mean_; MR worker reuses without refitting: S=(Z-mean)@components_.T, Z=S@mixing_.T+mean_)
+20:48:02      sources (128, 900901)
+20:48:42      features saved: /home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_features_20120802PF_Session2_recovery_closed.csv
+20:48:42      rules-only removals (3): [42, 59, 111]
+20:48:42        comp 42: ['R1', 'R7']
+20:48:42        comp 59: ['R1', 'R3']
+20:48:42        comp 111: ['R7']
+20:48:42      picks saved: /home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_picks_20120802PF_recovery_closed.json
+20:48:43   -- Session3: T=1002598 labels=['RecoveryEyesOpened-Start', 'RecoveryEyesOpened-End']
+20:49:00      MNE filtered: (128, 1002598) (18s)
+20:49:01      recovery_open: segment (128, 1000901) (1000.9s)
+20:49:01      FastICA fit on 100000 points of this segment only (seed 0, full_segment=False)
+20:49:45      FastICA fitted: converged=True n_iter=180 (44s)
+20:49:45      algebra check (first 1000 pts): max|direct - sklearn.transform| = 0.00e+00, max|roundtrip - Z| = 1.47e-14
+20:49:45      fit saved: /home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_fits/ica_20120802PF_Session3_recovery_open.npz (mixing_/components_/mean_; MR worker reuses without refitting: S=(Z-mean)@components_.T, Z=S@mixing_.T+mean_)
+20:49:47      sources (128, 1000901)
+20:50:31      features saved: /home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_features_20120802PF_Session3_recovery_open.csv
+20:50:31      rules-only removals (4): [7, 15, 16, 26]
+20:50:31        comp 7: ['R1', 'R7']
+20:50:31        comp 15: ['R1']
+20:50:31        comp 16: ['R1', 'R7']
+20:50:31        comp 26: ['R7']
+20:50:31      picks saved: /home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_picks_20120802PF_recovery_open.json
+20:50:32 == day 20120802PF DONE in 898s
+20:50:32 SUMMARY {"20120802PF_Session1_awake_open": {"day": "20120802PF", "session": "Session1", "condition": "awake_open", "status": "done", "segment_s": 929.796, "segment_points": 929796, "subsample_n": 100000, "subsample_seed": 0, "subsample_full_segment": false, "ica_converged": true, "ica_n_iter": 234, "algebra_ok": true, "algebra_max_abs_diff_transform": 0.0, "algebra_max_abs_diff_roundtrip": 1.1546319456101628e-14, "ica_fit": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_fits/ica_20120802PF_Session1_awake_open.npz", "ica_fit_pickle": null, "features_csv": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_features_20120802PF_Session1_awake_open.csv", "picks_json": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_picks_20120802PF_awake_open.json", "n_removed": 9, "components_removed": [36, 38, 56, 57, 62, 66, 92, 101, 124], "per_component_rules": {"36": ["R1"], "38": ["R1", "R5", "R7"], "56": ["R1"], "57": ["R1"], "62": ["R7"], "66": ["R7"], "92": ["R1", "R7"], "101": ["R2"], "124": ["R7"]}}, "20120802PF_Session1_awake_closed": {"day": "20120802PF", "session": "Session1", "condition": "awake_closed", "status": "done", "segment_s": 905.405, "segment_points": 905405, "subsample_n": 100000, "subsample_seed": 0, "subsample_full_segment": false, "ica_converged": true, "ica_n_iter": 253, "algebra_ok": true, "algebra_max_abs_diff_transform": 0.0, "algebra_max_abs_diff_roundtrip": 1.9539925233402755e-14, "ica_fit": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_fits/ica_20120802PF_Session1_awake_closed.npz", "ica_fit_pickle": null, "features_csv": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_features_20120802PF_Session1_awake_closed.csv", "picks_json": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_picks_20120802PF_awake_closed.json", "n_removed": 13, "components_removed": [26, 27, 37, 43, 45, 58, 59, 60, 78, 79, 91, 94, 124], "per_component_rules": {"26": ["R1"], "27": ["R7"], "37": ["R1", "R2"], "43": ["R1", "R7"], "45": ["R5"], "58": ["R1"], "59": ["R7"], "60": ["R7"], "78": ["R1", "R3", "R7"], "79": ["R1"], "91": ["R7"], "94": ["R7"], "124": ["R1"]}}, "20120802PF_Session2_anesthetized": {"day": "20120802PF", "session": "Session2", "condition": "anesthetized", "status": "done", "segment_s": 650.65, "segment_points": 650650, "subsample_n": 100000, "subsample_seed": 0, "subsample_full_segment": false, "ica_converged": true, "ica_n_iter": 222, "algebra_ok": true, "algebra_max_abs_diff_transform": 0.0, "algebra_max_abs_diff_roundtrip": 2.992051051364797e-14, "ica_fit": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_fits/ica_20120802PF_Session2_anesthetized.npz", "ica_fit_pickle": null, "features_csv": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_features_20120802PF_Session2_anesthetized.csv", "picks_json": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_picks_20120802PF_anesthetized.json", "n_removed": 3, "components_removed": [48, 88, 121], "per_component_rules": {"48": ["R7"], "88": ["R5"], "121": ["R7"]}}, "20120802PF_Session2_recovery_closed": {"day": "20120802PF", "session": "Session2", "condition": "recovery_closed", "status": "done", "segment_s": 900.901, "segment_points": 900901, "subsample_n": 100000, "subsample_seed": 0, "subsample_full_segment": false, "ica_converged": true, "ica_n_iter": 185, "algebra_ok": true, "algebra_max_abs_diff_transform": 0.0, "algebra_max_abs_diff_roundtrip": 1.7541523789077473e-14, "ica_fit": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_fits/ica_20120802PF_Session2_recovery_closed.npz", "ica_fit_pickle": null, "features_csv": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_features_20120802PF_Session2_recovery_closed.csv", "picks_json": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_picks_20120802PF_recovery_closed.json", "n_removed": 3, "components_removed": [42, 59, 111], "per_component_rules": {"42": ["R1", "R7"], "59": ["R1", "R3"], "111": ["R7"]}}, "20120802PF_Session3_recovery_open": {"day": "20120802PF", "session": "Session3", "condition": "recovery_open", "status": "done", "segment_s": 1000.901, "segment_points": 1000901, "subsample_n": 100000, "subsample_seed": 0, "subsample_full_segment": false, "ica_converged": true, "ica_n_iter": 180, "algebra_ok": true, "algebra_max_abs_diff_transform": 0.0, "algebra_max_abs_diff_roundtrip": 1.4710455076283324e-14, "ica_fit": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_fits/ica_20120802PF_Session3_recovery_open.npz", "ica_fit_pickle": null, "features_csv": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_features_20120802PF_Session3_recovery_open.csv", "picks_json": "/home/reza/zfs-1tb/connectome-neurotycho/outputs/ica_percondition/ica_percondition_picks_20120802PF_recovery_open.json", "n_removed": 4, "components_removed": [7, 15, 16, 26], "per_component_rules": {"7": ["R1", "R7"], "15": ["R1"], "16": ["R1", "R7"], "26": ["R7"]}}}
